@@ -1,2 +1,62 @@
-# Bachelor-s-Project
-Bachelor's Project @Léxplore
+# Bachelor’s Project @Léxplore : Analyzing Cyanobacteria Evolution in the lake Léman 
+
+## Overview
+
+This Bachelor's project aims to investigate the **ecological evolution of cyanobacteria in the lake Léman** using environmental metadata collected at the **Léxplore floating platform** (Pully, Switzerland) and under the supervision of Dr A. Carratala. This will cover a three-month period (September–December 2025) with a focus on identifying patterns, correlations and predictive models for cyanobacterial growth in relation to external, environmental variables such as **water temperature, pH, and depth**. I will do my best within that timeframe to meet the objectives I would have set.
+
+The project combines **algorithms** and **machine learning** techniques to analyze time-series and tabular data provided in Excel or CSV format.
+
+🔗 [More about the Léxplore platform] Link for reference : https://www.epfl.ch/research/domains/limnc/projects/lexplore/
+
+
+---
+
+## 🎯 Objectives
+
+- Analyze and preprocess environmental and genomic datasets related to cyanobacteria.
+- Identify **key environmental drivers** of cyanobacterial growth and bloom formation.
+- Develop **predictive models** to anticipate bloom events and understand their seasonal evolution in the lake Léman.
+- Provide **interpretable insights** for lake monitoring and ecological / water management.
+
+---
+
+## 🧪 Methodology
+
+1. **Data Preprocessing**
+   - Cleaning and normalizing datasets
+   - Encoding categorical variables
+   - Handling missing values and outliers 
+
+2. **Exploratory Data Analysis (EDA)**
+   - Statistical correlation analysis (e.g. Pearson)
+   - Data visualization with Seaborn, Plotly and / or Matplotlib
+
+3. **ML Models to expect to use**
+   - **Regression**: Linear Regression, Decision Trees, Random Forests
+   - **Classification**: SVM, k-NN, basic Neural Networks
+   - Model evaluation: Cross-validation, MSE, accuracy, precision, recall
+
+4. **Model Interpretability**
+   - Using SHAP and LIME to analyze feature importance and influence
+
+5. **Reporting and Data Visualization**
+   - Generation of reports and dashboards (Plotly Dash or Tableau)
+   - Final written report in LaTeX + oral defense in front of jury at the end of the semester.
+
+---
+
+## 🗂️ Repository Structure
+
+### // TODO (to be defined)
+
+
+
+## 📦 Dependencies
+
+This project is developed in Python. The main libraries used are the following :
+
+- `pandas`, `numpy`
+- `matplotlib`, `seaborn`, `plotly`
+- `scikit-learn`
+- `shap`, `lime`
+- `jupyter`, `notebook`
