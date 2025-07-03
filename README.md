@@ -46,8 +46,25 @@ The project combines **algorithms** and **machine learning** techniques to analy
 ---
 
 ## 🗂️ Repository Structure
-
-### // TODO (to be defined)
+Bachelors-Project
+│
+├── data/
+│ ├── raw/
+│ └── processed/
+│
+├── notebooks/
+│ └── 00_data_setup.ipynb
+│
+├── src/
+│ ├── preprocessing.py
+│ ├── modeling.py
+│ └── visualization.py
+│
+├── models/
+├── visuals/
+├── requirements.txt
+├── .gitignore
+├── README.md
 
 
 
