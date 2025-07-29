@@ -65,24 +65,27 @@ Bachelors-Project
 │ └── processed/
 │
 ├── notebooks/
-│ └── 00_data_setup.ipynb
+│ └── 00_data_setup.ipynb     # data loading, cleaning, handling outliers
+│ └── 01_graph_clustering.ipynb
+│ └── 02_blooms_prediction.ipynb    # model training, SHAP analysis
 │
 ├── src/
-│ ├── preprocessing.py
-│ ├── modeling.py
-│ └── visualization.py
+│ ├── preprocessing.py  # functions for data cleaning and merging
+│ ├── build_graph.py    # Louvain method for building clusters, graph analysis
+│ ├── train_model.py    # model training, evaluation
+│ └── utils.py          # common helper functions
 │
 ├── models/
-├── visuals/
-├── requirements.txt
-├── .gitignore
-├── README.md
+├── visuals/            # plots, graphs, SHAP images, cluster maps
+├── requirements.txt    # all dependencies
+├── .gitignore          # ignore models/, __pycache__, .DS_Store, etc.
+├── README.md           # project overview, goals & results
 
 
 
-## 📦 Dependencies
+## 📦 Dependencies 
 
-This project is developed in Python. The main libraries used are the following :
+This project is developed in Python. The main libraries that have been used are the following :
 
 - `pandas`, `numpy`
 - `matplotlib`, `seaborn`, `plotly`
