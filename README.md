@@ -24,24 +24,36 @@ The project combines **algorithms** and **machine learning** techniques to analy
 
 1. **Data Preprocessing**
    - Cleaning and normalizing datasets
-   - Encoding categorical variables
-   - Handling missing values and outliers 
+   - Remove noise, interpolate missing values
 
-2. **Exploratory Data Analysis (EDA)**
-   - Statistical correlation analysis (e.g. Pearson)
-   - Data visualization with Seaborn, Plotly and / or Matplotlib
+2. **Graph Construction**
+   - Build similarity graphs (between time points or between genetic profiles)
+   - Nodes represent individuals (bacteria)
+   - Edges might represent genomic similarity
+   - Edge weights = degree of similarity or co-occurrence (if graph is undirected, else make graph dynamic to track blooms over time)
+   - Use BFS/DFS to find clusters
+   - Apply MST to simplify data
+   - Visualize evolving networks (temporal graphs)
 
-3. **ML Models to expect to use**
+3. **Clustering / Data Analysis**
    - **Regression**: Linear Regression, Decision Trees, Random Forests
    - **Classification**: SVM, k-NN, basic Neural Networks
-   - Model evaluation: Cross-validation, MSE, accuracy, precision, recall
+   - Clustering (Louvain method) to detect patterns and communities (genetic relationships, bacterial exchanges...) 
+  
 
 4. **Model Interpretability**
-   - Using SHAP and LIME to analyze feature importance and influence
+   - Identify environmental drivers and analyze feature importance and influence
+   - SHAP, decision trees, visual graphs
+   - Build dashboard for lake managers
+   - [if remaining time : build a predictive modeling using ML tools
+         - Train supervised model
+         - Evaluate with cross-validation]
+
 
 5. **Reporting and Data Visualization**
    - Generation of reports and dashboards (Plotly Dash or Tableau)
    - Final written report in LaTeX + oral defense in front of jury at the end of the semester.
+ 
 
 ---
 
