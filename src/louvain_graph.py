@@ -5,129 +5,190 @@ import networkx as nx
 import matplotlib.pyplot as plt
 import matplotlib.cm as cm  
 from community import community_louvain 
-
 from data_preprocessing import correlation_matrix
 
 
-print("Dimensions de la matrice de corrélation :", correlation_matrix.shape)
-print("Type de corrélation utilisé : Spearman")  
 
-
-#### CRÉATION DU GRAPHE À PARTIR DE VOTRE MATRICE DE CORRÉLATION ####
-
-G = nx.Graph() # variable globale
+#### CRÉATION DU GRAPHE À PARTIR DE LA MATRICE DE CORRÉLATION ####
 
 def build_graph(correlation_matrix, threshold):
-
-    # we filter the weakest correlations under a threshold to avoid having a too densed graph
+    """
+    Construit un graphe à partir de la matrice de corrélation,
+    en filtrant les coefficients inférieurs au seuil.
+    """
     strong_correlation_matrix = correlation_matrix.where(np.abs(correlation_matrix) >= threshold, 0)
-    # use of absolute value to treat both positive and negative coefficitients the same way
-
+    
     G = nx.Graph()
     
-    # add the nodes (genres de bactéries)
+    # ajout des nœuds (genres bactériens)
     for genus in strong_correlation_matrix.index:
         G.add_node(genus)
     
-    # build the edges from the correlation matrix 
-    edge_count = 0
+    # ajout des arêtes pondérées
     for i, genus1 in enumerate(strong_correlation_matrix.index):
         for j, genus2 in enumerate(strong_correlation_matrix.index):
-            if i < j:  # Éviter les doublons et les boucles
+            if i < j:  # éviter doublons et boucles
                 coeff = strong_correlation_matrix.iloc[i, j]
                 if coeff != 0 and abs(coeff) >= threshold:
                     G.add_edge(genus1, genus2, weight=coeff, original_corr=coeff)
-                    edge_count += 1
     
     print(f"Seuil utilisé : {threshold}")
-    print(f"Nombre de nœuds dans le graphe G : {G.number_of_nodes()}")
-    print(f"Nombre d'arêtes créées : {G.number_of_edges()}")
-    
-    # check if the graph G isn't empty
-    if G.number_of_edges() == 0:
-        print(f"ATTENTION : Aucune arête créée avec un seuil de {threshold}.")
-        return G
-    
-    # Statistiques supplémentaires
-    correlations = [data['original_corr'] for u, v, data in G.edges(data=True)]
-    positive_edges = sum(1 for corr in correlations if corr > 0)
-    negative_edges = sum(1 for corr in correlations if corr < 0)
-    
-    print(f"Arêtes positives (co-occurrence) : {positive_edges}")
-    print(f"Arêtes négatives (exclusion) : {negative_edges}")
-    print(f"Corrélation moyenne : {np.mean(correlations):.3f}")
-    print(f"Corrélation max : {np.max(correlations):.3f}")
-    print(f"Corrélation min : {np.min(correlations):.3f}")
+    print(f"Nombre de nœuds : {G.number_of_nodes()}")
+    print(f"Nombre d'arêtes : {G.number_of_edges()}")
     
     return G
 
-# 3. Appliquer l'algorithme de Louvain pour détecter les communautés
+def analyze_graph_density(G, threshold):
+    """
+    Analyse la densité du graphe et avertit l'utilisateur
+    si celui-ci est trop vide ou trop dense.
+    """
+    n_nodes = G.number_of_nodes()
+    n_edges = G.number_of_edges()
+    
+    if n_edges == 0:
+        print("Graphe vide : aucune arête créée avec ce seuil.")
+        print("Recommandation : essayez un seuil plus bas (ex: 30% à 50%).")
+        return False
+    
+    max_possible_edges = n_nodes * (n_nodes - 1) / 2
+    density = n_edges / max_possible_edges if max_possible_edges > 0 else 0
+    
+    print(f"Densité du graphe : {density:.4f}")
+    
+    if density < 0.01:
+        print("Attention : graphe très peu connecté (sparse).")
+    elif density > 0.3:
+        print("Attention : graphe très dense.")
+    
+    return True
+
+
+# === INTERACTION UTILISATEUR ===
+print("\n" + "="*60)
+print("CONFIGURATION DU SEUIL DE CORRÉLATION")
+print("="*60)
+
+# saisie utilisateur (en pourcentage)
 try:
+    user_input = float(input("\nEntrez le seuil de corrélation en pourcentage (ex: 70 pour 70%) : "))
+    if user_input <= 0 or user_input >= 100:
+        raise ValueError("Le pourcentage doit être compris entre 1 et 99.")
+    
+    user_threshold = user_input / 100.0
+    print(f"Seuil choisi : {user_threshold} (soit {user_input}%)")
+    
+    # construction et analyse du graphe
+    G = build_graph(correlation_matrix, user_threshold)
+    if not analyze_graph_density(G, user_threshold):
+        print("Arrêt du programme (graphe non exploitable).")
+        exit()
+        
+except ValueError as e:
+    print(f"Erreur : {e}")
+    exit()
+
+
+# === DÉTECTION DES COMMUNAUTÉS AVEC LOUVAIN ===
+try:
+    print("\n" + "="*60)
+    print("DÉTECTION DES COMMUNAUTÉS (ALGORITHME DE LOUVAIN)")
+    print("="*60)
+    
     partition = community_louvain.best_partition(G, weight='weight', random_state=42)
     
-    # Ajouter l'information de communauté aux nœuds du graphe
+    # annotation des communautés dans le graphe
     for node in G.nodes():
         G.nodes[node]['community'] = partition[node]
 
-    # 4. Analyser les résultats des communautés
     communities = set(partition.values())
     print(f"Nombre de communautés détectées : {len(communities)}")
 
-    # Afficher la taille de chaque communauté
+    # tailles des communautés
     community_sizes = {}
-    for community_id in communities:
-        size = sum(1 for node in partition if partition[node] == community_id)
-        community_sizes[community_id] = size
+    for comm_id in communities:
+        size = sum(1 for node in partition if partition[node] == comm_id)
+        community_sizes[comm_id] = size
 
-    print("Taille des communautés :")
+    print("\nTaille des communautés :")
     for comm_id, size in sorted(community_sizes.items(), key=lambda x: x[1], reverse=True):
-        print(f"Communauté {comm_id}: {size} genres")
+        print(f"   - Communauté {comm_id}: {size} genres")
 
-    # Graph visualization with the communities
-    if G.number_of_nodes() < 100:  # Visualisation seulement pour les graphes de taille raisonnable
+    # Visualisation (si graphe pas trop grand)
+    if G.number_of_nodes() < 100:
+        print("\nGénération de la visualisation du graphe...")
         plt.figure(figsize=(16, 12))
         pos = nx.spring_layout(G, k=1, iterations=50, weight='weight', seed=42)
         cmap = cm.get_cmap('tab20', len(communities))
         
-        nx.draw_networkx_nodes(G, pos, 
-                             node_color=[partition[node] for node in G.nodes()],
-                             node_size=50, 
-                             cmap=cmap,
-                             alpha=0.8)
+        nx.draw_networkx_nodes(
+            G, pos, 
+            node_color=[partition[node] for node in G.nodes()],
+            node_size=50, cmap=cmap, alpha=0.8
+        )
+        edges = G.edges()
+        weights = [G[u][v]['weight'] for u, v in edges]
+        nx.draw_networkx_edges(G, pos, edgelist=edges, width=1, alpha=0.2,
+                               edge_color=weights, edge_cmap=plt.cm.RdBu_r)
         
-        if G.number_of_edges() > 0:
-            edges = G.edges()
-            weights = [G[u][v]['weight'] for u, v in edges]
-            nx.draw_networkx_edges(G, pos, 
-                                 edgelist=edges,
-                                 width=1, 
-                                 alpha=0.2,
-                                 edge_color=weights,
-                                 edge_cmap=plt.cm.RdBu_r)
-        
-        # Labels seulement pour les nœuds importants
         degrees = dict(G.degree())
-        if degrees:  # Vérifier que le dictionnaire n'est pas vide
-            important_nodes = [node for node, degree in degrees.items() if degree > np.percentile(list(degrees.values()), 75)]
-            labels = {node: node for node in important_nodes}
-            nx.draw_networkx_labels(G, pos, labels, font_size=8, font_weight='bold')
+        important_nodes = [node for node, degree in degrees.items() 
+                           if degree > np.percentile(list(degrees.values()), 75)]
+        labels = {node: node for node in important_nodes}
+        nx.draw_networkx_labels(G, pos, labels, font_size=8, font_weight='bold')
         
-        plt.title(f'Réseau de corrélation des genres bactériens\n{len(communities)} communautés détectées (seuil: {threshold})')
+        plt.title(f'Réseau de corrélation des genres bactériens\n{len(communities)} communautés (seuil: {user_threshold})')
         plt.axis('off')
         plt.tight_layout()
         plt.show()
     else:
-        print("Graphe trop grand pour la visualisation standard. Utilisation de la heatmap uniquement.")
+        print("Graphe trop grand, affichage simplifié des 50 nœuds les plus connectés...")
+        degrees = dict(G.degree())
+        top_nodes = sorted(degrees, key=lambda x: degrees[x], reverse=True)[:50]
+        subG = G.subgraph(top_nodes)
+        pos = nx.spring_layout(subG, k=1, iterations=50, weight='weight', seed=42)
+        nx.draw(subG, pos, with_labels=True, node_size=50)
+        plt.show()
 
-   
-    # 9. Sauvegarder les résultats
+except ValueError as e:
+    print(f"Erreur : {e}")
+    exit()
+
+    """
+    # Heatmap organisée par communautés
+    print("\nGénération de la heatmap des communautés...")
+    genres_ordered = sorted(partition.keys(), key=lambda x: partition[x])
+    correlation_ordered = correlation_matrix.loc[genres_ordered, genres_ordered]
+
+    plt.figure(figsize=(15, 14))
+    sns.heatmap(correlation_ordered, cmap='RdBu_r', center=0, square=True,
+                xticklabels=False, yticklabels=False, cbar_kws={'shrink': 0.8})
+
+    current_comm = partition[genres_ordered[0]]
+    for i, genus in enumerate(genres_ordered):
+        if partition[genus] != current_comm:
+            plt.axhline(y=i, color='black', linewidth=0.5)
+            plt.axvline(x=i, color='black', linewidth=0.5)
+            current_comm = partition[genus]
+
+    plt.title(f'Matrice de corrélation organisée par communautés\n{len(communities)} communautés (seuil: {user_threshold})')
+    plt.tight_layout()
+    plt.show()
+
+    # sauvegarde des résultats
+    print("\nSauvegarde des résultats...")
     results_df = pd.DataFrame({
         'Genus': list(partition.keys()),
         'Community': list(partition.values())
     })
-
-    # Ajouter des métriques supplémentaires
     results_df['Degree'] = results_df['Genus'].apply(lambda x: G.degree(x) if x in G.nodes() else 0)
     results_df['Betweenness'] = results_df['Genus'].apply(
         lambda x: nx.betweenness_centrality(G).get(x, 0) if x in G.nodes() else 0
     )
+    results_df.to_csv('../results/community_detection_results.csv', index=False)
+    print("Résultats sauvegardés dans 'community_detection_results.csv'")
+    
+except Exception as e:
+    print(f"Erreur lors de l'exécution de Louvain : {e}")
+    exit()
+    """
