@@ -67,7 +67,7 @@ def clr_transform(df):
     
 genus_clr_df = clr_transform(genus_normalized_df.T).T  # Transposed to act on the columns
 
-correlation_matrix = genus_clr_df.T.corr(method='spearman')
+correlation_matrix = genus_clr_df.T.corr(method='pearson')
 print(correlation_matrix.head())
 
 
