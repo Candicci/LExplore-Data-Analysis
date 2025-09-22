@@ -96,3 +96,5 @@ plt.yticks(rotation=0)
 plt.title(f'Correlation Matrix (Top {subset_size} Genera)', fontsize=16, pad=20)
 plt.tight_layout()
 plt.show()
+
+### GRAPH TO ESTABLISH COMMUNITIES BETWEEN THE GENERA FROM THE CORRELATION MATRIX ###
