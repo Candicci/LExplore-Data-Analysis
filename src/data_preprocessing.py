@@ -18,7 +18,7 @@ taxa_df['Genus'] = taxa_df['Genus'].str.replace('g__', '')
 
 # 4. Make sure the indices are aligned so that we only keep the OTUs present in both tables
 # even though we can see that the first column is the same for both tables, but the file is too long to predict that's it's the same for the rest of them
-#otherwise said, we ensure that the df_filtered contains the same OTUs (in the same order) => prerequisite for groupby application
+#otherwise said, we ensure that the df_filtered contains the same OTUs (in the same order) => prerequisite for applying the groupby function
 common_otus = otus_df.index.intersection(taxa_df.index)
 otus_df_filtered = otus_df.loc[common_otus]
 taxa_df_filtered = taxa_df.loc[common_otus]
@@ -28,13 +28,6 @@ genus_df = otus_df_filtered.groupby(taxa_df_filtered['Genus']).sum()
 
 print("Size of the raw abundance matrix :", otus_df.shape)
 print("Size of the new matric aggregated by Genus :", genus_df.shape)
-
-
-# Aperçu des valeurs uniques dans 'Genus' après le nettoyage de base
-#print("Valeurs uniques dans 'Genus':")
-#print(taxa_df_filtered['Genus'].unique()[:50])  # Affiche les 50 premières
-#print(f"\nNombre d'OTUs avec un genre non défini : {(taxa_df_filtered['Genus'] == '').sum()}")
-
 
 #### DATA NORMALIZATION ####
 
@@ -97,4 +90,3 @@ plt.title(f'Correlation Matrix (Top {subset_size} Genera)', fontsize=16, pad=20)
 plt.tight_layout()
 plt.show()
 
-### GRAPH TO ESTABLISH COMMUNITIES BETWEEN THE GENERA FROM THE CORRELATION MATRIX ###
