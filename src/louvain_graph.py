@@ -15,7 +15,8 @@ def build_graph(correlation_matrix, threshold):
     Construit un graphe à partir de la matrice de corrélation,
     en filtrant les coefficients inférieurs au seuil.
     """
-    strong_correlation_matrix = correlation_matrix.where(np.abs(correlation_matrix) >= threshold, 0)
+    correlation_matrix[correlation_matrix < 0] = 0 # virer toutes les corrélations négatives
+    strong_correlation_matrix = correlation_matrix.where(correlation_matrix >= threshold, 0)
     
     G = nx.Graph()
     
@@ -115,19 +116,19 @@ def visualize_network(G, partition, threshold):
         linewidths=0.5
     )
     
-    # 3. Étiqueter seulement les nœuds importants
-    if G.number_of_nodes() <= 30:
-        # Petit graphe : étiqueter tous les nœuds
-        labels = {node: node for node in G.nodes()}
-        font_size = 8
-    else:
-        # Grand graphe : étiqueter les nœuds les plus connectés
-        degree_threshold = np.percentile(list(degrees.values()), 85)
-        important_nodes = [node for node, degree in degrees.items() 
-                          if degree >= degree_threshold]
-        labels = {node: node for node in important_nodes}
-        font_size = 9
-        print(f"Étiquetage des {len(important_nodes)} nœuds les plus connectés")
+    # Label the most connected X nodes 
+    print("\n" + "="*60)
+    print("NOMBRE DE NOEUDS LES PLUS CONNECTÉS À LÉGENDER")
+    print("="*60)
+    user_input= input("Entrez le nombre de genres que vous voulez étiquetter: ") # demander au user un input à saisir...
+    top_n = int(user_input)
+    # trier les nœuds par degré décroissant
+    top_nodes = sorted(degrees.items(), key=lambda x: x[1], reverse=True)[:top_n]
+    important_nodes = [node for node, degree in top_nodes]
+    labels = {node: node for node in important_nodes}
+    font_size = 9
+    print(f"Étiquetage des {len(important_nodes)} nœuds les plus connectés")
+
     
     nx.draw_networkx_labels(
         G, pos, labels,
@@ -179,30 +180,60 @@ def visualize_network(G, partition, threshold):
         print(f"  - {node}: degré {degree} (Comm. {community})")
 
         
+def get_user_threshold():
+    """
+    Demande le seuil à l'utilisateur avec gestion robuste des erreurs
+    """
+    while True:
+        try:
+            user_input = input("\nEntrez le seuil de corrélation en pourcentage (ex: 70 pour 70%) : ").strip()
+            
+            # Vérifier si l'input est vide
+            if not user_input:
+                print("Erreur : Veuillez entrer une valeur.")
+                continue
+            
+            # Remplacer les virgules par des points pour les nombres français
+            user_input = user_input.replace(',', '.')
+            
+            # Convertir en float
+            threshold_percent = float(user_input)
+            
+            # Validation de la plage
+            if threshold_percent <= 0 or threshold_percent >= 100:
+                print("Erreur : Le pourcentage doit être compris entre 1 et 99.")
+                continue
+            
+            # Conversion en valeur décimale
+            threshold_decimal = threshold_percent / 100.0
+            
+            print(f"Seuil choisi : {threshold_decimal:.3f} (soit {threshold_percent}%)")
+            return threshold_decimal, threshold_percent
+            
+        except ValueError:
+            print(f"Erreur : '{user_input}' n'est pas un nombre valide. Veuillez entrer un nombre (ex: 70 ou 70.5).")
+        except KeyboardInterrupt:
+            print("\nSaisie interrompue par l'utilisateur.")
+            exit()
+        except Exception as e:
+            print(f"Erreur inattendue : {e}")
+            continue
 
 # === INTERACTION UTILISATEUR ===
 print("\n" + "="*60)
 print("CONFIGURATION DU SEUIL DE CORRÉLATION")
 print("="*60)
 
-# saisie utilisateur (en pourcentage)
-try:
-    user_input = float(input("\nEntrez le seuil de corrélation en pourcentage (ex: 70 pour 70%) : "))
-    if user_input <= 0 or user_input >= 100:
-        raise ValueError("Le pourcentage doit être compris entre 1 et 99.")
-    
-    user_threshold = user_input / 100.0
-    print(f"Seuil choisi : {user_threshold} (soit {user_input}%)")
-    
-    # construction et analyse du graphe
-    G = build_graph(correlation_matrix, user_threshold)
-    if not analyze_graph_density(G, user_threshold):
-        print("Arrêt du programme (graphe non exploitable).")
-        exit()
-        
-except ValueError as e:
-    print(f"Erreur : {e}")
+# Récupération du seuil avec gestion d'erreur
+user_threshold, user_threshold_percent = get_user_threshold()
+
+# construction et analyse du graphe
+G = build_graph(correlation_matrix, user_threshold)
+if not analyze_graph_density(G, user_threshold):
+    print("Arrêt du programme (graphe non exploitable).")
     exit()
+        
+
 
 
 # === DÉTECTION DES COMMUNAUTÉS AVEC LOUVAIN ===
