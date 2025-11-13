@@ -47,8 +47,8 @@ def correlation_matrix():
 # 5. Group the OTUs under the same genus 
     genus_df = otus_df_filtered.groupby(taxa_df_filtered['Genus']).sum()
 
-    print("Size of the raw abundance matrix :", otus_df.shape)
-    print("Size of the new matric aggregated by Genus :", genus_df.shape)
+    #print("Size of the raw abundance matrix :", otus_df.shape)
+    #print("Size of the new matric aggregated by Genus :", genus_df.shape)
 
 #### DATA NORMALIZATION ####
 
@@ -63,7 +63,8 @@ def correlation_matrix():
     genus_clr_df = clr_transform(genus_normalized_df.T).T  # Transposed to act on the columns
 
     correlation_matrix = genus_clr_df.T.corr(method='pearson')
-    print(correlation_matrix.head())
+    #print(correlation_matrix.head())
     return correlation_matrix
+
 
 

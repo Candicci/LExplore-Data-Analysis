@@ -1,0 +1,2075 @@
+﻿genus,community_id,degree,strongest_partner,correlation_percent,partner_community,avg_internal_correlation
+12up,0,0,,0,,0.0
+Abies homolepis,1,0,,0,,0.0
+Acaryochloris,2,0,,0,,0.0
+Acidicaldus,3,0,,0,,0.0
+Acidisoma,4,0,,0,,0.0
+Aciditerrimonas,5,0,,0,,0.0
+Acidocella,6,0,,0,,0.0
+Acidomonas,7,0,,0,,0.0
+Acidovorax delafieldii 2AN,8,0,,0,,0.0
+Acorus calamus,9,0,,0,,0.0
+Actinobaculum,10,0,,0,,0.0
+Actinomadura,11,0,,0,,0.0
+Actinopolyspora,12,0,,0,,0.0
+Actinospica,13,0,,0,,0.0
+Afifella,14,0,,0,,0.0
+Ahrensia,15,0,,0,,0.0
+Albidiferax,16,0,,0,,0.0
+Algicola,17,0,,0,,0.0
+Aliihoeflea,18,0,,0,,0.0
+Alkaliflexus,19,0,,0,,0.0
+Allochromatium,20,0,,0,,0.0
+Alloiococcus,21,0,,0,,0.0
+Amphibacillus,22,0,,0,,0.0
+Anabaena,23,0,,0,,0.0
+Anabaena mendotae TAC583,24,0,,0,,0.0
+Anaeroarcus,25,0,,0,,0.0
+Anaerococcus,26,0,,0,,0.0
+Anaerophaga,27,0,,0,,0.0
+Anaerotruncus,28,0,,0,,0.0
+Anderseniella,29,0,,0,,0.0
+Angulomicrobium,30,0,,0,,0.0
+Aphanizomenon,31,0,,0,,0.0
+Aphanizomenon flos-aquae 1tu37s13,32,0,,0,,0.0
+Aphanizomenon flos-aquae str. 'Aph Ku',33,0,,0,,0.0
+Aphanizomenon gracile str. 'Aph NH-5',34,0,,0,,0.0
+Aquiflexum,35,0,,0,,0.0
+Archangium gephyra,36,0,,0,,0.0
+Arenicella,37,0,,0,,0.0
+Arthronema,38,0,,0,,0.0
+Asarum canadense,39,0,,0,,0.0
+BAL58 marine group,40,0,,0,,0.0
+Bartonella,41,0,,0,,0.0
+Bellilinea,42,0,,0,,0.0
+Burkholderia,43,0,,0,,0.0
+Byssovorax,44,0,,0,,0.0
+Cajanus cajan (pigeon pea),45,0,,0,,0.0
+Caldanaerobacter,46,0,,0,,0.0
+Caldicoprobacter,47,0,,0,,0.0
+Caldithrix,48,0,,0,,0.0
+Calothrix,49,0,,0,,0.0
+Calyptogena fausta symbiont,50,0,,0,,0.0
+Caminibacter,51,0,,0,,0.0
+Caminicella,52,0,,0,,0.0
+Candidatus Allobeggiatoa,53,0,,0,,0.0
+Crenothrix,54,427,Pedosphaera,83,54.0,0.542
+Tolumonas,54,418,AAP99,67,54.0,0.482
+Pseudolabrys,54,417,BIyi10,85,54.0,0.541
+AAP99,54,413,Halioglobus,76,54.0,0.54
+Gaiella,54,411,Crenothrix,75,54.0,0.51
+BIyi10,54,407,GOUTA6,94,54.0,0.581
+Iamia,54,407,NS10 marine group,81,54.0,0.568
+Gemmata,54,399,GOUTA6,88,54.0,0.565
+Candidatus Solibacter,54,398,BIyi10,93,54.0,0.59
+OLB12,54,397,OM60(NOR5) clade,82,54.0,0.557
+Halioglobus,54,396,OM60(NOR5) clade,87,54.0,0.58
+Sulfuritalea,54,396,BD1-7 clade,88,54.0,0.587
+Haliangium,54,395,Crenothrix,76,54.0,0.507
+MND1,54,394,IMCC26207,89,54.0,0.57
+GOUTA6,54,393,BIyi10,94,54.0,0.59
+Rhodovastum,54,391,Reyranella,95,54.0,0.61
+Pedosphaera,54,390,GOUTA6,91,54.0,0.559
+Nitrosomonas,54,387,Candidatus Nitrotoga,94,54.0,0.601
+Woeseia,54,387,Candidatus Nitrotoga,83,54.0,0.558
+Dechloromonas,54,386,Rhodovastum,83,54.0,0.553
+Gallionella,54,384,BIyi10,89,54.0,0.548
+Nitrospira,54,384,GOUTA6,91,54.0,0.588
+Ramlibacter,54,384,Alsobacter,92,54.0,0.602
+Cavicella,54,381,Afipia,76,54.0,0.525
+Ga0074140,54,381,GOUTA6,86,54.0,0.553
+Neochlamydia,54,381,GOUTA6,83,54.0,0.557
+Candidatus Nitrotoga,54,380,Nitrosomonas,94,54.0,0.595
+Pajaroellobacter,54,379,OM27 clade,93,54.0,0.611
+Lacihabitans,54,377,Candidatus Nitrotoga,80,54.0,0.549
+Afipia,54,376,Tibeticola,77,54.0,0.544
+Conexibacter,54,375,IMCC26207,96,54.0,0.61
+OM60(NOR5) clade,54,375,BD1-7 clade,93,54.0,0.612
+Candidatus Renichlamydia,54,373,BIyi10,92,54.0,0.567
+IMCC26207,54,373,Conexibacter,96,54.0,0.607
+Reyranella,54,373,Lacunisphaera,96,54.0,0.605
+NS10 marine group,54,372,GOUTA6,85,54.0,0.553
+BD1-7 clade,54,371,Coxiella,93,54.0,0.611
+ADurb.Bin118,54,370,Candidatus Renichlamydia,85,54.0,0.542
+Candidatus Berkiella,54,368,NS10 marine group,72,54.0,0.511
+OM27 clade,54,367,OM43 clade,99,54.0,0.615
+Candidatus Omnitrophus,54,366,BIyi10,74,54.0,0.522
+DEV114,54,366,Lacunisphaera,96,54.0,0.611
+Ilumatobacter,54,366,Halioglobus,81,54.0,0.538
+Methylocella,54,366,Nitrosomonas,78,54.0,0.527
+Sideroxydans,54,366,Pajaroellobacter,82,54.0,0.543
+Tibeticola,54,361,OM43 clade,100,54.0,0.613
+Bryobacter,54,360,CM1G08,79,223.0,0.504
+OM43 clade,54,360,Tibeticola,100,54.0,0.611
+Verticiella,54,360,Pseudarcicella,94,54.0,0.593
+Candidatus Arcanobacter,54,356,cr616,69,223.0,0.457
+s3t2d-1089,54,356,Defluviimonas,71,54.0,0.468
+Pedomicrobium,54,355,Candidatus Solibacter,79,54.0,0.528
+Candidatus Trichorickettsia,54,354,Candidatus Megaira,100,54.0,0.611
+Thiobacillus,54,354,Lacihabitans,61,54.0,0.434
+Methyloversatilis,54,353,Afipia,64,54.0,0.469
+marine group,54,353,Candidatus Planktophila,98,54.0,0.612
+Schlesneria,54,352,OM27 clade,98,54.0,0.609
+Candidatus Megaira,54,351,Candidatus Finniella,100,54.0,0.613
+Sporichthya,54,351,Lacunisphaera,93,54.0,0.602
+Caenimonas,54,350,Candidatus Megaira,92,54.0,0.594
+Ellin6067,54,350,OM60(NOR5) clade,92,54.0,0.587
+Lacunisphaera,54,350,DEV114,96,54.0,0.609
+Diplosphaera,54,348,marine group,93,54.0,0.605
+Methylocystis,54,348,BIyi10,76,54.0,0.5
+Arenimonas,54,346,Candidatus Planktophila,96,54.0,0.601
+CL500-3,54,346,Fluviicola,98,54.0,0.599
+Candidatus Finniella,54,346,Candidatus Megaira,100,54.0,0.613
+Alicycliphilus,54,345,Iamia,64,54.0,0.473
+Gemmatimonas,54,345,OM43 clade,99,54.0,0.61
+Ahniella,54,344,Candidatus Nitrotoga,77,54.0,0.527
+Alsobacter,54,344,Gemmatimonas,94,54.0,0.608
+Pseudarcicella,54,344,OM43 clade,100,54.0,0.609
+Coxiella,54,343,BD1-7 clade,93,54.0,0.589
+Fluviicola,54,343,CL500-3,98,54.0,0.6
+SM1A02,54,342,Candidatus Aquirestis,80,54.0,0.544
+Zavarzinella,54,342,OM27 clade,88,54.0,0.571
+Candidatus Symbiobacter,54,341,Curvibacter,85,54.0,0.569
+Thermomonas,54,341,Arenimonas,76,54.0,0.536
+Pirellula,54,340,Pseudarcicella,99,54.0,0.605
+Candidatus Captivus,54,339,Gemmatimonas,82,54.0,0.557
+Chthoniobacter,54,339,OM43 clade,93,54.0,0.59
+WCHB1-32,54,339,AAP99,61,54.0,0.431
+Candidatus Planktophila,54,338,OM43 clade,99,54.0,0.607
+Defluviimonas,54,337,s3t2d-1089,71,54.0,0.463
+Actibacter,54,336,OLB12,68,54.0,0.473
+Dinghuibacter,54,335,Pseudarcicella,98,54.0,0.596
+Sandaracinus,54,335,Zavarzinella,85,54.0,0.541
+Curvibacter,54,334,Gemmatimonas,89,54.0,0.585
+Francisella,54,334,BIyi10,70,54.0,0.477
+Opitutus,54,334,CL500-3,93,54.0,0.589
+Xylophilus,54,334,Candidatus Symbiobacter,78,54.0,0.53
+Solitalea,54,333,Gemmatimonas,88,54.0,0.59
+Aurantimicrobium,54,331,Aureispira,63,54.0,0.47
+Terrimonas,54,328,Candidatus Aquirestis,89,54.0,0.572
+Dongia,54,327,BD1-7 clade,85,54.0,0.56
+Acidibacter,54,326,Pseudarcicella,99,54.0,0.606
+SH3-11,54,326,Pseudarcicella,95,54.0,0.594
+SWB02,54,326,Pajaroellobacter,67,54.0,0.475
+Candidatus Cryptoprodotis,54,324,OM60(NOR5) clade,85,54.0,0.558
+Candidatus Paracaedibacter,54,324,Coxiella,86,54.0,0.563
+Diaphorobacter,54,324,Rhodovastum,60,54.0,0.458
+Longivirga,54,324,Thermomonas,66,54.0,0.469
+Candidatus Aquirestis,54,323,Candidatus Finniella,99,54.0,0.606
+Algoriphagus,54,322,Pseudarcicella,97,54.0,0.595
+FukuN57,54,321,Candidatus Aquirestis,97,54.0,0.6
+Thiothrix,54,320,Iamia,55,54.0,0.414
+FukuN18 freshwater group,54,319,Tibeticola,85,54.0,0.554
+Aureispira,54,315,Candidatus Solibacter,72,54.0,0.506
+Propionivibrio,54,315,Candidatus Symbiobacter,61,54.0,0.443
+Bdellovibrio,54,314,Candidatus Finniella,71,54.0,0.501
+Phaselicystis,54,314,FukuN57,75,54.0,0.519
+Emticicia,54,313,Lacihabitans,70,54.0,0.496
+Aurantisolimonas,54,311,Woeseia,58,54.0,0.43
+Sediminibacterium,54,311,Candidatus Planktophila,92,54.0,0.572
+966-1,54,310,Candidatus Aquirestis,82,54.0,0.535
+Perlucidibaca,54,310,FukuN57,80,54.0,0.55
+Methylotenera,54,309,Ferruginibacter,68,54.0,0.484
+Pelomonas,54,309,OM27 clade,86,54.0,0.56
+Bordetella,54,307,AAP99,61,54.0,0.441
+Candidatus Endoecteinascidia,54,307,BIyi10,76,54.0,0.516
+P3OB-42,54,306,Candidatus Aquirestis,75,54.0,0.519
+alphaI cluster,54,304,Pseudarcicella,90,54.0,0.573
+Ottowia,54,302,Zavarzinella,67,54.0,0.463
+Bacteriovorax,54,301,BIyi10,66,54.0,0.444
+Rhodobacter,54,299,Acidibacter,90,54.0,0.567
+Cephaloticoccus,54,298,Candidatus Aquirestis,92,54.0,0.574
+Crocinitomix,54,298,NS10 marine group,61,54.0,0.451
+Altererythrobacter,54,296,Iamia,59,54.0,0.44
+Alkanindiges,54,293,OLB12,63,54.0,0.457
+Leptospira,54,292,Nitrosomonas,69,54.0,0.493
+Azospira,54,289,Brucella,65,54.0,0.428
+Nordella,54,288,Candidatus Megaira,82,54.0,0.546
+GKS98 freshwater group,54,286,Tibeticola,87,54.0,0.56
+Hirschia,54,286,Curvibacter,76,54.0,0.521
+Candidatus Obscuribacter,54,284,Afipia,57,54.0,0.4
+Hyphomicrobium,54,281,Candidatus Trichorickettsia,67,54.0,0.488
+Leeia,54,280,Geothrix,57,223.0,0.412
+SH-PL14,54,280,BIyi10,67,54.0,0.483
+[Agitococcus] lubricus group,54,279,ADurb.Bin063-1,55,223.0,0.391
+Ferruginibacter,54,278,Chthoniobacter,78,54.0,0.521
+Rhodopseudomonas,54,273,Gemmatimonas,69,54.0,0.484
+Candidatus Aquiluna,54,272,Acidibacter,87,54.0,0.545
+Verrucomicrobium,54,271,Lacihabitans,57,54.0,0.422
+Candidatus Accumulibacter,54,267,Rivicola,61,223.0,0.366
+Cytophaga,54,266,Ferruginibacter,65,54.0,0.467
+Gemmobacter,54,266,Candidatus Symbiobacter,58,54.0,0.438
+Anaeromyxobacter,54,264,Ellin6067,65,54.0,0.464
+Fluviicoccus,54,260,s3t2d-1089,55,54.0,0.394
+Leifsonia,54,260,Xylophilus,58,54.0,0.398
+Aquabacterium,54,259,Caenimonas,66,54.0,0.487
+Methylorosula,54,258,Methylocella,59,54.0,0.44
+Pseudohongiella,54,258,SH3-11,74,54.0,0.51
+Rickettsia,54,256,Alsobacter,62,54.0,0.469
+Cutibacterium,54,255,Nitrospira,63,54.0,0.442
+Noviherbaspirillum,54,254,Ramlibacter,69,54.0,0.484
+Cereibacter,54,249,GOUTA6,63,54.0,0.435
+C39,54,247,Candidatus Nitrotoga,58,54.0,0.426
+Paucibacter,54,247,SH3-11,64,54.0,0.462
+Phreatobacter,54,247,Candidatus Finniella,68,54.0,0.481
+Piscinibacter,54,247,SM1A02,57,54.0,0.402
+Neorickettsia,54,246,ADurb.Bin118,62,54.0,0.434
+Mesorhizobium,54,244,Curvibacter,48,54.0,0.374
+Terrimicrobium,54,243,Candidatus Finniella,85,54.0,0.55
+Comamonas,54,242,Alsobacter,55,54.0,0.413
+Lacibacter,54,242,Crenothrix,49,54.0,0.375
+Fimbriiglobus,54,241,Zavarzinella,62,54.0,0.439
+Luteolibacter,54,240,FukuN57,79,54.0,0.528
+MD3-55,54,240,Solitalea,58,54.0,0.432
+Edaphobaculum,54,239,Terrimonas,65,54.0,0.446
+JGI 0001001-H03,54,239,Halioglobus,53,54.0,0.4
+Runella,54,236,OLB12,51,54.0,0.384
+Methylibium,54,235,Halioglobus,52,54.0,0.369
+Prosthecobacter,54,235,Cephaloticoccus,64,54.0,0.465
+hgcI clade,54,230,CL500-3,77,54.0,0.523
+Chryseolinea,54,229,Clade Ia,56,223.0,0.392
+Rudanella,54,228,Candidatus Renichlamydia,52,54.0,0.401
+Sphingopyxis,54,226,Candidatus Aquirestis,62,54.0,0.453
+Brevifollis,54,225,P3OB-42,58,54.0,0.409
+Vogesella,54,225,Sporichthya,65,54.0,0.464
+Marinoscillum,54,224,BD1-7 clade,69,54.0,0.491
+Vibrio,54,224,Pedosphaera,58,54.0,0.42
+Labilithrix,54,223,Pajaroellobacter,68,54.0,0.474
+C1-B045,54,221,Ahniella,49,54.0,0.377
+Rhizorhapis,54,221,Tabrizicola,56,54.0,0.405
+Arcicella,54,220,Lacihabitans,55,54.0,0.375
+Lentisphaera,54,220,Phaeoceros laevis,78,54.0,0.469
+Candidatus Bealeia,54,219,OM75 clade,68,223.0,0.4
+Inhella,54,214,Terrimicrobium,77,54.0,0.49
+Halomonas,54,213,Cellvibrio,62,54.0,0.386
+Rheinheimera,54,209,Ferruginibacter,64,54.0,0.465
+Roseomonas,54,207,Hirschia,68,54.0,0.465
+Lysobacter,54,204,Rhizorhapis,55,54.0,0.393
+Rubellimicrobium,54,204,Chitinibacter,50,227.0,0.369
+Sandarakinorhabdus,54,204,Chthoniobacter,67,54.0,0.462
+Cellvibrio,54,203,Halomonas,62,54.0,0.384
+Spirochaeta 2,54,202,[Desulfobacterium] catecholicum group,52,223.0,0.35
+Hyphomonas,54,199,Silanimonas,71,54.0,0.472
+Limnobacter,54,197,Terrimonas,54,54.0,0.416
+SCGC AAA164-E04,54,196,Pedosphaera,72,54.0,0.451
+Diphyscium foliosum,54,195,Phaeoceros laevis,78,54.0,0.452
+Phenylobacterium,54,195,Cephaloticoccus,59,54.0,0.426
+LD29,54,193,Terrimicrobium,80,54.0,0.491
+Tabrizicola,54,192,Rhizorhapis,56,54.0,0.393
+Ferrovibrio,54,191,Brucella,66,54.0,0.392
+Hydrogenophaga,54,191,Limnohabitans,51,54.0,0.39
+IMCC26134,54,190,Pir4 lineage,51,223.0,0.359
+Rickettsiella,54,190,Longivirga,51,54.0,0.376
+Pedobacter,54,189,Algoriphagus,61,54.0,0.441
+Haliscomenobacter,54,188,Woeseia,48,54.0,0.368
+Ralstonia,54,187,NS10 marine group,52,54.0,0.384
+Silanimonas,54,181,Hyphomonas,71,54.0,0.432
+Lawsonella,54,179,Gemmata,47,54.0,0.359
+Grylloblatta bifratrilecta,54,177,Lentisphaera,50,54.0,0.379
+Brucella,54,176,Corallococcus,69,54.0,0.391
+Uliginosibacterium,54,175,Longivirga,47,54.0,0.361
+Maritimimonas,54,174,Candidatus Renichlamydia,60,54.0,0.411
+Roseateles,54,170,Oxalicibacterium,53,54.0,0.397
+Delftia,54,165,Candidatus Captivus,54,54.0,0.392
+Mycobacterium,54,165,Algoriphagus,52,54.0,0.407
+Azoarcus,54,162,Hydrogenophilus,47,227.0,0.337
+Methylophilus,54,162,AAP99,46,54.0,0.364
+Armatimonas,54,161,Terrimicrobium,66,54.0,0.462
+Rurimicrobium,54,160,Candidatus Aquiluna,71,54.0,0.474
+Collimonas,54,159,Tolumonas,48,54.0,0.351
+Devosia,54,157,Tabrizicola,46,54.0,0.354
+Rubrivivax,54,157,Hirschia,45,54.0,0.361
+Candidatus Protochlamydia,54,155,GOUTA6,51,54.0,0.374
+Amaricoccus,54,154,Reichenbachiella,47,223.0,0.342
+Serratia,54,146,P3OB-42,61,54.0,0.409
+,54,145,Ga0074140,45,54.0,0.364
+Limnohabitans,54,145,CL500-29 marine group,56,54.0,0.385
+Candidatus Amoebophilus,54,141,Candidatus Aquiluna,63,54.0,0.417
+Nevskia,54,141,Pseudolabrys,46,54.0,0.354
+Ideonella,54,137,Hirschia,52,54.0,0.352
+Kerstersia,54,137,Rurimicrobium,65,54.0,0.432
+Blastomonas,54,134,Ottowia,45,54.0,0.346
+Nitratireductor,54,132,Actibacter,53,54.0,0.346
+Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium,54,131,Prosthecobacter,49,54.0,0.345
+Peredibacter,54,131,Roseomonas,46,54.0,0.357
+Paracoccus,54,130,Vibrio,50,54.0,0.355
+Arthrobacter,54,123,Pseudarthrobacter,41,227.0,0.337
+Lautropia,54,122,Hyphomonas,53,54.0,0.405
+Rhizobacter,54,121,Hirschia,51,54.0,0.367
+Nubsella,54,120,Brucella,59,54.0,0.346
+RS62 marine group,54,120,Hydrogenophilus,55,227.0,0.341
+Phaeoceros laevis,54,119,Chara vulgaris,93,54.0,0.404
+Vicingus,54,119,NS10 marine group,45,54.0,0.35
+Legionella,54,115,Pseudohongiella,45,54.0,0.362
+Chara vulgaris,54,114,Phaeoceros laevis,93,54.0,0.407
+Corallococcus,54,114,Brucella,69,54.0,0.369
+Phaeodactylibacter,54,107,Flexithrix,45,227.0,0.345
+Aphanizomenon NIES81,54,106,Phaeoceros laevis,60,54.0,0.376
+Giesbergeria,54,105,Simplicispira,50,223.0,0.35
+Parablastomonas,54,105,Hyphomonas,57,54.0,0.373
+Buttiauxella,54,104,SM1A02,42,54.0,0.336
+Elizabethkingia,54,99,Silanimonas,60,54.0,0.394
+Shinella,54,97,Ferrovibrio,44,54.0,0.336
+Rothia,54,95,Actinomyces,55,223.0,0.344
+CL500-29 marine group,54,92,Limnohabitans,56,54.0,0.371
+Oxalicibacterium,54,92,Roseateles,53,54.0,0.353
+Rhodopirellula,54,92,Nitratireductor,44,54.0,0.329
+Flavimaricola,54,85,Longivirga,51,54.0,0.337
+Herbaspirillum,54,83,Hydrogenophaga,47,54.0,0.342
+Deefgea,54,81,Shewanella,50,54.0,0.342
+Granulicatella,54,81,Veillonella,46,223.0,0.328
+Candidatus Planktoluna,54,78,Elizabethkingia,55,54.0,0.363
+Anaerosporobacter,54,76,Phaeoceros laevis,68,54.0,0.381
+Flavisolibacter,54,76,Flexithrix,52,227.0,0.35
+Candidatus Rhabdochlamydia,54,75,Chara vulgaris,41,54.0,0.333
+Brachymonas,54,74,Dechlorosoma,48,223.0,0.339
+Massilia,54,74,Janthinobacterium,58,227.0,0.34
+Elstera,54,73,Kerstersia,45,54.0,0.343
+Achromobacter pestifer,54,68,Phaeoceros laevis,55,54.0,0.355
+Candidatus Nucleicultrix,54,68,Kerstersia,49,54.0,0.358
+Candidatus Lumbricincola,54,65,Candidatus Bacilloplasma,56,54.0,0.344
+Rhodovarius,54,61,Ampullimonas,48,227.0,0.354
+UCG-004,54,60,Anaerosporobacter,60,54.0,0.377
+Candidatus Ovatusbacter,54,59,Aphanizomenon MDT14a,46,294.0,0.325
+Candidatus Flaviluna,54,57,Marisediminicola,49,227.0,0.321
+Synechococcus MBIC10613,54,52,Marinoscillum,38,54.0,0.324
+Chlamydia,54,44,UCG-004,44,54.0,0.338
+Variovorax,54,44,Methylotenera,41,54.0,0.328
+Methylobacterium-Methylorubrum,54,42,Rhodopseudomonas,41,54.0,0.326
+Cerasicoccus,54,38,Brevifollis,43,54.0,0.33
+Tahibacter,54,37,Candidatus Contendobacter,41,54.0,0.341
+Parachlamydia,54,36,SCGC AAA164-E04,47,54.0,0.343
+Pseudorhodoferax,54,36,Quadrisphaera,41,227.0,0.321
+Shewanella,54,35,Deefgea,50,54.0,0.346
+Carnobacterium,54,34,Pseudolabrys,37,54.0,0.323
+Blastocatella,54,31,Nannocystis,39,223.0,0.325
+Azorhizobium,54,30,Candidatus Captivus,36,54.0,0.316
+Tsukamurella,54,30,Tropicimonas,44,227.0,0.324
+Algoriphagus sp. N3,54,28,Actibacter,41,54.0,0.33
+Marmoricola,54,26,s3t2d-1089,40,54.0,0.328
+Marinobacter,54,25,SCGC AAA164-E04,41,54.0,0.326
+Camelimonas,54,22,Holdemanella,40,227.0,0.325
+Candidatus Contendobacter,54,22,Maritimimonas,43,54.0,0.334
+Chitinophaga,54,22,Flavisolibacter,48,54.0,0.355
+Porphyrobacter,54,21,Polymorphobacter,47,294.0,0.371
+Deinococcus,54,12,Arthrobacter,40,54.0,0.335
+Microbacterium,54,12,Mycobacterium,37,54.0,0.336
+Sandaracinobacter,54,12,Elstera,41,54.0,0.334
+UKL13-1,54,11,Novosphingobium,48,294.0,0.361
+Candidatus Bacilloplasma,54,7,Candidatus Lumbricincola,56,54.0,0.37
+Dyadobacter,54,7,Collimonas,35,54.0,0.322
+Berkeleya fennica,54,4,UCG-004,37,54.0,0.328
+Candidatus Hemipteriphilus,54,4,Achromobacter pestifer,47,54.0,0.368
+Candidatus Branchiomonas,55,0,,0,,0.0
+Candidatus Contubernalis,56,0,,0,,0.0
+Candidatus Entotheonella,57,0,,0,,0.0
+Candidatus Hepatincola,58,0,,0,,0.0
+Candidatus Hepatoplasma,59,0,,0,,0.0
+Candidatus Isobeggiatoa,60,0,,0,,0.0
+Candidatus Liberibacter,61,0,,0,,0.0
+Syntrophomonas,62,22,Lechevalieria,58,62.0,0.539
+Flavitalea,62,16,Alloactinosynnema,72,62.0,0.659
+wb1-P19,62,15,Alloactinosynnema,72,62.0,0.663
+Alloactinosynnema,62,11,Bact-08,100,62.0,0.89
+Bact-08,62,11,Alloactinosynnema,100,62.0,0.89
+Lechevalieria,62,11,OLB17,100,62.0,0.89
+Mf105b01,62,11,Alloactinosynnema,100,62.0,0.89
+OLB17,62,11,Lechevalieria,100,62.0,0.89
+Parafilimonas,62,11,Lechevalieria,100,62.0,0.89
+Rubrivirga,62,11,Alloactinosynnema,100,62.0,0.89
+Pseudonocardia,62,3,Ensifer,32,62.0,0.324
+Ensifer,62,2,Pseudonocardia,32,62.0,0.324
+Candidatus Marithrix,63,0,,0,,0.0
+Candidatus Midichloria,64,0,,0,,0.0
+Candidatus Odyssella,65,0,,0,,0.0
+Candidatus Pelagibacter,66,0,,0,,0.0
+Candidatus Piscichlamydia,67,0,,0,,0.0
+Candidatus Rhodoluna,68,0,,0,,0.0
+Candidatus Symbiothrix,69,0,,0,,0.0
+Candidatus Tremblaya,70,0,,0,,0.0
+Cannabis sativa (hemp),71,0,,0,,0.0
+Cecembia,72,0,,0,,0.0
+Cellulosimicrobium,73,0,,0,,0.0
+Chelatococcus,74,0,,0,,0.0
+Chelatococcus sp. P-117,75,0,,0,,0.0
+Chlamydophila,76,0,,0,,0.0
+Chlorobium,77,0,,0,,0.0
+Chlorochromatium,78,0,,0,,0.0
+Chloroflexus,79,0,,0,,0.0
+Chlorogloeopsis,80,0,,0,,0.0
+Chondromyces,81,0,,0,,0.0
+Chromohalobacter,82,0,,0,,0.0
+Chroococcidiopsis,83,0,,0,,0.0
+Cobetia,84,0,,0,,0.0
+Cohaesibacter,85,0,,0,,0.0
+Congregibacter,86,0,,0,,0.0
+Coprothermobacter,87,0,,0,,0.0
+Croceitalea,88,0,,0,,0.0
+Cryomorpha,89,0,,0,,0.0
+Cryptanaerobacter,90,0,,0,,0.0
+Cyanobium,91,0,,0,,0.0
+Cyanobium sp. JJ19-11,92,0,,0,,0.0
+Cyanobium sp. JJ22K,93,0,,0,,0.0
+Cyanobium sp. JJ9-5,94,0,,0,,0.0
+Cyanobium sp. JJM10D5,95,0,,0,,0.0
+Cyanobium sp. PCC 7009,96,0,,0,,0.0
+Cyanobium sp. Suigetsu-CG3,97,0,,0,,0.0
+Cyanobium sp. Suigetsu-CR3,98,0,,0,,0.0
+Cyanobium sp. Suigetsu-CR4,99,0,,0,,0.0
+Cyanobium sp. Y0011,100,0,,0,,0.0
+Cyanothece,101,0,,0,,0.0
+Cycas taitungensis,102,0,,0,,0.0
+Cycloclasticus,103,0,,0,,0.0
+Cystobacter ferrugineus,104,0,,0,,0.0
+Daeguia,105,0,,0,,0.0
+Deferrisoma,106,0,,0,,0.0
+Denitrobacterium,107,0,,0,,0.0
+Desulfatiferula,108,0,,0,,0.0
+Desulfitibacter,109,0,,0,,0.0
+Desulfobacterium,110,0,,0,,0.0
+Desulfococcus,111,0,,0,,0.0
+Desulfofaba,112,0,,0,,0.0
+Desulfofrigus,113,0,,0,,0.0
+Desulfosalsimonas,114,0,,0,,0.0
+Desulfothermus,115,0,,0,,0.0
+Desulfotignum,116,0,,0,,0.0
+Desulfotomaculum,117,0,,0,,0.0
+Desulfurispora,118,0,,0,,0.0
+Desulfurobacterium,119,0,,0,,0.0
+Desulfuromonas,120,0,,0,,0.0
+Desulfuromusa,121,0,,0,,0.0
+Dethiosulfovibrio,122,0,,0,,0.0
+Dolichospermum flos-aquae,123,0,,0,,0.0
+Ectothiorhodospira,124,0,,0,,0.0
+Ehrlichia,125,0,,0,,0.0
+Enteractinococcus,126,0,,0,,0.0
+Entomoplasma,127,0,,0,,0.0
+Erythrobacter,128,0,,0,,0.0
+Eutrema salsugineum,129,0,,0,,0.0
+Ewingella,130,0,,0,,0.0
+Fabibacter,131,0,,0,,0.0
+Fangia,132,0,,0,,0.0
+Fastidiosipila,133,0,,0,,0.0
+Ferrimicrobium,134,0,,0,,0.0
+Finegoldia,135,0,,0,,0.0
+Fodinicola,136,0,,0,,0.0
+Formosa,137,0,,0,,0.0
+Fulvimonas,138,0,,0,,0.0
+Gelidibacter,139,0,,0,,0.0
+Gelria,140,0,,0,,0.0
+Geoalkalibacter,141,0,,0,,0.0
+Geothermobacter,142,0,,0,,0.0
+Gillisia,143,0,,0,,0.0
+Gilvimarinus,144,0,,0,,0.0
+Gracilimonas,145,0,,0,,0.0
+Granulosicoccus,146,0,,0,,0.0
+Hahella,147,0,,0,,0.0
+Haliea,148,0,,0,,0.0
+Halochromatium,149,0,,0,,0.0
+Haloferula,150,0,,0,,0.0
+Halothiobacillus,151,0,,0,,0.0
+Halovibrio,152,0,,0,,0.0
+Henriciella,153,0,,0,,0.0
+Hippea,154,0,,0,,0.0
+Hoeflea,155,0,,0,,0.0
+Holophaga sp. oral clone CA002,156,0,,0,,0.0
+Holospora,157,0,,0,,0.0
+Huperzia lucidula (shining club moss),158,0,,0,,0.0
+Hydra magnipapillata,159,0,,0,,0.0
+Hydrogenivirga,160,0,,0,,0.0
+Hydrogenobacter,161,0,,0,,0.0
+Hydrotalea,162,0,,0,,0.0
+Hyunsoonleella,163,0,,0,,0.0
+Idiomarina,164,0,,0,,0.0
+Jonesia,165,0,,0,,0.0
+Kocuria,166,0,,0,,0.0
+Kushneria,167,0,,0,,0.0
+LD28 freshwater group,168,0,,0,,0.0
+Labrenzia,169,0,,0,,0.0
+Laceyella,170,0,,0,,0.0
+Lampropedia,171,0,,0,,0.0
+Leptolyngbya,172,0,,0,,0.0
+Leptospirillum,173,0,,0,,0.0
+Leptothrix sp. MBIC3364,174,0,,0,,0.0
+Limibacter,175,0,,0,,0.0
+Lishizhenia,176,0,,0,,0.0
+Litoricola,177,0,,0,,0.0
+Loktanella,178,0,,0,,0.0
+Lutispora,179,0,,0,,0.0
+Lyngbya,180,0,,0,,0.0
+M2PB4-61 termite group,181,0,,0,,0.0
+MSBL7,182,0,,0,,0.0
+MWH-UniP1 aquatic group,183,0,,0,,0.0
+Maribacter,184,0,,0,,0.0
+Maricaulis,185,0,,0,,0.0
+Marinicella,186,0,,0,,0.0
+Marinilabilia,187,0,,0,,0.0
+Mariniradius,188,0,,0,,0.0
+Marinobacterium,189,0,,0,,0.0
+Maritimibacter,190,0,,0,,0.0
+Marivirga,191,0,,0,,0.0
+Meganema,192,0,,0,,0.0
+Melioribacter,193,0,,0,,0.0
+Merismopedia,194,0,,0,,0.0
+Mesoplasma,195,0,,0,,0.0
+Methylarcula,196,0,,0,,0.0
+Methylobacterium,197,0,,0,,0.0
+Methylosinus trichosporium,198,0,,0,,0.0
+Methylothermus,199,0,,0,,0.0
+Microbulbifer,200,0,,0,,0.0
+Microcoleus,201,0,,0,,0.0
+Microcoleus antarcticus UTCC 474,202,0,,0,,0.0
+Microcoleus rushforthii UTCC 296,203,0,,0,,0.0
+Microcystis,204,0,,0,,0.0
+Microscilla,205,0,,0,,0.0
+Microterricola,206,0,,0,,0.0
+Moorella,207,0,,0,,0.0
+Murdochiella,208,0,,0,,0.0
+Myxococcus sp. 116781,209,0,,0,,0.0
+NS2b marine group,210,0,,0,,0.0
+NS3a marine group,211,0,,0,,0.0
+NS5 marine group,212,0,,0,,0.0
+NS7 marine group,213,0,,0,,0.0
+Nannochloropsis oceanica,214,0,,0,,0.0
+Neptunomonas,215,0,,0,,0.0
+Nitrospina,216,0,,0,,0.0
+Nodosilinea sp. 0BB30S02,217,0,,0,,0.0
+Nodularia,218,0,,0,,0.0
+Nonlabens,219,0,,0,,0.0
+Nonomuraea,220,0,,0,,0.0
+Nostoc,221,0,,0,,0.0
+Notothylas orbicularis,222,0,,0,,0.0
+ADurb.Bin063-1,223,444,mle1-7,74,223.0,0.439
+Rubrobacter,223,431,Singulisphaera,90,223.0,0.451
+DSSD61,223,427,mle1-7,83,223.0,0.454
+Singulisphaera,223,427,Rubrobacter,90,223.0,0.449
+mle1-7,223,427,DSSD61,83,223.0,0.447
+Pir4 lineage,223,407,mle1-7,71,223.0,0.417
+Sulfuricurvum,223,407,Gaiella,67,54.0,0.422
+Sva0081 sediment group,223,407,ADurb.Bin063-1,73,223.0,0.435
+CM1G08,223,405,Defluviicoccus,81,223.0,0.428
+Defluviicoccus,223,400,DSSD61,83,223.0,0.444
+Geothrix,223,398,Rivicola,61,223.0,0.412
+Hypnocyclicus,223,396,Megamonas,68,223.0,0.427
+Porticoccus,223,395,AAP99,64,54.0,0.408
+Nannocystis,223,394,Haliangium,68,54.0,0.42
+Candidatus Competibacter,223,393,Megamonas,62,223.0,0.412
+[Desulfobacterium] catecholicum group,223,392,ADurb.Bin063-1,66,223.0,0.407
+Rhodoplanes,223,389,Rubrobacter,79,223.0,0.431
+Rivicola,223,387,ADurb.Bin118,70,54.0,0.422
+BSV13,223,386,Geobacter,68,223.0,0.419
+Lachnospiraceae UCG-008,223,380,ADurb.Bin063-1,64,223.0,0.415
+Rubritepida,223,380,Singulisphaera,88,223.0,0.434
+Pseudorhodoplanes,223,379,Singulisphaera,73,223.0,0.42
+cr616,223,378,Pedosphaera,78,54.0,0.432
+Blastopirellula,223,375,Rhodoplanes,70,223.0,0.421
+Marinimicrobium,223,373,Haliangium,63,54.0,0.41
+Geobacter,223,362,BSV13,68,223.0,0.418
+Bauldia,223,354,Sulfuricurvum,64,223.0,0.414
+DEV008,223,354,ADurb.Bin063-1,68,223.0,0.421
+Megamonas,223,351,Hypnocyclicus,68,223.0,0.419
+Sumerlaea,223,349,Rubrobacter,66,223.0,0.412
+Galbitalea,223,345,DSSD61,64,223.0,0.404
+Oceanibaculum,223,345,DSSD61,77,223.0,0.43
+Leptotrichia,223,339,Pseudolabrys,57,54.0,0.401
+Clade Ia,223,338,DSSD61,72,223.0,0.421
+Falsirhodobacter,223,335,Lacihabitans,59,54.0,0.397
+oc32,223,334,Rubrobacter,62,223.0,0.394
+Aquimonas,223,329,ADurb.Bin063-1,57,223.0,0.38
+Ignavibacterium,223,328,ADurb.Bin063-1,65,223.0,0.403
+Oleiphilus,223,325,Defluviicoccus,61,223.0,0.415
+Barnesiella,223,323,Odoribacter,61,223.0,0.406
+IS-44,223,321,mle1-7,61,223.0,0.403
+Proteocatella,223,319,Selenomonas,66,223.0,0.401
+Desulfobulbus,223,317,Geobacter,56,223.0,0.393
+UTBCD1,223,315,Rubritepida,77,223.0,0.424
+[Eubacterium] hallii group,223,313,Hypnocyclicus,60,223.0,0.397
+Desulfatiglans,223,309,Sva0081 sediment group,59,223.0,0.417
+Ferritrophicum,223,307,Acidothermus,60,223.0,0.394
+Sporocytophaga,223,298,Reichenbachiella,69,223.0,0.415
+Sulfurisoma,223,298,[Desulfobacterium] catecholicum group,56,223.0,0.382
+Pseudarcobacter,223,296,Rivicola,60,223.0,0.37
+Adhaeribacter,223,292,Sporocytophaga,69,223.0,0.41
+Odoribacter,223,291,Lachnospira,63,223.0,0.396
+Acidothermus,223,289,Ferritrophicum,60,223.0,0.384
+Selenomonas,223,289,Proteocatella,66,223.0,0.392
+Acetoanaerobium,223,288,Laribacter,61,223.0,0.392
+Subgroup 10,223,285,Sulfuricurvum,56,223.0,0.381
+Lentimicrobium,223,281,Marinimicrobium,54,223.0,0.397
+Georgfuchsia,223,266,Oceanibaculum,58,223.0,0.403
+Ellin516,223,265,Ignavibacterium,57,223.0,0.385
+Candidatus Udaeobacter,223,263,Rubrobacter,59,223.0,0.384
+Permianibacter,223,263,Rubrobacter,55,223.0,0.395
+Desulfatirhabdium,223,261,Acidothermus,54,223.0,0.382
+[Cytophaga] xylanolytica group,223,259,Proteiniclasticum,59,223.0,0.4
+Candidatus Anammoximicrobium,223,258,Proteiniclasticum,58,223.0,0.387
+Paludibacter,223,256,Singulisphaera,53,223.0,0.387
+Desulfovibrio,223,254,Hypnocyclicus,53,223.0,0.365
+Succinivibrio,223,252,[Eubacterium] ventriosum group,65,227.0,0.376
+Magnetospira,223,251,Rubritepida,69,223.0,0.419
+Cetobacterium,223,249,Nannocystis,52,223.0,0.374
+possible genus 04,223,248,Bauldia,55,223.0,0.38
+Candidatus Alysiosphaera,223,243,ADurb.Bin063-1,57,223.0,0.369
+Christensenellaceae R-7 group,223,243,Faecalibacterium,54,223.0,0.391
+Solirubrobacter,223,243,Immundisolibacter,55,223.0,0.381
+Sulfurifustis,223,238,Oleiphilus,51,223.0,0.384
+Turneriella,223,237,Candidatus Competibacter,52,223.0,0.388
+Nakamurella,223,234,Barnesiella,54,223.0,0.374
+Gardnerella,223,230,Megamonas,53,223.0,0.378
+Macellibacteroides,223,230,Rivicola,58,223.0,0.393
+Proteiniclasticum,223,230,[Cytophaga] xylanolytica group,59,223.0,0.398
+Lachnoclostridium,223,228,Megamonas,60,223.0,0.375
+Dorea,223,227,Candidatus Microthrix,54,227.0,0.376
+Desulfobacca,223,224,Syntrophorhabdus,53,223.0,0.379
+Sulfurospirillum,223,224,Sulfurisoma,56,223.0,0.385
+CAG-56,223,223,Desulfatiglans,58,223.0,0.376
+Dechlorosoma,223,223,Leeia,52,54.0,0.364
+Phycisphaera,223,222,BSV13,52,223.0,0.377
+Smithella,223,219,Barnesiella,52,223.0,0.372
+Oikopleura,223,214,OM75 clade,53,223.0,0.38
+Anaerovorax,223,213,Falsirhodobacter,52,223.0,0.371
+Syntrophorhabdus,223,213,Desulfobacca,53,223.0,0.379
+Puia,223,209,UTBCD1,77,223.0,0.4
+Lachnospira,223,208,Odoribacter,63,223.0,0.376
+Mitsuokella,223,207,[Eubacterium] ventriosum group,75,227.0,0.373
+Alistipes,223,206,Fusicatenibacter,61,223.0,0.391
+CI75cm.2.12,223,205,Defluviicoccus,66,223.0,0.403
+Herminiimonas,223,202,s3t2d-1089,59,54.0,0.384
+Subdoligranulum,223,202,Blautia,65,223.0,0.387
+Erysipelothrix,223,200,Geobacter,53,223.0,0.364
+Incertae Sedis,223,198,Verruc-01,48,227.0,0.356
+OM75 clade,223,197,Puia,75,223.0,0.426
+Clostridium sensu stricto 9,223,195,Acetoanaerobium,59,223.0,0.373
+Anaerolinea,223,191,Sulfuricurvum,50,223.0,0.37
+Bacteroides,223,191,Parabacteroides,61,223.0,0.381
+Ellin517,223,190,Defluviicoccus,52,223.0,0.389
+Sva0996 marine group,223,190,Sinobacterium,54,223.0,0.36
+Fusicatenibacter,223,188,Ruminococcus,61,223.0,0.391
+Anaerovibrio,223,187,[Eubacterium] hallii group,54,223.0,0.37
+Parvibium,223,186,IS-44,56,223.0,0.363
+Syntrophus,223,185,Desulfobulbus,46,223.0,0.359
+Clostridium sensu stricto 1,223,180,Blautia,52,223.0,0.373
+Candidatus Xiphinematobacter,223,179,Oxalobacter,48,223.0,0.359
+Stenotrophobacter,223,177,Sediminibacter,55,223.0,0.371
+Sinobacterium,223,174,Desulfatiglans,57,223.0,0.384
+pLW-20,223,173,Ellin516,54,223.0,0.368
+NK4A214 group,223,172,Portibacter,52,227.0,0.356
+Dolosigranulum,223,170,Blastopirellula,48,223.0,0.371
+Ferribacterium,223,169,Geothrix,50,223.0,0.353
+Porphyromonas,223,169,Alloprevotella,56,223.0,0.37
+Denitratisoma,223,166,DSSD61,50,223.0,0.36
+Ellin6055,223,165,Rhodoplanes,49,223.0,0.376
+Gleocapsa,223,164,Eubacterium,53,227.0,0.357
+Spirochaeta,223,164,Gleocapsa,51,223.0,0.374
+Formivibrio,223,163,BSV13,46,223.0,0.373
+Megasphaera,223,163,Selenomonas,55,223.0,0.364
+[Ruminococcus] gauvreauii group,223,163,UCG-005,59,223.0,0.378
+Acetobacteroides,223,161,Geobacter,49,223.0,0.367
+Fusibacter,223,160,[Caedibacter] taeniospiralis group,48,223.0,0.359
+Oxalobacter,223,160,Reichenbachiella,52,223.0,0.366
+Rhodopila,223,158,Bauldia,52,223.0,0.358
+Simplicispira,223,158,Comamonas,53,54.0,0.351
+Pseudanabaena PCC-6802,223,157,[Eubacterium] ventriosum group,53,227.0,0.365
+Laribacter,223,154,Acetoanaerobium,61,223.0,0.357
+AKYG587,223,149,MSBL3,57,227.0,0.36
+Agathobacter,223,149,Parabacteroides,64,223.0,0.4
+Arcobacter,223,149,Bacteroides,53,223.0,0.375
+Coprococcus,223,148,Anaerostipes,54,223.0,0.376
+Sterolibacterium,223,146,pLW-20,53,223.0,0.354
+Blautia,223,144,Parabacteroides,67,223.0,0.407
+DSSF69,223,143,Magnetospira,56,223.0,0.42
+Beggiatoa,223,142,AKYG587,54,223.0,0.358
+Lachnospiraceae ND3007 group,223,139,UCG-002,58,223.0,0.386
+Lachnospiraceae NK4A136 group,223,136,Roseburia,49,223.0,0.365
+Desulfomonile,223,134,Ferritrophicum,49,223.0,0.362
+Reichenbachiella,223,133,Sporocytophaga,69,223.0,0.393
+Veillonella,223,133,Alloprevotella,52,223.0,0.369
+Desulfomicrobium,223,131,[Cytophaga] xylanolytica group,45,223.0,0.358
+Sulfurimonas,223,130,Candidatus Methylomirabilis,48,227.0,0.364
+Dialister,223,129,Roseburia,51,223.0,0.359
+UCG-005,223,128,[Ruminococcus] gauvreauii group,59,223.0,0.363
+Leucobacter,223,126,Rivicola,47,223.0,0.345
+Parabacteroides,223,126,Blautia,67,223.0,0.41
+Candidatus Thiobios,223,125,Magnetospira,56,223.0,0.401
+Roseburia,223,125,Blautia,66,223.0,0.393
+Parasutterella,223,124,Selenomonas,56,223.0,0.358
+Sediminibacter,223,123,Candidatus Electronema,63,227.0,0.369
+Immundisolibacter,223,121,Labrys,55,223.0,0.367
+Actinomyces,223,117,Rothia,55,54.0,0.34
+Prevotella,223,116,Parabacteroides,63,223.0,0.383
+[Eubacterium] eligens group,223,116,Mitsuokella,54,223.0,0.368
+[Ruminococcus] torques group,223,115,[Ruminococcus] gauvreauii group,54,223.0,0.372
+Butyricimonas,223,113,Selenomonas,51,223.0,0.357
+TM7a,223,112,Acetoanaerobium,46,223.0,0.344
+Phascolarctobacterium,223,111,Parabacteroides,53,223.0,0.376
+Turicibacter,223,111,Clostridium sensu stricto 9,48,223.0,0.349
+DMER64,223,110,Pelosinus,57,227.0,0.361
+Ekhidna,223,109,Brevinema,56,227.0,0.354
+Victivallis,223,107,Adlercreutzia,46,227.0,0.35
+Faecalibacterium,223,106,Blautia,65,223.0,0.41
+Luteitalea,223,106,Anaerolinea,45,223.0,0.348
+Collinsella,223,105,Bifidobacterium,56,223.0,0.385
+Plot4-2H12,223,105,OM75 clade,63,223.0,0.401
+Ruminococcus,223,105,Bifidobacterium,63,223.0,0.384
+Citrobacter,223,104,Collinsella,50,223.0,0.37
+Corynebacterium,223,104,Staphylococcus,48,223.0,0.351
+Leptolinea,223,104,Gleocapsa,52,223.0,0.345
+Anaerostipes,223,103,Blautia,63,223.0,0.402
+Lachnospiraceae UCG-004,223,103,Acetoanaerobium,51,223.0,0.361
+Macromonas,223,102,SEEP-SRB1,53,227.0,0.346
+KCM-B-112,223,101,Megasphaera,52,223.0,0.367
+Marispirillum,223,99,Xylella,57,227.0,0.369
+Desulfurivibrio,223,96,Stomatobaculum,58,227.0,0.355
+[Aquaspirillum] arcticum group,223,96,s3t2d-1089,44,54.0,0.343
+Yonghaparkia,223,95,Candidatus Midichloria mitochondrii IricVA,40,223.0,0.337
+UCG-002,223,94,Fusicatenibacter,58,223.0,0.387
+Chryseoglobus,223,93,Falsirhodobacter,42,223.0,0.335
+Neisseria,223,93,DSSD61,45,223.0,0.341
+Klebsiella,223,89,Enterobacter,62,223.0,0.38
+Phaeocystidibacter,223,89,Salinispira,46,227.0,0.347
+Sutterella,223,89,Blautia,46,223.0,0.353
+Vitreoscilla,223,88,Ignavibacterium,47,223.0,0.359
+possible genus 03,223,88,Acetobacteroides,47,223.0,0.352
+Alloprevotella,223,85,Porphyromonas,56,223.0,0.372
+Anaeromusa-Anaeroarcus,223,83,DMER64,43,223.0,0.337
+Dokdonella,223,83,Oleiphilus,48,223.0,0.336
+Methylomonas,223,83,Sva0081 sediment group,48,223.0,0.346
+Pseudaminobacter,223,82,[Eubacterium] ventriosum group,44,227.0,0.342
+Syntrophobacter,223,82,Lapillicoccus,51,227.0,0.355
+Escherichia-Shigella,223,81,Klebsiella,53,223.0,0.355
+Labrys,223,81,Immundisolibacter,55,223.0,0.369
+Starkeya,223,79,Polycyclovorans,51,227.0,0.35
+bacterium,223,78,Methyloglobulus,45,227.0,0.346
+Duganella,223,77,Janthinobacterium,60,227.0,0.349
+Trichococcus,223,77,Faecalibacterium,58,223.0,0.376
+Parvibaculum,223,76,Candidatus Paraholospora,48,223.0,0.345
+Candidatus Midichloria mitochondrii IricVA,223,75,Odoribacter,50,223.0,0.357
+Dichotomicrobium,223,73,Candidatus Thiobios,50,223.0,0.358
+Sulfuricella,223,73,Desulfovirga,53,227.0,0.353
+Catenibacterium,223,71,UCG-002,50,223.0,0.359
+Blastochloris,223,68,Oceanibaculum,52,223.0,0.378
+Butyricicoccus,223,68,[Eubacterium] oxidoreducens group,54,227.0,0.346
+Roseibacillus,223,68,Ferritrophicum,47,223.0,0.336
+Abditibacterium,223,67,MM1,46,227.0,0.341
+Bifidobacterium,223,67,Ruminococcus,63,223.0,0.41
+Rikenellaceae RC9 gut group,223,67,Gleocapsa,45,223.0,0.34
+Tepidiphilus,223,67,Pseudanabaena PCC-6802,46,223.0,0.346
+Akkermansia,223,66,Anaerostipes,53,223.0,0.363
+Thauera,223,65,Rivicola,48,223.0,0.347
+Streptococcus,223,63,Corynebacterium,47,223.0,0.346
+Erysipelotrichaceae UCG-003,223,62,Z20,46,227.0,0.337
+Acetobacterium,223,61,[Ruminococcus] gauvreauii group,44,223.0,0.339
+Haemophilus,223,61,Aggregatibacter,48,223.0,0.354
+Lachnospiraceae FCS020 group,223,61,Thiocapsa,47,227.0,0.354
+Lactobacillus,223,61,Parabacteroides,52,223.0,0.366
+Allobacillus,223,60,Imtechella,66,223.0,0.367
+Enterobacter,223,55,Klebsiella,62,223.0,0.365
+Sphingosinicella,223,53,Nitratireductor,44,54.0,0.322
+Micrococcus,223,50,Staphylococcus,44,223.0,0.34
+Enterococcus,223,49,Parabacteroides,55,223.0,0.394
+Dechlorobacter,223,48,Fretibacterium,44,227.0,0.338
+Stella,223,48,Pleurocapsa PCC-7319,43,227.0,0.328
+Rhodoluna,223,45,Klebsiella,42,223.0,0.347
+Schumannella,223,41,Lachnospiraceae UCG-003,42,227.0,0.321
+Romboutsia,223,40,Subdoligranulum,44,223.0,0.347
+Propionispira,223,39,Mitsuokella,46,223.0,0.346
+Candidatus Limnoluna,223,38,BSV13,45,223.0,0.343
+Roseovarius,223,37,Phascolarctobacterium,48,223.0,0.355
+Acidaminobacter,223,36,Macellibacteroides,43,223.0,0.34
+Imtechella,223,36,Allobacillus,66,223.0,0.364
+Zoogloea,223,36,Arcobacter,46,223.0,0.358
+Fusobacterium,223,35,Haemophilus,43,223.0,0.344
+Treponema,223,35,Family XIII AD3011 group,53,227.0,0.342
+Gemella,223,34,Veillonella,46,223.0,0.343
+Aggregatibacter,223,32,Haemophilus,48,223.0,0.353
+Aquicella,223,32,Dolosigranulum,40,223.0,0.329
+Clostridium sensu stricto 12,223,32,[Eubacterium] ventriosum group,46,227.0,0.341
+Cloacibacterium,223,31,Ochrobactrum,39,294.0,0.326
+Empedobacter,223,30,[Eubacterium] ventriosum group,51,227.0,0.347
+Lachnospiraceae NC2004 group,223,30,[Eubacterium] oxidoreducens group,68,227.0,0.359
+MWH-Ta3,223,29,Anaerovibrio,42,223.0,0.337
+Mucilaginibacter,223,29,Syntrophorhabdus,38,223.0,0.333
+Ohtaekwangia,223,28,Desulfopila,43,227.0,0.333
+Ornithinibacter,223,28,Citrobacter,42,223.0,0.333
+Staphylococcus,223,28,Corynebacterium,48,223.0,0.347
+Chitinimonas,223,27,Methylomonas,44,223.0,0.34
+Citrifermentans,223,26,Sulfurisoma,40,223.0,0.331
+Lactococcus,223,26,Photobacterium,43,227.0,0.362
+Methylobacter,223,26,Candidatus Protochlamydia,48,54.0,0.36
+Methylococcus,223,26,Aureibacter tunicatorum,44,227.0,0.34
+Aureimonas,223,25,Syntrophus,43,223.0,0.334
+Brachybacterium,223,24,KCM-B-112,44,223.0,0.336
+Candidatus Paraholospora,223,23,Parvibaculum,48,223.0,0.389
+Roseimicrobium,223,23,Pir4 lineage,37,223.0,0.321
+Candidatus Metachlamydia,223,21,Parvibaculum,46,223.0,0.342
+[Caedibacter] taeniospiralis group,223,20,Fusibacter,48,223.0,0.353
+Limimaricola,223,18,BSV13,43,223.0,0.347
+Acinetobacter,223,17,Massilia,40,54.0,0.313
+Simkania,223,17,Methylobacter,44,223.0,0.333
+Streptomyces,223,16,Collinsella,41,223.0,0.354
+Gordonia,223,14,Sumerlaea,45,223.0,0.357
+Magnetococcus,223,14,Oceanibaculum,39,223.0,0.338
+Roseococcus,223,14,Flectobacillus,41,223.0,0.337
+Clostridium sensu stricto 13,223,13,Macellibacteroides,36,223.0,0.326
+Enhydrobacter,223,13,Lactobacillus,36,223.0,0.327
+Sulfurirhabdus,223,13,WCHB1-32,37,54.0,0.331
+Aquaspirillum,223,12,Zoogloea,41,223.0,0.344
+Iodobacter,223,11,Magnetospirillum,39,294.0,0.322
+Chlorella heliozoae,223,10,Roseococcus,40,223.0,0.344
+Malikia,223,10,Methylobacter,39,223.0,0.333
+Microvirga,223,10,UCG-002,36,223.0,0.328
+Methylobacillus,223,8,Pseudofulvimonas,38,227.0,0.326
+Flectobacillus,223,7,Roseococcus,41,223.0,0.34
+Psychrobacter,223,7,Veillonella,35,223.0,0.318
+Extensimonas,223,6,Dechlorosoma,38,223.0,0.331
+Planctopirus,223,5,Succinivibrio,36,223.0,0.329
+Mycoplasma,223,4,Methylomarinum,35,227.0,0.323
+Paraperlucidibaca,223,4,[Agitococcus] lubricus group,32,54.0,0.309
+Sphingobacterium,223,4,Citricoccus,42,227.0,0.34
+Celerinatantimonas,223,3,Simkania,44,223.0,0.386
+Micromonospora,223,3,Acetoanaerobium,39,223.0,0.379
+Chromobacterium,223,1,Aquaspirillum,32,223.0,0.32
+Oceanospirillum,224,0,,0,,0.0
+Oscillatoria,225,0,,0,,0.0
+PRD01a011B,226,0,,0,,0.0
+[Eubacterium] ventriosum group,227,259,Mitsuokella,75,223.0,0.399
+Paraprevotella,227,176,Candidatus Microthrix,52,227.0,0.368
+Haloactinobacterium,227,174,Defluviitaleaceae UCG-011,86,227.0,0.489
+Adlercreutzia,227,171,Candidatus Microthrix,52,227.0,0.353
+Candidatus Soleaferrea,227,159,Flaviflexus,83,227.0,0.445
+Holdemanella,227,155,Azospirillum sp. 47_25,55,227.0,0.376
+UCG-003,227,148,W5,73,227.0,0.443
+Parviterribacter,227,147,UCG-003,57,227.0,0.401
+Miniimonas,227,146,Flaviflexus,84,227.0,0.452
+Defluviitaleaceae UCG-011,227,144,Haloactinobacterium,86,227.0,0.45
+Candidatus Microthrix,227,143,Dorea,54,223.0,0.351
+Desulforegula,227,143,Candidatus Cloacimonas,80,227.0,0.368
+Lachnospiraceae AC2044 group,227,143,Haloactinobacterium,72,227.0,0.418
+XBB1006,227,141,Haloactinobacterium,59,227.0,0.397
+Butyrivibrio,227,138,Negativibacillus,59,227.0,0.401
+Propionicicella,227,138,Thermostaphylospora,81,227.0,0.491
+Alkalibacterium,227,136,Frankia,67,227.0,0.44
+Thymallus thymallus (grayling),227,135,Sedimentibacter,75,227.0,0.489
+Senegalimassilia,227,134,Lachnospiraceae AC2044 group,61,227.0,0.403
+Flaviflexus,227,132,Miniimonas,84,227.0,0.507
+Z20,227,132,Lapillicoccus,65,227.0,0.415
+Thioalkalispira-Sulfurivermis,227,130,Anaerolinea,50,223.0,0.349
+Zymophilus,227,130,Negativibacillus,51,227.0,0.354
+W5,227,129,Longilinea,73,227.0,0.481
+Sedimentibacter,227,128,Thymallus thymallus (grayling),75,227.0,0.433
+Desulfoprunum,227,126,Miniimonas,69,227.0,0.446
+Lapillicoccus,227,126,Z20,65,227.0,0.405
+BCf9-17 termite group,227,123,Crossiella,100,227.0,0.539
+Borreliella,227,123,Plasticicumulans,100,227.0,0.539
+Candidatus Caldatribacterium,227,123,Plasticicumulans,100,227.0,0.539
+Crossiella,227,123,BCf9-17 termite group,100,227.0,0.539
+Desulfatitalea,227,123,Plasticicumulans,100,227.0,0.539
+Lachnospiraceae NK4B4 group,227,123,BCf9-17 termite group,100,227.0,0.539
+M2PT2-76 termite group,227,123,Plasticicumulans,100,227.0,0.539
+Microcoleus SAG 1449-1a,227,123,Plasticicumulans,100,227.0,0.539
+Pelagibius,227,123,Plasticicumulans,100,227.0,0.539
+Pir3 lineage,227,123,Plasticicumulans,100,227.0,0.539
+Plasticicumulans,227,123,Borreliella,100,227.0,0.539
+Shimwellia,227,123,Plasticicumulans,100,227.0,0.539
+Tepidicella,227,123,Plasticicumulans,100,227.0,0.539
+Tetragenococcus,227,123,Plasticicumulans,100,227.0,0.539
+Thermobifida,227,123,Plasticicumulans,100,227.0,0.539
+U29-B03,227,123,Plasticicumulans,100,227.0,0.539
+UCG-008,227,123,BCf9-17 termite group,100,227.0,0.539
+[Eubacterium] ruminantium group,227,123,BCf9-17 termite group,100,227.0,0.539
+Paeniclostridium,227,120,Thymallus thymallus (grayling),64,227.0,0.406
+Thermostaphylospora,227,120,Propionicicella,81,227.0,0.438
+Aetherobacter,227,118,Microbispora,59,227.0,0.342
+Acidaminococcus,227,115,Family XIII UCG-001,57,227.0,0.383
+[Eubacterium] brachy group,227,115,[Cytophaga] xylanolytica group,46,223.0,0.335
+Candidatus Cloacimonas,227,114,Desulforegula,80,227.0,0.409
+Longilinea,227,114,Fictibacillus,74,227.0,0.428
+Elusimicrobium,227,113,Coprobacter,76,227.0,0.422
+Blvii28 wastewater-sludge group,227,112,Flaviflexus,63,227.0,0.403
+Cloacibacillus,227,112,UBA1819,100,227.0,0.471
+Lactivibrio,227,112,Plasticicumulans,71,227.0,0.486
+UBA1819,227,111,Cloacibacillus,100,227.0,0.473
+Bilophila,227,110,Proteiniphilum,54,227.0,0.337
+CAG-352,227,110,Negativibacillus,65,227.0,0.404
+Negativibacillus,227,110,Coprobacter,72,227.0,0.479
+Azospirillum sp. 47_25,227,109,Eubacterium,56,227.0,0.396
+Dasania,227,107,Thiohalophilus,65,227.0,0.409
+Luedemannella,227,107,Propionicicella,51,227.0,0.354
+Terrisporobacter,227,107,Blvii28 wastewater-sludge group,55,227.0,0.348
+Methyloglobulus,227,106,Sedimentibacter,57,227.0,0.381
+Verruc-01,227,105,Desulfocapsa,57,227.0,0.347
+Coprobacter,227,104,Elusimicrobium,76,227.0,0.417
+Pleurocapsa PCC-7319,227,104,Haloactinobacterium,65,227.0,0.41
+Sh765B-TzT-35,227,102,Syntrophorhabdus,46,223.0,0.331
+Urania-1B-19 marine sediment group,227,102,Terrabacter,58,227.0,0.409
+MSBL3,227,101,AKYG587,57,223.0,0.341
+Anaerococcus octavius,227,100,P3OB-51,80,227.0,0.454
+Criblamydia,227,100,Globicatella,100,227.0,0.501
+Globicatella,227,100,Criblamydia,100,227.0,0.501
+Isosphaera,227,100,Criblamydia,100,227.0,0.501
+Oceanisphaera,227,100,Criblamydia,100,227.0,0.501
+Plesiocystis,227,100,Criblamydia,100,227.0,0.501
+Prevotellaceae NK3B31 group,227,100,Azospirillum sp. 47_25,53,227.0,0.342
+Pseudocitrobacter,227,100,Criblamydia,100,227.0,0.501
+Raoultibacter,227,100,BCf9-17 termite group,75,227.0,0.511
+Sharpea,227,100,Criblamydia,100,227.0,0.501
+Shuttleworthia,227,100,Criblamydia,100,227.0,0.501
+Thiopseudomonas,227,100,Criblamydia,100,227.0,0.501
+Marvinbryantia,227,98,Thermovirga,53,227.0,0.35
+Thermovirga,227,98,Plasticicumulans,59,227.0,0.45
+Tyzzerella,227,98,Candidatus Methylomirabilis,68,227.0,0.399
+Family XIII UCG-001,227,97,Alkalibacterium,58,227.0,0.42
+Eubacterium,227,96,[Eubacterium] oxidoreducens group,75,227.0,0.426
+Microbispora,227,94,Planotetraspora,66,227.0,0.447
+Thermoanaerobaculum,227,94,Meiothermus,55,227.0,0.378
+Aquisphaera,227,93,Fictibacillus,100,227.0,0.492
+Fictibacillus,227,93,Aquisphaera,100,227.0,0.5
+SEEP-SRB1,227,93,W5,56,227.0,0.386
+Klugiella,227,92,Propionicicella,66,227.0,0.407
+Psychroglaciecola,227,92,Microlunatus,66,227.0,0.414
+[Bacteroides] pectinophilus group,227,92,Thermostaphylospora,80,227.0,0.498
+Desulfovirga,227,91,Sulfuricella,53,223.0,0.352
+Lactovum,227,91,ZOR0006,80,227.0,0.477
+Pseudahrensia,227,90,Aurantimonas,71,227.0,0.458
+Family XIII AD3011 group,227,89,Treponema,53,223.0,0.35
+Ketobacter,227,89,Zhizhongheella,49,227.0,0.356
+Portibacter,227,88,pLW-20,53,223.0,0.385
+Caryophanon,227,87,Fonticella,100,227.0,0.487
+Fonticella,227,87,Caryophanon,100,227.0,0.487
+Candidatus Methylomirabilis,227,86,Tyzzerella,68,227.0,0.399
+[Mycoplasma] group,227,86,Planotetraspora,82,227.0,0.487
+Aestuariicella,227,85,Candidatus Soleaferrea,54,227.0,0.409
+Ac37b,227,84,P3OB-51,100,227.0,0.483
+Anaerolineaceae UCG-001,227,84,Polyangium,74,227.0,0.49
+P3OB-51,227,84,Ac37b,100,227.0,0.483
+Terrabacter,227,84,Urania-1B-19 marine sediment group,58,227.0,0.387
+Thermopolyspora,227,84,GWE2-42-42,82,227.0,0.474
+ADurb.Bin063-2,227,83,Anaerococcus octavius,67,227.0,0.444
+Chitinivorax,227,83,Falsirhodobacter,46,223.0,0.354
+Fretibacterium,227,83,Parvimonas micra,63,227.0,0.396
+Lachnoanaerobaculum,227,82,Plasticicumulans,59,227.0,0.438
+GWE2-42-42,227,81,Thermopolyspora,82,227.0,0.433
+TPD-58,227,81,Luminiphilus,49,227.0,0.353
+Cytophaga sp. Dex80-64,227,80,Pelagibacterium,72,227.0,0.487
+Frankia,227,80,Candidatus Methylospira,82,227.0,0.445
+Serinibacter,227,80,Asaccharobacter,73,227.0,0.484
+[Ruminococcus] gnavus group,227,80,[Eubacterium] ventriosum group,51,227.0,0.347
+Prevotellaceae Ga6A1 group,227,78,Plasticicumulans,60,227.0,0.447
+RBG-16-58-14,227,78,Rhodocytophaga,59,227.0,0.405
+Roseimarinus,227,78,Luminiphilus,54,227.0,0.373
+Hydrogenophilus,227,77,RS62 marine group,55,54.0,0.362
+Planotetraspora,227,77,[Mycoplasma] group,82,227.0,0.459
+[Eubacterium] oxidoreducens group,227,77,Eubacterium,75,227.0,0.413
+Herbinix,227,76,Azonexus,61,227.0,0.398
+MM1,227,76,Prevotellaceae UCG-001,48,227.0,0.341
+Candidatus Electronema,227,75,Pseudoflavitalea,72,227.0,0.435
+Eisenbergiella,227,75,Anaerococcus vaginalis ATCC 51170,71,227.0,0.443
+Frondihabitans,227,75,CPla-4 termite group,62,227.0,0.425
+Luminiphilus,227,75,Candidatus Scalindua,71,227.0,0.458
+Mogibacterium,227,74,Aeribacillus,71,227.0,0.46
+Pelosinus,227,74,DMER64,57,223.0,0.349
+Sellimonas,227,74,Intestinibacter,65,227.0,0.418
+Rahnella1,227,73,Paenarthrobacter,56,227.0,0.395
+Anaerocella,227,72,Haloplasma,45,227.0,0.331
+Candidatus Riegeria,227,71,AUTHM297,63,227.0,0.456
+Longispora,227,71,Truepera,72,227.0,0.453
+Thiohalophilus,227,71,Pseudoflavitalea,69,227.0,0.415
+Methylocaldum,227,70,Longilinea,51,227.0,0.345
+Microlunatus,227,70,Psychroglaciecola,66,227.0,0.405
+Pseudactinotalea,227,70,Larkinella,72,227.0,0.463
+Actinomycetospora,227,69,Propionicicella,53,227.0,0.372
+Citreitalea,227,69,Luminiphilus,46,227.0,0.319
+Olsenella,227,69,Marinospirillum,59,227.0,0.373
+Rhodocytophaga,227,69,Miniimonas,77,227.0,0.484
+Xylella,227,69,28-YEA-48,59,227.0,0.423
+Aliidongia,227,68,Tannerella,47,227.0,0.341
+Chitinibacter,227,68,Rubellimicrobium,50,54.0,0.344
+Halobacteriovorax,227,68,Fournierella,51,227.0,0.366
+Methylomicrobium,227,68,Candidatus Thiobios,51,223.0,0.331
+Peptococcus,227,68,Sporolactobacillus,52,227.0,0.403
+Acanthopleuribacter,227,67,Candidatus Methylomirabilis,63,227.0,0.42
+Demequina,227,67,Spirilliplanes,50,227.0,0.356
+Intestinimonas,227,67,ZOR0006,82,227.0,0.489
+Paenarthrobacter,227,67,Candidatus Hamiltonella,63,227.0,0.378
+Rubritalea,227,67,Cytophaga sp. Dex80-64,64,227.0,0.387
+Succiniclasticum,227,67,Plasticicumulans,60,227.0,0.457
+Chryseomicrobium,227,66,Anaerococcus vaginalis ATCC 51170,59,227.0,0.432
+Conchiformibius,227,66,Papillibacter,61,227.0,0.429
+Lentimonas,227,66,Metakosakonia massiliensis JC163,61,227.0,0.364
+Pseudoflavitalea,227,66,Candidatus Electronema,72,227.0,0.462
+Desulfopila,227,65,Candidatus Endobugula,59,227.0,0.439
+Desulforhopalus,227,65,Lachnospiraceae UCG-003,70,227.0,0.423
+ZOR0006,227,65,Intestinimonas,82,227.0,0.448
+Aerosphaera,227,64,Pseudokineococcus,100,227.0,0.548
+Annamia HOs24,227,64,Pseudokineococcus,100,227.0,0.548
+EUB33-2,227,64,Pseudokineococcus,100,227.0,0.548
+Echinicola,227,64,Pseudokineococcus,100,227.0,0.548
+Epulopiscium,227,64,Pseudokineococcus,100,227.0,0.548
+Frigidibacter,227,64,Pseudokineococcus,100,227.0,0.548
+Moryella,227,64,Aerosphaera,100,227.0,0.548
+Parapusillimonas,227,64,Candidatus Magnetoovum,72,227.0,0.486
+Pseudokineococcus,227,64,Aerosphaera,100,227.0,0.548
+Tepidamorphus,227,64,Pseudokineococcus,100,227.0,0.548
+Agrococcus,227,63,Microbispora,55,227.0,0.405
+Atopococcus,227,63,Fontimonas,43,227.0,0.377
+KD3-10,227,63,UCG-003,52,227.0,0.378
+Marimicrobium,227,63,Aerosphaera,61,227.0,0.456
+Mariniflexile,227,63,Allofrancisella,72,227.0,0.498
+Salinispira,227,63,[Cytophaga] xylanolytica group,46,223.0,0.322
+Spirilliplanes,227,63,Pelagibacterium,74,227.0,0.493
+Georgenia,227,62,Miniimonas,58,227.0,0.366
+Kingella,227,62,Sphagnum capillifolium,72,227.0,0.418
+Myroides,227,62,AUTHM297,54,227.0,0.406
+Pseudochrobactrum,227,62,Salana,48,227.0,0.338
+Roseisolibacter,227,62,Haloactinobacterium,52,227.0,0.368
+Tannerella,227,62,Aeribacillus,76,227.0,0.473
+Alcanivorax,227,61,Mariniflexile,70,227.0,0.413
+Ferriphaselus,227,61,Ketobacter,47,227.0,0.397
+Intestinibacter,227,61,Sellimonas,65,227.0,0.348
+Schwartzia,227,61,Chlorogloea SAG 10.99,60,227.0,0.44
+pItb-vmat-59,227,61,SU2 symbiont group,72,227.0,0.441
+Azovibrio,227,60,Geminocystis PCC-6308,49,227.0,0.347
+Candidatus Brocadia,227,60,Stomatobaculum,51,227.0,0.369
+Frigoribacterium,227,60,Paenarthrobacter,52,227.0,0.376
+Pseudoclavibacter,227,60,Ferritrophicum,44,223.0,0.352
+SU2 symbiont group,227,60,pItb-vmat-59,72,227.0,0.453
+Slackia,227,60,Fictibacillus,70,227.0,0.428
+Allobaculum,227,59,Candidatus Magnetoovum,100,227.0,0.495
+Candidatus Hamiltonella,227,59,E1B-B3-114,71,227.0,0.396
+Candidatus Magnetoovum,227,59,Desulfuribacillus,100,227.0,0.495
+Desulfuribacillus,227,59,Candidatus Magnetoovum,100,227.0,0.495
+Fodinibacter,227,59,Mucinivorans,100,227.0,0.495
+Limibacillus,227,59,Mucinivorans,100,227.0,0.495
+Mucinivorans,227,59,Candidatus Magnetoovum,100,227.0,0.495
+Oryzihumus,227,59,Bankia setacea,44,227.0,0.326
+Simiduia,227,59,Allobaculum,100,227.0,0.495
+AUTHM297,227,58,Candidatus Protistobacter heckmanni,100,227.0,0.556
+Candidatus Protistobacter heckmanni,227,58,AUTHM297,100,227.0,0.556
+FFCH5858,227,58,Methylomagnum,100,227.0,0.501
+Meniscus,227,58,AUTHM297,100,227.0,0.556
+Oligosphaera,227,58,AUTHM297,100,227.0,0.556
+Pantoea,227,58,Rahnella1,53,227.0,0.343
+Paraclostridium,227,58,AUTHM297,100,227.0,0.556
+Pelagibacterium,227,58,AUTHM297,100,227.0,0.556
+Phytobacter sp. SCO41,227,58,AUTHM297,100,227.0,0.556
+Pseudoxanthobacter,227,58,Nodosilinea PCC-7104,63,227.0,0.401
+Reinekea,227,58,AUTHM297,100,227.0,0.556
+Telmatocola,227,58,Phormidium CYN64,48,227.0,0.33
+Candidatus Lariskella,227,57,Aureibacter tunicatorum,80,227.0,0.417
+Methylomagnum,227,57,FFCH5858,100,227.0,0.494
+Subgroup 23,227,57,UBA1819,48,227.0,0.356
+Thiocapsa,227,57,Peptoniphilus grossensis ph5,84,227.0,0.455
+Waddlia,227,57,Desulfoprunum,51,227.0,0.395
+Candidatus Scalindua,227,56,Clostridioides,100,227.0,0.484
+Clostridioides,227,56,Candidatus Scalindua,100,227.0,0.484
+DNF00809,227,56,Pseudocitrobacter,59,227.0,0.439
+Desulforhabdus,227,56,Aggregicoccus,50,227.0,0.405
+Diplazium pycnocarpon,227,56,Clostridioides,100,227.0,0.484
+E1B-B3-114,227,56,Candidatus Hamiltonella,71,227.0,0.365
+Fermentimonas,227,56,Aeribacillus,51,227.0,0.382
+Meiothermus,227,56,Fenollaria massiliensis,72,227.0,0.473
+Methylocapsa,227,56,Clostridioides,100,227.0,0.484
+Ornithinimicrobium,227,56,FFCH5858,74,227.0,0.42
+Pectobacterium,227,56,Zhizhongheella,79,227.0,0.442
+Planctomicrobium,227,56,Neomicrococcus,58,227.0,0.432
+Polyangium,227,56,Anaerolineaceae UCG-001,74,227.0,0.419
+Rhodomicrobium,227,56,Endobacter,52,227.0,0.379
+Stenoxybacter,227,56,Allofrancisella,73,227.0,0.481
+Vallitalea,227,56,Candidatus Scalindua,100,227.0,0.484
+Allofrancisella,227,55,Fenollaria massiliensis,100,227.0,0.556
+Anaerococcus vaginalis ATCC 51170,227,55,Coriobacteriaceae UCG-003,100,227.0,0.545
+AqS1,227,55,Fenollaria massiliensis,100,227.0,0.556
+Cherax quadricarinatus,227,55,Fenollaria massiliensis,100,227.0,0.556
+Coriobacteriaceae UCG-003,227,55,Anaerococcus vaginalis ATCC 51170,100,227.0,0.545
+Fenollaria massiliensis,227,55,Hungateiclostridium alkalicellulosi,100,227.0,0.556
+Fournierella,227,55,Pseudenhygromyxa,72,227.0,0.481
+Granulicella,227,55,[Mycoplasma] group,58,227.0,0.4
+Hungateiclostridium alkalicellulosi,227,55,Fenollaria massiliensis,100,227.0,0.556
+Irregularibacter,227,55,Methylosarcina,65,227.0,0.459
+Ktedonobacter,227,55,Fenollaria massiliensis,100,227.0,0.556
+Methylosarcina,227,55,Irregularibacter,65,227.0,0.443
+Peptoniphilus lacrimalis,227,55,Anaerococcus vaginalis ATCC 51170,100,227.0,0.545
+Pir2 lineage,227,55,Candidatus Endobugula,74,227.0,0.497
+Pseudenhygromyxa,227,55,Psychroflexus,100,227.0,0.545
+Psychroflexus,227,55,Pseudenhygromyxa,100,227.0,0.545
+Saccharopolyspora rectivirgula,227,55,Anaerococcus vaginalis ATCC 51170,100,227.0,0.545
+Streptosporangium,227,55,Thermobispora,48,227.0,0.348
+Thermoflavimicrobium,227,55,Pseudenhygromyxa,100,227.0,0.545
+Triticum aestivum (bread wheat),227,55,Fenollaria massiliensis,100,227.0,0.556
+Anaerosinus,227,54,Haloactinobacterium,53,227.0,0.378
+Candidatus Methylospira,227,54,Frankia,82,227.0,0.482
+Chthonomonas,227,54,Coprobacillus,71,227.0,0.399
+Enterobacillus,227,54,Acetanaerobacterium,71,227.0,0.448
+Lachnospiraceae UCG-003,227,54,Chishuiella,81,227.0,0.5
+Oscillibacter,227,54,Megamonas,41,223.0,0.35
+Prosthecomicrobium,227,54,Flaviflexus,49,227.0,0.345
+Sedimenticola,227,54,Roseiarcus,72,227.0,0.45
+Telmatospirillum,227,54,Criblamydia,71,227.0,0.453
+Tumebacillus,227,54,Acidiferrobacter,71,227.0,0.478
+Craurococcus-Caldovatus,227,53,Miniimonas,52,227.0,0.392
+Faecalitalea,227,53,[Clostridium] innocuum group,66,227.0,0.419
+Pusillimonas,227,53,Tepidisphaera,59,227.0,0.393
+Thiohalomonas,227,53,Candidatus Soleaferrea,52,227.0,0.327
+Achromobacter insolitus,227,52,Orrella,71,227.0,0.456
+Actinotalea,227,52,Chitinivorax,44,227.0,0.331
+Diplorickettsia,227,52,Pseudactinotalea,47,227.0,0.34
+Holdemania,227,52,Candidatus Endobugula,71,227.0,0.508
+Lysinibacillus,227,52,Asanoa,48,227.0,0.381
+Peptostreptococcus,227,52,Proteus,53,227.0,0.371
+Psychrobacillus,227,52,Bankia setacea,45,227.0,0.35
+Quatrionicoccus,227,52,Glaciimonas,51,227.0,0.386
+Sanguibacter,227,52,Anaerovorax,40,223.0,0.335
+Sporobacter,227,52,Aggregicoccus,71,227.0,0.507
+Amphiplicatus,227,51,Neorhizobium,58,227.0,0.416
+Cnuella,227,51,Acetanaerobacterium,72,227.0,0.468
+Cryptosporangium,227,51,Aggregicoccus,73,227.0,0.496
+Prevotellaceae UCG-001,227,51,Pelagibacterium,72,227.0,0.487
+Pseudarthrobacter,227,51,Paenisporosarcina,51,227.0,0.37
+Salana,227,51,Aerosphaera,71,227.0,0.503
+Bankia setacea,227,50,Pseudoduganella,72,227.0,0.455
+Limisphaera,227,50,Candidatus Hamiltonella,61,227.0,0.446
+Polycyclovorans,227,50,Starkeya,51,223.0,0.355
+Wolbachia,227,50,Sphagnum capillifolium,65,227.0,0.437
+Belnapia,227,49,Dubosiella,54,227.0,0.36
+Candidatus Cardinium,227,49,Stomatobaculum,66,227.0,0.399
+Coprobacillus,227,49,Chthonomonas,71,227.0,0.43
+Exiguobacterium,227,49,Frigoribacterium,48,227.0,0.377
+Haloplasma,227,49,Fenollaria massiliensis,72,227.0,0.499
+Moheibacter,227,49,Halolactibacillus,65,227.0,0.432
+Peptoclostridium,227,49,Taibaiella,81,227.0,0.482
+Thiobacter,227,49,Actinoalloteichus,58,227.0,0.459
+Trichlorobacter,227,49,Criblamydia,52,227.0,0.419
+Anoxybacillus,227,48,Geobacillus,61,227.0,0.409
+Geminocystis PCC-6308,227,48,Rikenella,51,227.0,0.387
+Monoglobus,227,48,UCG-003,42,227.0,0.33
+Parvimonas micra,227,48,Roseiarcus,71,227.0,0.476
+possible genus 06,227,48,Conchiformibius,50,227.0,0.404
+Aquitalea,227,47,Pseudofulvimonas,62,227.0,0.398
+Aureibacter tunicatorum,227,47,Candidatus Lariskella,80,227.0,0.449
+Geobacillus,227,47,Thermicanus,65,227.0,0.442
+Parapedobacter,227,47,Providencia,42,227.0,0.322
+Procabacter,227,47,Petrimonas,66,227.0,0.435
+Streptobacillus,227,47,Erythranthe guttata (spotted monkey flower),71,227.0,0.463
+Sulfurovum,227,47,Pararhodospirillum,59,227.0,0.385
+Acetobacter,227,46,AUTHM297,60,227.0,0.444
+Acidiferrobacter,227,46,Candidatus Midichloria sp. Ixholo1,100,227.0,0.549
+Candidatus Midichloria sp. Ixholo1,227,46,Acidiferrobacter,100,227.0,0.549
+Chelativorans,227,46,Croceicoccus,74,227.0,0.451
+GWE2-31-10,227,46,Candidatus Midichloria sp. Ixholo1,100,227.0,0.549
+Hypsibius dujardini,227,46,Acidiferrobacter,100,227.0,0.549
+Indibacter,227,46,Acidiferrobacter,100,227.0,0.549
+Methyloparacoccus,227,46,Stenotrophobacter,45,223.0,0.327
+Proteiniphilum,227,46,Thiovirga,82,227.0,0.472
+Roseiflexus,227,46,Fenollaria massiliensis,71,227.0,0.485
+Synechocystis BDHKU-20401,227,46,Candidatus Endobugula,58,227.0,0.437
+Tetrasphaera sp. CGMCC 1.11168,227,46,Acidiferrobacter,100,227.0,0.549
+Thecamonas trahens,227,46,Acidiferrobacter,100,227.0,0.549
+Tolypothrix,227,46,Candidatus Ancillula,72,227.0,0.478
+Ancalomicrobium,227,45,Candidatus Ancillula,58,227.0,0.438
+Blattabacterium,227,45,Candidatus Jettenia,100,227.0,0.531
+Calothrix UAM 374,227,45,Phormidium SAG 37.90,100,227.0,0.494
+Candidatus Ancillula,227,45,YC-ZSS-LKJ63,100,227.0,0.549
+Candidatus Endonucleariobacter,227,45,Pir2 lineage,56,227.0,0.386
+Candidatus Jettenia,227,45,Blattabacterium,100,227.0,0.531
+Candidatus Xenohaliotis,227,45,YC-ZSS-LKJ63,100,227.0,0.549
+Desulfurispirillum,227,45,Blattabacterium,100,227.0,0.531
+Hafnia-Obesumbacterium,227,45,Pectobacterium,57,227.0,0.363
+Halospina,227,45,Blattabacterium,100,227.0,0.531
+Hungateiclostridium straminisolvens,227,45,YC-ZSS-LKJ63,100,227.0,0.549
+Litchi chinensis,227,45,Fenollaria massiliensis,71,227.0,0.458
+Metakosakonia massiliensis JC163,227,45,Enterovibrio,63,227.0,0.388
+Micropepsis,227,45,Blattabacterium,100,227.0,0.531
+Mucispirillum,227,45,YC-ZSS-LKJ63,100,227.0,0.549
+Nitrincola,227,45,YC-ZSS-LKJ63,100,227.0,0.549
+Phormidium SAG 37.90,227,45,Calothrix UAM 374,100,227.0,0.493
+Plantactinospora,227,45,Blattabacterium,100,227.0,0.531
+Segetibacter,227,45,Holdemania,63,227.0,0.399
+Stappia,227,45,Catenulispora,62,227.0,0.394
+Thermobacillus,227,45,Micropepsis,73,227.0,0.492
+Vulcaniibacterium,227,45,Parasphingopyxis,79,227.0,0.423
+YC-ZSS-LKJ63,227,45,Candidatus Ancillula,100,227.0,0.549
+Beijerinckia,227,44,Roseiflexus,44,227.0,0.314
+Candidatus Turbabacter,227,44,Leadbetterella,71,227.0,0.493
+Chishuiella,227,44,Lachnospiraceae UCG-003,81,227.0,0.459
+Ciceribacter,227,44,Agrococcus,54,227.0,0.367
+Megaceros tosanus,227,44,Metakosakonia massiliensis JC163,51,227.0,0.4
+Nodosilinea PCC-7104,227,44,Cystobacter,71,227.0,0.481
+Oceanicella,227,44,Aggregicoccus,72,227.0,0.496
+Oerskovia,227,44,Nibribacter,52,227.0,0.393
+Roseivivax,227,44,Aeriscardovia,71,227.0,0.509
+Sphagnum capillifolium,227,44,Acidiferrobacter,73,227.0,0.53
+Sulfuriferula,227,44,Zhizhongheella,58,227.0,0.399
+Thiovirga,227,44,Proteiniphilum,82,227.0,0.538
+Asteroleplasma,227,43,Lachnospiraceae UCG-001,56,227.0,0.395
+Estrella,227,43,V9D2013 group,60,227.0,0.455
+OLB8,227,43,Geobacillus,52,227.0,0.394
+Pelolinea,227,43,Fenollaria massiliensis,55,227.0,0.399
+Planococcus,227,43,Rhodocytophaga,55,227.0,0.392
+Pseudoduganella,227,43,Bankia setacea,72,227.0,0.415
+Thiogranum,227,43,Thermopolyspora,50,227.0,0.353
+Variibacter,227,43,Chryseomicrobium,50,227.0,0.396
+Zhizhongheella,227,43,Pectobacterium,79,227.0,0.483
+endosymbionts,227,43,Planctomicrobium,55,227.0,0.393
+Anaerofilum,227,42,Pseudokineococcus,57,227.0,0.418
+Asaia,227,42,Solobacterium,61,227.0,0.366
+Candidatus Gigarickettsia,227,42,AUTHM297,72,227.0,0.493
+IheB3-7,227,42,RBG-16-49-21,47,227.0,0.387
+MM2,227,42,Thiobacter,51,227.0,0.383
+Oceanicoccus,227,42,Candidatus Gigarickettsia,57,227.0,0.402
+Podocarpus costalis,227,42,Juniperus virginiana,83,227.0,0.388
+Roseibacterium,227,42,Aggregicoccus,73,227.0,0.532
+Stomatobaculum,227,42,Candidatus Ancillula,73,227.0,0.488
+Thermincola,227,42,Candidatus Nostocoida,72,227.0,0.481
+28-YEA-48,227,41,Pseudomaricurvus,100,227.0,0.462
+Chania,227,41,Acetanaerobacterium,55,227.0,0.397
+Endobacter,227,41,CPla-4 termite group,62,227.0,0.416
+Hydromonas sp. F02,227,41,28-YEA-48,58,227.0,0.389
+Methylopila,227,41,Citrobacter sp. W59,73,227.0,0.481
+Niveibacterium,227,41,Carboxylicivirga,58,227.0,0.387
+OLB13,227,41,Planctomicrobium,49,227.0,0.398
+Pleomorphomonas,227,41,Flaviflexus,47,227.0,0.342
+Prevotellaceae UCG-004,227,41,Pseudomaricurvus,67,227.0,0.406
+Pseudomaricurvus,227,41,28-YEA-48,100,227.0,0.462
+Quadrisphaera,227,41,Fenollaria massiliensis,48,227.0,0.392
+Tetraphis pellucida,227,41,Pinus canariensis,54,227.0,0.37
+Aggregicoccus,227,40,Gluconacetobacter,100,227.0,0.564
+Glaciimonas,227,40,Quatrionicoccus,51,227.0,0.352
+Gluconacetobacter,227,40,Aggregicoccus,100,227.0,0.564
+Hansschlegelia,227,40,Moryella,59,227.0,0.435
+Kitasatospora,227,40,Aggregicoccus,100,227.0,0.564
+Metallibacterium,227,40,Aggregicoccus,100,227.0,0.564
+Oricola,227,40,Aggregicoccus,100,227.0,0.564
+Propionibacterium,227,40,Breoghania,73,227.0,0.486
+Siccibacter,227,40,Aggregicoccus,100,227.0,0.564
+Silanimonas mangrovi AK13,227,40,Aggregicoccus,100,227.0,0.564
+Taibaiella,227,40,Peptoclostridium,81,227.0,0.449
+Tropicimonas,227,40,Tsukamurella,44,54.0,0.331
+Abiotrophia,227,39,Catonella,49,227.0,0.343
+Alishewanella,227,39,Longimicrobium,72,227.0,0.504
+Allisonella,227,39,Peptoniphilus grossensis ph5,83,227.0,0.472
+Aminivibrio,227,39,Boseongicola,48,227.0,0.376
+Anaeroplasma,227,39,Candidatus Arthromitus,100,227.0,0.558
+Candidatus Arthromitus,227,39,Anaeroplasma,100,227.0,0.558
+Candidatus Endobugula,227,39,Anaeroplasma,100,227.0,0.558
+Caproiciproducens,227,39,Murdochiella massiliensis,60,227.0,0.449
+Cellulosilyticum,227,39,Anaeroplasma,100,227.0,0.558
+Crenobacter,227,39,Pararhodospirillum,61,227.0,0.375
+Desulfocapsa,227,39,Verruc-01,57,227.0,0.415
+Flavonifractor,227,39,Virgisporangium,52,227.0,0.403
+Halocella,227,39,Anaeroplasma,100,227.0,0.558
+Imperialibacter,227,39,Anaeroplasma,100,227.0,0.558
+Janthinobacterium,227,39,Duganella,60,223.0,0.432
+LB3-76,227,39,Anaeroplasma,100,227.0,0.558
+Marinospirillum,227,39,Dactylosporangium,64,227.0,0.449
+Muribaculum,227,39,CPla-4 termite group,63,227.0,0.434
+Plesiomonas,227,39,Pseudoduganella,69,227.0,0.358
+Providencia,227,39,Catenulispora,79,227.0,0.469
+Rhodobacter sp. BACL10 MAG-120910-bin24,227,39,Synechococcus CC9902,50,227.0,0.363
+Synechococcus PCC-7502,227,39,Calothrix UAM 374,85,227.0,0.479
+Truepera,227,39,Longispora,72,227.0,0.42
+Z-35,227,39,Enterovibrio,67,227.0,0.466
+Candidatus Neoehrlichia,227,38,Clostridium sensu stricto 2,100,227.0,0.505
+Candidatus Nostocoida,227,38,Candidimonas,100,227.0,0.499
+Candidimonas,227,38,Candidatus Nostocoida,100,227.0,0.499
+Clostridium sensu stricto 2,227,38,Candidatus Neoehrlichia,100,227.0,0.505
+Clostridium sensu stricto 3,227,38,Candidatus Nostocoida,100,227.0,0.499
+GWD2-49-16,227,38,Anaeroplasma,68,227.0,0.464
+MN 122.2a,227,38,Colwellia,62,227.0,0.389
+Methylogaea,227,38,SCGC-AB-539-J10,51,227.0,0.381
+Oribacterium,227,38,Methylovirgula,49,227.0,0.361
+Papillibacter,227,38,Clostridium sensu stricto 2,100,227.0,0.505
+Rahnella,227,38,Candidatus Nostocoida,100,227.0,0.499
+Robbsia,227,38,Candidatus Nostocoida,100,227.0,0.499
+Salinispora,227,38,Aeriscardovia,71,227.0,0.536
+Trichocoleus SAG 26.92,227,38,Allofrancisella,72,227.0,0.504
+Arenibacter,227,37,Aurantimonas,100,227.0,0.536
+Aurantimonas,227,37,Arenibacter,100,227.0,0.536
+Cardiobacterium,227,37,Olivibacter,66,227.0,0.433
+Frisingicoccus,227,37,Hephaestia,76,227.0,0.47
+JGI-0000079-D21,227,37,Albimonas,72,227.0,0.469
+Methylomarinum,227,37,Blattabacterium,69,227.0,0.446
+Nostoc PCC-7107,227,37,Arenibacter,100,227.0,0.536
+Paraherbaspirillum,227,37,Sedimenticola,49,227.0,0.352
+Persicitalea,227,37,Aurantimonas,100,227.0,0.536
+Pinus canariensis,227,37,Estrella,57,227.0,0.427
+Prauserella,227,37,Arenibacter,100,227.0,0.536
+Prevotellaceae UCG-003,227,37,Arenibacter,100,227.0,0.536
+Acholeplasma,227,36,ADurb.Bin063-2,42,227.0,0.344
+Aeribacillus,227,36,Olivibacter,100,227.0,0.531
+Candidatus Thiosymbion,227,36,Olivibacter,100,227.0,0.531
+Dubosiella,227,36,ASF356,76,227.0,0.524
+Insolitispirillum,227,36,Procabacter,56,227.0,0.398
+Neorhizobium,227,36,Acidiferrobacter,60,227.0,0.453
+Olivibacter,227,36,Thermicanus,100,227.0,0.531
+Propioniciclava,227,36,Lactivibrio,44,227.0,0.333
+Pseudogulbenkiania,227,36,Verminephrobacter,52,227.0,0.409
+Psychromonas,227,36,Alysiella,44,227.0,0.37
+Sphaerobacter,227,36,Neomicrococcus,74,227.0,0.517
+Taonella mepensis,227,36,Waddlia,46,227.0,0.36
+Thermicanus,227,36,Olivibacter,100,227.0,0.531
+Ureibacillus,227,36,Peptoclostridium,73,227.0,0.422
+Wenyingzhuangia,227,36,Psychroflexus,71,227.0,0.483
+Actinocorallia,227,35,Diplostephium hartwegii,71,227.0,0.51
+Aquipuribacter,227,35,Kouleothrix,100,227.0,0.487
+Capnocytophaga,227,35,Frisingicoccus,47,227.0,0.33
+Catonella,227,35,Thermicanus,78,227.0,0.476
+Facklamia,227,35,XBB1006,49,227.0,0.399
+Jeotgalicoccus,227,35,Nocardiopsis,71,227.0,0.471
+Kouleothrix,227,35,Aquipuribacter,100,227.0,0.487
+Luteococcus,227,35,Taylorella,100,227.0,0.493
+Marinagarivorans,227,35,Proteiniphilum,51,227.0,0.411
+Methylonatrum,227,35,Aquipuribacter,100,227.0,0.487
+Parapusillimonas sp. Query 24,227,35,Psychroflexus,72,227.0,0.488
+Pontibacter,227,35,Candidatus Riegeria,57,227.0,0.396
+Rubinisphaera,227,35,Tianweitania,60,227.0,0.389
+Sinorhizobium sp. RAC02,227,35,Candidatus Scalindua,69,227.0,0.439
+Solobacterium,227,35,Erysipelotrichaceae UCG-007,71,227.0,0.405
+Taylorella,227,35,Luteococcus,100,227.0,0.493
+Alkanibacter,227,34,Nocardiopsis,64,227.0,0.438
+Anaplasma,227,34,Gilvibacter,54,227.0,0.376
+Angiopteris lygodiifolia (turnip fern),227,34,Lentimonas,53,227.0,0.338
+Candidatus Tammella,227,34,Catenulispora,46,227.0,0.347
+Clostridium sensu stricto 5,227,34,Dermabacter,50,227.0,0.407
+Dysgonomonas,227,34,Kineococcus,48,227.0,0.343
+Enterovibrio,227,34,Candidatus Regiella,89,227.0,0.446
+I-8,227,34,Minicystis,80,227.0,0.481
+Leifsonia sp. Root112D2,227,34,Candidatus Nasuia,52,227.0,0.408
+Leiosporoceros dussii,227,34,Phormidium SAG 37.90,55,227.0,0.406
+Marinomonas,227,34,Hephaestia,71,227.0,0.482
+Novispirillum,227,34,Procabacter,57,227.0,0.403
+Parasphingopyxis,227,34,Vulcaniibacterium,79,227.0,0.519
+Paucimonas,227,34,Syner-01,82,227.0,0.439
+Planomicrobium,227,34,Paenarthrobacter,56,227.0,0.391
+Schizothrix LEGE 07164,227,34,Pseudactinotalea,47,227.0,0.338
+Tessaracoccus,227,34,Niveibacterium,44,227.0,0.39
+Thermobispora,227,34,Vulgatibacter,71,227.0,0.503
+Thlaspi arvense,227,34,Desulfobacula,71,227.0,0.464
+Weissella,227,34,Peptoniphilus grossensis ph5,69,227.0,0.456
+Zobellella,227,34,Methyloceanibacter,52,227.0,0.375
+Cedecea,227,33,Candidatus Nostocoida,57,227.0,0.412
+Cystobacter,227,33,Helicobacter,100,227.0,0.528
+Desulfonema,227,33,Anaerosinus,43,227.0,0.32
+Enterorhabdus,227,33,Gulbenkiania,60,227.0,0.407
+Helicobacter,227,33,Negativicoccus,100,227.0,0.528
+Herpetosiphon,227,33,Luminiphilus,60,227.0,0.414
+Larkinella,227,33,Sphaerisporangium,100,227.0,0.528
+ML602J-51,227,33,Erythranthe guttata (spotted monkey flower),72,227.0,0.439
+Methyloceanibacter,227,33,Rikenella,73,227.0,0.456
+Negativicoccus,227,33,Helicobacter,100,227.0,0.528
+PMMR1,227,33,CPla-4 termite group,59,227.0,0.43
+Panacagrimonas,227,33,Longispora,58,227.0,0.4
+Phormidesmis ANT.LACV5.1,227,33,Rhizocola,58,227.0,0.427
+RBG-16-49-21,227,33,Pir2 lineage,57,227.0,0.4
+Sphaerisporangium,227,33,Larkinella,100,227.0,0.528
+Steroidobacter,227,33,Parapusillimonas,60,227.0,0.421
+Actinobacillus,227,32,Dermacoccus,43,227.0,0.353
+Ancylobacter,227,32,Anaerococcus vaginalis ATCC 51170,46,227.0,0.382
+Dolichospermum ucrainicum CHAB2153,227,32,Anabaena bergii 09-02,87,227.0,0.391
+Erysipelatoclostridium,227,32,Pusillimonas,53,227.0,0.345
+Kribbella,227,32,Allofrancisella,66,227.0,0.458
+Lacibacterium,227,32,Rubidimonas,84,227.0,0.44
+Micropruina,227,32,Acetanaerobacterium,59,227.0,0.404
+Mycetocola,227,32,Tianweitania,76,227.0,0.473
+Pectinatus,227,32,AUTHM297,64,227.0,0.462
+Rhodovulum,227,32,Aeribacillus,59,227.0,0.4
+Scytonema UTEX 2349,227,32,Synechococcus PCC-7502,59,227.0,0.402
+Succinispira,227,32,Ruminiclostridium hungatei,51,227.0,0.379
+Syner-01,227,32,Paucimonas,82,227.0,0.497
+Thermopetrobacter,227,32,Candidatus Koribacter,49,227.0,0.393
+Vulgatibacter,227,32,wb1-A12,100,227.0,0.444
+wb1-A12,227,32,Vulgatibacter,100,227.0,0.444
+A815,227,31,Roseitalea,84,227.0,0.464
+Acetanaerobacterium,227,31,Cnuella,72,227.0,0.448
+Aeriscardovia,227,31,Jannaschia,100,227.0,0.591
+Aestuariimicrobium,227,31,Alkalibaculum bacchi,100,227.0,0.568
+Alkalibaculum bacchi,227,31,Aestuariimicrobium,100,227.0,0.568
+CENA359,227,31,Limnothrix,58,227.0,0.393
+Caldisericum,227,31,Candidatus Moduliflexus,71,227.0,0.484
+Campylobacter,227,31,Allisonella,46,227.0,0.35
+Candidatus Cyrtobacter,227,31,Aestuariimicrobium,100,227.0,0.568
+Candidatus Regiella,227,31,Enterovibrio,89,227.0,0.43
+Chthonobacter,227,31,Thermobispora,50,227.0,0.369
+Clostridium sensu stricto 4,227,31,Diplostephium hartwegii,100,227.0,0.591
+Colwellia,227,31,CPla-4 termite group,68,227.0,0.411
+Dermacoccus,227,31,Vibrio,44,54.0,0.332
+Diplostephium hartwegii,227,31,Clostridium sensu stricto 4,100,227.0,0.591
+HSB OF53-F07,227,31,Clostridium sensu stricto 4,100,227.0,0.591
+Ignatzschineria,227,31,Euzebya,57,227.0,0.457
+Jannaschia,227,31,Aeriscardovia,100,227.0,0.591
+Jatrophihabitans,227,31,Nodosilinea PCC-7104,48,227.0,0.353
+Leadbetterella,227,31,Aestuariimicrobium,100,227.0,0.568
+Lewinella,227,31,CENA359,44,227.0,0.347
+Mailhella,227,31,Aestuariimicrobium,100,227.0,0.568
+Micromonospora sp. YIM M10932,227,31,Aestuariimicrobium,100,227.0,0.568
+Peptoanaerobacter,227,31,Aestuariimicrobium,100,227.0,0.568
+Proteus,227,31,SCGC-AB-539-J10,58,227.0,0.414
+Rhodoglobus,227,31,Aestuariimicrobium,100,227.0,0.568
+Robinsoniella,227,31,Aeriscardovia,100,227.0,0.591
+Silicimonas,227,31,Clostridium sensu stricto 4,100,227.0,0.591
+Anabaena bergii 09-02,227,30,Dolichospermum ucrainicum CHAB2153,87,227.0,0.401
+Anaerococcus prevotii,227,30,Anaerococcus tetradius ATCC 35098,77,227.0,0.48
+Calothrix PCC-6303,227,30,Phormidium SAG 37.90,55,227.0,0.384
+Candidatus Paceibacter,227,30,Clostridium sensu stricto 11,100,227.0,0.501
+Clostridium sensu stricto 11,227,30,Candidatus Paceibacter,100,227.0,0.501
+Kinneretia,227,30,Chelativorans,42,227.0,0.34
+Magnetovibrio,227,30,Candidatus Paceibacter,100,227.0,0.501
+Marisediminicola,227,30,Candidatus Flaviluna,49,54.0,0.357
+Medicago truncatula (barrel medic),227,30,Taylorella,73,227.0,0.448
+Microcella,227,30,Angustibacter,65,227.0,0.389
+Paenisporosarcina,227,30,Pseudarthrobacter,51,227.0,0.371
+Phycicoccus,227,30,Fonticella,42,227.0,0.344
+Ptychomnion cygnisetum,227,30,Jakoba bahamiensis,51,227.0,0.396
+Ruegeria,227,30,Candidatus Paceibacter,100,227.0,0.501
+S32,227,30,Listeria,44,227.0,0.361
+Saccharomonospora,227,30,Asanoa,71,227.0,0.455
+Sphingomicrobium,227,30,Acidithiobacillus,57,227.0,0.439
+Tundrisphaera,227,30,Oceanicella,47,227.0,0.341
+Acidithiobacillus,227,29,Pragia,100,227.0,0.493
+Acrophormium PCC-7375,227,29,Larkinella,63,227.0,0.468
+Angustibacter,227,29,Anaerococcus prevotii,74,227.0,0.427
+Asanoa,227,29,JTB255 marine benthic group,100,227.0,0.52
+Azotobacter,227,29,Luminiphilus,46,227.0,0.326
+Bergeyella,227,29,Stomatobaculum,44,227.0,0.33
+Brevinema,227,29,GWE2-42-42,61,227.0,0.398
+Croceicoccus,227,29,Falsarthrobacter,100,227.0,0.483
+Erysipelotrichaceae UCG-007,227,29,Solobacterium,71,227.0,0.434
+Falsarthrobacter,227,29,Croceicoccus,100,227.0,0.483
+JTB255 marine benthic group,227,29,Asanoa,100,227.0,0.52
+Leptolyngbya RV74,227,29,Asanoa,100,227.0,0.52
+Methylovulum,227,29,Irregularibacter,55,227.0,0.391
+Neoasaia,227,29,Croceicoccus,100,227.0,0.483
+Pragia,227,29,Seleniivibrio,100,227.0,0.493
+Pseudofulvimonas,227,29,Kytococcus,71,227.0,0.506
+Roseitalea,227,29,A815,84,227.0,0.475
+Seleniivibrio,227,29,Pragia,100,227.0,0.493
+Starkeya sp. Cap_B4,227,29,Pragia,100,227.0,0.493
+Tetrasphaera,227,29,Desulfoprunum,43,227.0,0.358
+Thioalkalimicrobium,227,29,Plantibacter,50,227.0,0.399
+Xanthomonas,227,29,Peptoniphilus grossensis ph5,80,227.0,0.507
+[Clostridium] innocuum group,227,29,Saccharopolyspora,84,227.0,0.513
+[Eubacterium] siraeum group,227,29,[Eubacterium] oxidoreducens group,45,227.0,0.327
+Aestuariispira,227,28,Gaiella sp. EBR4-RS1,80,227.0,0.425
+Breoghania,227,28,V9D2013 group,100,227.0,0.564
+Candidatus Chloroploca,227,28,Okibacterium,100,227.0,0.565
+Candidatus Paenicardinium,227,28,V9D2013 group,100,227.0,0.564
+Cladosiphon okamuranus,227,28,V9D2013 group,100,227.0,0.564
+Erythranthe guttata (spotted monkey flower),227,28,Pseudopelobacter,100,227.0,0.521
+Libanicoccus,227,28,Pseudoglutamicibacter,100,227.0,0.463
+Nyholmiella gymnostoma,227,28,Oceanobacillus,44,227.0,0.36
+Okibacterium,227,28,Candidatus Chloroploca,100,227.0,0.565
+Ophioglossum vulgatum (southern adder's-tongue),227,28,V9D2013 group,100,227.0,0.564
+Paenalcaligenes,227,28,Candidatus Chloroploca,100,227.0,0.565
+Pseudanabaena PCC-7367,227,28,V9D2013 group,100,227.0,0.564
+Pseudoglutamicibacter,227,28,Libanicoccus,100,227.0,0.463
+Pseudopelobacter,227,28,Erythranthe guttata (spotted monkey flower),100,227.0,0.521
+Rhodobium,227,28,Candidatus Chloroploca,100,227.0,0.565
+Roseiarcus,227,28,Erythranthe guttata (spotted monkey flower),100,227.0,0.521
+Rudaea,227,28,Libanicoccus,100,227.0,0.463
+Ruminococcus sp. Marseille-P2976,227,28,Candidatus Chloroploca,100,227.0,0.565
+Sporosarcina,227,28,Roseivivax,60,227.0,0.405
+V9D2013 group,227,28,Breoghania,100,227.0,0.564
+Virgisporangium,227,28,Candidatus Jettenia,63,227.0,0.43
+[Eubacterium] saphenum group,227,28,Libanicoccus,100,227.0,0.463
+dgA-11 gut group,227,28,Candidatus Chloroploca,100,227.0,0.565
+Acetonema,227,27,Dickeya,71,227.0,0.484
+Ammoniphilus,227,27,Barnesiella,39,223.0,0.321
+Cicer arietinum (chickpea),227,27,Cucurbita pepo,100,227.0,0.511
+Cohnella,227,27,Candidatus Moduliflexus,71,227.0,0.48
+Colidextribacter,227,27,Catonella,39,227.0,0.342
+Cucurbita pepo,227,27,Cicer arietinum (chickpea),100,227.0,0.511
+Defluviitoga,227,27,Marinospirillum,62,227.0,0.395
+Dolichospermum NIES41,227,27,Chara vulgaris,56,54.0,0.355
+Fulvivirga,227,27,Cicer arietinum (chickpea),100,227.0,0.511
+Geitlerinema PCC-7105,227,27,Phormidium SAG 37.90,52,227.0,0.405
+Geodermatophilus,227,27,Actinocorallia,56,227.0,0.38
+Herbiconiux,227,27,Candidatus Vesicomyosocius,81,227.0,0.461
+Luteibacter,227,27,Candidatus Magnetoovum,62,227.0,0.473
+MIZ17,227,27,Cicer arietinum (chickpea),100,227.0,0.511
+Methyloferula,227,27,Synechococcus CC9902,44,227.0,0.332
+Pararhodospirillum,227,27,Candidatus Paceibacter,74,227.0,0.466
+Rubidimonas,227,27,Lacibacterium,84,227.0,0.451
+Sulfobacillus,227,27,Cicer arietinum (chickpea),100,227.0,0.511
+TM7x,227,27,Oceanobacillus,63,227.0,0.424
+Williamwhitmania,227,27,ML602J-51,42,227.0,0.356
+[Eubacterium] nodatum group,227,27,Desulfobacter,76,227.0,0.452
+ASF356,227,26,Murdochiella massiliensis,100,227.0,0.551
+Amnibacterium,227,26,Colwellia,55,227.0,0.395
+Bernardetia,227,26,Rs-D38 termite group,49,227.0,0.376
+Candidatus Saccharimonas,227,26,Peptoniphilus gorbachii,100,227.0,0.551
+Lutibacter,227,26,Plesiomonas,43,227.0,0.346
+Murdochiella massiliensis,227,26,ASF356,100,227.0,0.551
+Pandoraea,227,26,Croceicoccus,65,227.0,0.411
+Peptoniphilus gorbachii,227,26,Candidatus Saccharimonas,100,227.0,0.551
+Plantibacter,227,26,Tomitella,100,227.0,0.451
+Rathayibacter,227,26,Anaerococcus octavius,49,227.0,0.409
+Roseospirillum,227,26,Candidatus Paceibacter,58,227.0,0.443
+Rubripirellula,227,26,I-8,44,227.0,0.358
+Salinicoccus,227,26,Hephaestia,72,227.0,0.507
+Solibacillus,227,26,Asanoa,64,227.0,0.439
+Sorangium,227,26,Geminicoccus,63,227.0,0.479
+Symbiobacterium,227,26,Asanoa,72,227.0,0.454
+Tomitella,227,26,Plantibacter,100,227.0,0.451
+Verminephrobacter,227,26,Desmonostoc PCC-7422,58,227.0,0.467
+[Eubacterium] xylanophilum group,227,26,Peptoniphilus grossensis ph5,53,227.0,0.412
+Albidovulum,227,25,Silvimonas,57,227.0,0.398
+Arsenicicoccus,227,25,Pseudenhygromyxa,62,227.0,0.47
+Chloronema,227,25,Leminorella,100,227.0,0.571
+Curtobacterium,227,25,Asaia,42,227.0,0.343
+Dethiobacter,227,25,V9D2013 group,71,227.0,0.541
+Euzebya,227,25,Kytococcus,100,227.0,0.555
+Holophaga,227,25,Kytococcus,100,227.0,0.555
+Hylemonella,227,25,Hydrogenophilus,40,227.0,0.349
+Juniperus virginiana,227,25,Podocarpus costalis,83,227.0,0.426
+Kytococcus,227,25,Euzebya,100,227.0,0.555
+Leminorella,227,25,Chloronema,100,227.0,0.571
+Longimicrobium,227,25,Chloronema,100,227.0,0.571
+Mobilicoccus,227,25,Chloronema,100,227.0,0.571
+Neomicrococcus,227,25,SC103,100,227.0,0.555
+Nesterenkonia,227,25,Alkaliphilus transvaalensis,57,227.0,0.405
+Nibribacter,227,25,Oerskovia,52,227.0,0.393
+Nitriliruptor,227,25,Chloronema,100,227.0,0.571
+Oceanobacillus,227,25,TM7x,63,227.0,0.417
+Ophioglossum californicum,227,25,Taylorella,70,227.0,0.436
+Phytohabitans,227,25,Citrobacter sp. W59,71,227.0,0.461
+Rivibacter,227,25,Algoriphagus sp. N3,39,54.0,0.35
+SC103,227,25,Neomicrococcus,100,227.0,0.555
+Salmonella sp. JPunk1-2,227,25,Chloronema,100,227.0,0.571
+Spirogyra sp. CLP-2000,227,25,Dumontia simplex,47,227.0,0.371
+Subtercola,227,25,Neomicrococcus,100,227.0,0.555
+Agromyces,227,24,Rivibacter,37,227.0,0.333
+Candidatus Nasuia,227,24,Dermatophilus,100,227.0,0.527
+Dermatophilus,227,24,Candidatus Nasuia,100,227.0,0.527
+Haematospirillum,227,24,Thalassobius,53,227.0,0.375
+Humibacillus,227,24,Parasegetibacter,72,227.0,0.527
+Leuconostoc,227,24,Arcticibacter,61,227.0,0.395
+Limnothrix,227,24,Synechococcus PCC-7502,70,227.0,0.45
+Ornithobacterium,227,24,Dermatophilus,100,227.0,0.527
+Pseudoalteromonas,227,24,Alteromonas,66,227.0,0.381
+Schlegelella,227,24,Pectobacterium,44,227.0,0.361
+Skermanella,227,24,Chishuiella,45,227.0,0.358
+Varibaculum sp. Marseille-P3369,227,24,Dermatophilus,100,227.0,0.527
+Aridibacter,227,23,Candidatus Ancillula,69,227.0,0.496
+Calothrix KVSF5,227,23,Conchiformibius,39,227.0,0.357
+Carboxylicivirga,227,23,Catenulispora,77,227.0,0.439
+Chitinilyticum,227,23,Aquipuribacter,50,227.0,0.387
+Cupriavidus,227,23,Faecalitalea,41,227.0,0.344
+Dactylosporangium,227,23,Marinospirillum,64,227.0,0.433
+Geitlerinema LD9,227,23,Rubidimonas,53,227.0,0.406
+Izhakiella,227,23,Grimontia,68,227.0,0.439
+Janibacter,227,23,Peptoniphilus sp. EL1,51,227.0,0.366
+Lachnospiraceae UCG-001,227,23,Asteroleplasma,56,227.0,0.353
+Lysinimicrobium,227,23,Petrimonas,53,227.0,0.388
+Minicystis,227,23,I-8,80,227.0,0.445
+Roseobacter clade CHAB-I-5 lineage,227,23,Pragia,74,227.0,0.477
+Saccharopolyspora,227,23,[Clostridium] innocuum group,84,227.0,0.493
+Achromobacter xylosoxidans,227,22,YC-ZSS-LKJ147,100,227.0,0.577
+Acidiphilium,227,22,Endobacter,43,227.0,0.344
+Aliterella,227,22,Daucus carota subsp. sativus,39,227.0,0.331
+Alysiella,227,22,Planosporangium,100,227.0,0.577
+Asaccharobacter,227,22,Micavibrio,100,227.0,0.529
+CHKCI001,227,22,Asaccharobacter,100,227.0,0.529
+Caldibacillus,227,22,Smaragdicoccus,100,227.0,0.503
+Candidatus Vidania,227,22,Smaragdicoccus,100,227.0,0.503
+Clostridium,227,22,Caldinitratiruptor microaerophilus,63,227.0,0.424
+Filifactor,227,22,Thioalkalivibrio,48,227.0,0.368
+Kaistia,227,22,RBG-16-58-14,43,227.0,0.353
+Lachnospiraceae UCG-009,227,22,YC-ZSS-LKJ147,100,227.0,0.577
+Leptolyngbya ANT.L52.2,227,22,Tianweitania,61,227.0,0.45
+Micavibrio,227,22,Asaccharobacter,100,227.0,0.529
+Nocardiopsis,227,22,Pseudobutyrivibrio,100,227.0,0.491
+Peptoniphilus sp. EL1,227,22,ASF356,76,227.0,0.503
+Phormidium CYN64,227,22,Parasegetibacter,60,227.0,0.412
+Planosporangium,227,22,Alysiella,100,227.0,0.577
+Pseudobutyrivibrio,227,22,Nocardiopsis,100,227.0,0.491
+Salinimicrobium,227,22,Salipaludibacillus,77,227.0,0.503
+Smaragdicoccus,227,22,Caldibacillus,100,227.0,0.503
+Thioclava,227,22,Libanicoccus,48,227.0,0.405
+Wolinella,227,22,Alysiella,100,227.0,0.577
+Xenophilus,227,22,Acidithiobacillus,58,227.0,0.447
+YC-ZSS-LKJ147,227,22,Alysiella,100,227.0,0.577
+[Eubacterium] yurii group,227,22,Caldibacillus,100,227.0,0.503
+1174-901-12,227,21,CPla-4 termite group,53,227.0,0.335
+Actinoalloteichus,227,21,Granulicoccus,100,227.0,0.447
+Candidatus Koribacter,227,21,Hoppeia,100,227.0,0.488
+Citreicella,227,21,Yangia,73,227.0,0.538
+Cronobacter,227,21,Frisingicoccus,65,227.0,0.43
+Daeguia caeni,227,21,Candidatus Saccharimonas,81,227.0,0.528
+Dehalogenimonas,227,21,Synechocystis BDHKU-20401,47,227.0,0.404
+Dermacoccus nishinomiyaensis,227,21,Salinicoccus,46,227.0,0.369
+Dickeya,227,21,Acetonema,71,227.0,0.46
+Dumontia simplex,227,21,Chara sp. Qiu 96222,64,227.0,0.445
+F0332,227,21,Stakelama,71,227.0,0.519
+Flavihumibacter,227,21,Frigoribacterium,43,227.0,0.363
+Granulicoccus,227,21,Actinoalloteichus,100,227.0,0.447
+Hoppeia,227,21,Candidatus Koribacter,100,227.0,0.488
+Jakoba bahamiensis,227,21,Izhakiella,58,227.0,0.438
+Kluyvera,227,21,Chitinibacter,43,227.0,0.339
+Kordiimonas,227,21,Aquipuribacter,64,227.0,0.439
+Lyticum,227,21,Candidatus Koribacter,100,227.0,0.488
+Mitsuaria sp. 7,227,21,Dermabacter,52,227.0,0.422
+Thermus,227,21,Stakelama,71,227.0,0.496
+Treubia lacunosa,227,21,Eoetvoesia,39,227.0,0.365
+Albimonas,227,20,Huanghella,100,227.0,0.529
+Ampullimonas,227,20,Rhodovarius,48,54.0,0.343
+Antarcticibacterium,227,20,dgA-11 gut group,68,227.0,0.477
+Arsenicibacter,227,20,Gaiella sp. EBR4-RS1,49,227.0,0.379
+Atopostipes,227,20,Amylibacter,75,227.0,0.541
+Candidatus Latescibacter,227,20,Chiayiivirga,100,227.0,0.513
+Candidatus Sulcia,227,20,Candidatus Nasuia,65,227.0,0.434
+Chamaesiphon PCC-7430,227,20,Paeniclostridium,49,227.0,0.345
+Chiayiivirga,227,20,Candidatus Latescibacter,100,227.0,0.513
+Clavibacter,227,20,Pseudochrobactrum,38,227.0,0.332
+Eggerthella,227,20,YC-ZSS-LKJ147,43,227.0,0.372
+Geminicoccus,227,20,Sorangium,63,227.0,0.486
+Huanghella,227,20,Lachnospiraceae NK3A20 group,100,227.0,0.529
+Intrasporangium,227,20,Cohnella,54,227.0,0.371
+Lachnospiraceae NK3A20 group,227,20,Huanghella,100,227.0,0.529
+Parvimonas micra ATCC 33270,227,20,Aurantimonas,64,227.0,0.463
+Rhodoblastus,227,20,Huanghella,100,227.0,0.529
+Roseivirga,227,20,Ancalomicrobium,48,227.0,0.384
+Silvimonas,227,20,Oscillochloris,59,227.0,0.412
+Solimonas,227,20,Ignatzschineria,52,227.0,0.406
+Synechococcus CC9902,227,20,Dickeya,71,227.0,0.468
+endosymbiont of Acanthamoeba sp. UWC8,227,20,Thalassobius,57,227.0,0.412
+Achromatium,227,19,Clostridium sensu stricto 2,65,227.0,0.447
+Actimicrobium,227,19,Parafrigoribacterium,40,227.0,0.352
+Alterococcus,227,19,Pararhodospirillum,45,227.0,0.314
+Anaerococcus tetradius ATCC 35098,227,19,Hephaestia,100,227.0,0.576
+Brochothrix,227,19,ASF356,50,227.0,0.42
+Changchengzhania,227,19,Desmonostoc PCC-7422,100,227.0,0.485
+Desmonostoc PCC-7422,227,19,Changchengzhania,100,227.0,0.485
+Gordonibacter,227,19,[Eubacterium] tenue group,52,227.0,0.387
+Hephaestia,227,19,Anaerococcus tetradius ATCC 35098,100,227.0,0.576
+Huakuichenia,227,19,Hephaestia,100,227.0,0.576
+Oscillochloris,227,19,Aureibacter tunicatorum,66,227.0,0.432
+SN8,227,19,Pseudogracilibacillus,72,227.0,0.499
+Tissierella creatinophila,227,19,[Eubacterium] tenue group,62,227.0,0.423
+Uruburuella,227,19,Desulfoprunum,42,227.0,0.342
+Aquamicrobium,227,18,Luminiphilus,48,227.0,0.342
+Arcticibacter,227,18,Candidatus Koribacter,64,227.0,0.454
+Arsenicitalea,227,18,Saccharomonospora,57,227.0,0.419
+Brevibacillus,227,18,Tumebacillus,41,227.0,0.332
+Celeribacter,227,18,Anaerococcus lactolyticus,72,227.0,0.537
+Kineococcus,227,18,Tianweitania,78,227.0,0.464
+Litorilinea,227,18,UCG-009,79,227.0,0.501
+Paludisphaera,227,18,Caryophanon,43,227.0,0.324
+Renibacterium,227,18,Citrobacter sp. W59,71,227.0,0.434
+Yersinia,227,18,Rahnella1,50,227.0,0.353
+Alcaligenes,227,17,Acidithiobacillus,50,227.0,0.452
+Alkalimonas,227,17,Micropepsis,57,227.0,0.437
+Alpinimonas,227,17,Tomitella,72,227.0,0.439
+Boseongicola,227,17,Dolichospermum ucrainicum CHAB2153,50,227.0,0.382
+CPla-4 termite group,227,17,Methylovirgula,69,227.0,0.507
+Candidatus Vesicomyosocius,227,17,Herbiconiux,81,227.0,0.436
+Catenulispora,227,17,Providencia,79,227.0,0.518
+Citricoccus,227,17,Aliidiomarina,50,227.0,0.388
+Citrobacter sp. W59,227,17,Cynomorium coccineum,100,227.0,0.575
+Corticibacterium,227,17,Tianweitania,45,227.0,0.37
+Cynomorium coccineum,227,17,Citrobacter sp. W59,100,227.0,0.575
+Ethanoligenens,227,17,Citrobacter sp. W59,100,227.0,0.575
+Luteibaculum,227,17,Taylorella,61,227.0,0.403
+Moraxella,227,17,Albidovulum,39,227.0,0.332
+Salmonella,227,17,YC-ZSS-LKJ147,58,227.0,0.458
+Actinophytocola,227,16,Peptoniphilus harei,100,227.0,0.604
+Alkalibacter,227,16,Salipaludibacillus,100,227.0,0.604
+Alteromonas,227,16,Pseudoalteromonas,66,227.0,0.43
+Candidatus Tenderia,227,16,Libanicoccus,47,227.0,0.407
+Chlorogloea SAG 10.99,227,16,Chroococcidiopsis SAG 2023,100,227.0,0.539
+Chroococcidiopsis SAG 2023,227,16,Chlorogloea SAG 10.99,100,227.0,0.539
+Dehalococcoides,227,16,Chlorogloea SAG 10.99,100,227.0,0.539
+Fluviimonas,227,16,Thermopetrobacter,43,227.0,0.319
+Glaciihabitans,227,16,Alkalimonas,41,227.0,0.377
+Halolactibacillus,227,16,Pseudogracilibacillus,100,227.0,0.498
+Hungatella,227,16,Anaerobiospirillum,56,227.0,0.415
+Lysinimonas,227,16,Fretibacterium,43,227.0,0.341
+Methylovirgula,227,16,CPla-4 termite group,69,227.0,0.397
+Paeniglutamicibacter,227,16,Aeromicrobium,42,227.0,0.348
+Peptoniphilus harei,227,16,Actinophytocola,100,227.0,0.604
+Petrimonas,227,16,Ureibacillus,67,227.0,0.481
+Promicromonospora,227,16,Taibaiella,59,227.0,0.389
+Pseudogracilibacillus,227,16,Halolactibacillus,100,227.0,0.498
+Rugamonas,227,16,Janthinobacterium,53,227.0,0.382
+SBZC-1223,227,16,Chlorogloea SAG 10.99,100,227.0,0.539
+Salipaludibacillus,227,16,Alkalibacter,100,227.0,0.604
+Thiomicrorhabdus,227,16,Alkalibacter,100,227.0,0.604
+Yoonia-Loktanella,227,16,Mariniflexile,41,227.0,0.336
+Azomonas,227,15,Agaribacterium,71,227.0,0.501
+Candidatus Moduliflexus,227,15,Thiomonas,100,227.0,0.462
+Erwinia,227,15,Pantoea,42,227.0,0.363
+Fontimonas,227,15,Nocardiopsis,65,227.0,0.427
+Kurthia,227,15,Vallitalea,60,227.0,0.452
+Leptolyngbya SAG 2411,227,15,Limnothrix,50,227.0,0.397
+Modestobacter,227,15,Blastochloris,39,223.0,0.328
+Paludicola,227,15,Rs-D38 termite group,79,227.0,0.503
+Parasegetibacter,227,15,Soonwooa,100,227.0,0.463
+Soonwooa,227,15,Parasegetibacter,100,227.0,0.463
+Thiomonas,227,15,Candidatus Moduliflexus,100,227.0,0.462
+Agaribacterium,227,14,Eisenibacter,100,227.0,0.543
+Aliidiomarina,227,14,UCG-009,67,227.0,0.435
+Alloscardovia,227,14,Amylibacter,100,227.0,0.681
+Amphritea,227,14,Amylibacter,100,227.0,0.681
+Amylibacter,227,14,Anaerococcus lactolyticus,100,227.0,0.681
+Anaerococcus lactolyticus,227,14,Amylibacter,100,227.0,0.681
+Anaerococcus lactolyticus ATCC 51172,227,14,Anaerococcus lactolyticus,100,227.0,0.681
+Azohydromonas,227,14,Lactivibrio,37,227.0,0.34
+Candidatus Mesochlamydia,227,14,Ruminiclostridium hungatei,51,227.0,0.389
+Clostridium sensu stricto 18,227,14,Asanoa,64,227.0,0.438
+Desulfobacter,227,14,Sporolactobacillus,100,227.0,0.477
+Eisenibacter,227,14,Agaribacterium,100,227.0,0.543
+Fodinicurvata,227,14,Agaribacterium,100,227.0,0.543
+Friedmanniella,227,14,Catenulispora,55,227.0,0.388
+Geotalea,227,14,[Eubacterium] tenue group,77,227.0,0.424
+Oceanobacterium,227,14,Amylibacter,100,227.0,0.681
+Raoultella,227,14,Ignatzschineria,44,227.0,0.358
+Saccharibacillus,227,14,Chloronema,68,227.0,0.536
+Salinarimonas,227,14,Nitrospirillum,78,227.0,0.42
+Sporolactobacillus,227,14,Desulfobacter,100,227.0,0.477
+Stakelama,227,14,Thermus,71,227.0,0.478
+Tatumella,227,14,Caldimonas,78,227.0,0.443
+Thalassobius,227,14,endosymbiont of Acanthamoeba sp. UWC8,57,227.0,0.384
+Aliivibrio,227,13,Listeria,54,227.0,0.431
+Anaerospora,227,13,Desulfurivibrio,44,223.0,0.348
+Azonexus,227,13,Caldinitratiruptor microaerophilus,79,227.0,0.483
+Caldinitratiruptor microaerophilus,227,13,Paludibacterium,79,227.0,0.482
+Desulfobacula,227,13,Natranaerovirga,100,227.0,0.52
+HdN1,227,13,Oscillochloris,32,227.0,0.313
+Labedella,227,13,Dolosicoccus,78,227.0,0.544
+Natranaerovirga,227,13,Desulfobacula,100,227.0,0.52
+Nitratifractor,227,13,Nocardiopsis,63,227.0,0.414
+Rhizocola,227,13,Flavitalea,69,62.0,0.419
+Tianweitania,227,13,Kineococcus,78,227.0,0.489
+Yaniella,227,13,Desulfobacula,100,227.0,0.52
+Aquincola,227,12,GCA-900066575,100,227.0,0.467
+Candidatus Hodgkinia,227,12,Candidatus Nasuia,38,227.0,0.372
+Castellaniella,227,12,Thermomicrobium,51,227.0,0.392
+Cellulomonas,227,12,Acetobacterium,36,223.0,0.322
+Dietzia,227,12,OLB13,42,227.0,0.348
+GCA-900066575,227,12,Aquincola,100,227.0,0.467
+Gluconobacter,227,12,Zhizhongheella,38,227.0,0.333
+Homoserinibacter,227,12,Photobacterium,44,227.0,0.365
+Kineosporia,227,12,Frigoribacterium,40,227.0,0.34
+Nocardia,227,12,Alkanibacter,47,227.0,0.338
+Paenirhodobacter,227,12,Candidatus Nostocoida,48,227.0,0.401
+Ruminiclostridium hungatei,227,12,Planifilum,54,227.0,0.426
+[Eubacterium] tenue group,227,12,Geotalea,77,227.0,0.493
+Alkaliphilus transvaalensis,227,11,Peptoniphilus grossensis ph5,100,227.0,0.672
+Archangium,227,11,Citrobacter sp. W59,61,227.0,0.461
+Catellicoccus,227,11,Calothrix UAM 374,38,227.0,0.344
+Chelatococcus asaccharovorans,227,11,Trichoderma deliquescens,73,227.0,0.463
+Naasia,227,11,Catenulispora,78,227.0,0.476
+Nitrobacter,227,11,Serinibacter,36,227.0,0.337
+Paludibacterium,227,11,Caldinitratiruptor microaerophilus,79,227.0,0.499
+Peptoniphilus grossensis ph5,227,11,Alkaliphilus transvaalensis,100,227.0,0.672
+Rs-D38 termite group,227,11,Tepidisphaera,100,227.0,0.545
+Salinirepens,227,11,Changchengzhania,65,227.0,0.435
+Tepidisphaera,227,11,Rs-D38 termite group,100,227.0,0.545
+Advenella,227,10,Z195MB87,100,227.0,0.486
+Aeromicrobium,227,10,Pseudarthrobacter,44,227.0,0.377
+Filimonas,227,10,Izhakiella,54,227.0,0.377
+Grimontia,227,10,Izhakiella,68,227.0,0.421
+Lelliottia,227,10,Dumontia simplex,47,227.0,0.344
+Limibaculum,227,10,Roseivirga,43,227.0,0.372
+Limimonas,227,10,Xylella,41,227.0,0.357
+Oceanicaulis,227,10,Dolosicoccus,73,227.0,0.443
+Planifilum,227,10,Ruminiclostridium hungatei,54,227.0,0.424
+Rikenella,227,10,Methyloceanibacter,73,227.0,0.483
+Siphonobacter,227,10,Tianweitania,54,227.0,0.395
+UCG-009,227,10,Litorilinea,79,227.0,0.45
+Z195MB87,227,10,Advenella,100,227.0,0.486
+Bouteloua dactyloides,227,9,Eikenella,100,227.0,0.46
+Candidatus Gortzia,227,9,Calothrix UAM 374,36,227.0,0.351
+Chaetosphaeridium globosum,227,9,Colwellia,46,227.0,0.374
+Conyzicola,227,9,Agreia,35,227.0,0.335
+Derxia,227,9,Anabaena bergii 09-02,40,227.0,0.362
+Eikenella,227,9,Bouteloua dactyloides,100,227.0,0.46
+Flexithrix,227,9,Flavisolibacter,52,54.0,0.347
+Gaiella sp. EBR4-RS1,227,9,Aestuariispira,80,227.0,0.457
+Gloeochaete wittrockiana,227,9,Desemzia,41,227.0,0.333
+Glutamicibacter,227,9,Angustibacter,38,227.0,0.33
+JCM 18997,227,9,Intestinimonas,72,227.0,0.443
+Klenkia,227,9,Planctomicrobium,40,227.0,0.341
+Lonsdalea,227,9,Paracraurococcus,100,227.0,0.537
+Paracraurococcus,227,9,Lonsdalea,100,227.0,0.537
+Photobacterium,227,9,Gulbenkiania,46,227.0,0.372
+Pseudomonas,227,9,Janthinobacterium,49,227.0,0.386
+SCGC-AB-539-J10,227,9,Proteus,58,227.0,0.454
+Anaerobiospirillum,227,8,Hungatella,56,227.0,0.44
+Andalucia godoyi,227,8,Niabella,100,227.0,0.622
+Blastococcus,227,8,Pseudoclavibacter,34,227.0,0.32
+Chlorella pyrenoidosa,227,8,Leeuwenhoekiella,100,227.0,0.608
+Cryobacterium,227,8,Shewanella,36,54.0,0.337
+Eoetvoesia,227,8,Youngiibacter,100,227.0,0.456
+Inquilinus,227,8,Thioclava,45,227.0,0.396
+Jeotgalibaca,227,8,Yangia,100,227.0,0.525
+Leeuwenhoekiella,227,8,Chlorella pyrenoidosa,100,227.0,0.608
+Marinifilum,227,8,Chlorella pyrenoidosa,100,227.0,0.608
+Micractinium conductrix,227,8,Planotetraspora,39,227.0,0.336
+Mitsuaria,227,8,Azoarcus,39,54.0,0.335
+NS4 marine group,227,8,Chlorella pyrenoidosa,100,227.0,0.608
+Niabella,227,8,Andalucia godoyi,100,227.0,0.622
+Nisaea,227,8,Andalucia godoyi,100,227.0,0.622
+Nitrospirillum,227,8,Salinarimonas,78,227.0,0.514
+SD04E11,227,8,Tianweitania,40,227.0,0.334
+Salinibacterium,227,8,Aeromicrobium,40,227.0,0.353
+Trichoderma deliquescens,227,8,Chelatococcus asaccharovorans,73,227.0,0.463
+Yangia,227,8,Jeotgalibaca,100,227.0,0.525
+Youngiibacter,227,8,Eoetvoesia,100,227.0,0.456
+Algivirga,227,7,Desemzia,51,227.0,0.393
+Candidatus Methylacidiphilum,227,7,Dermacoccus nishinomiyaensis,38,227.0,0.332
+Chlorella sorokiniana,227,7,Minicystis,60,227.0,0.41
+Desemzia,227,7,Algivirga,51,227.0,0.413
+Filomicrobium,227,7,Izhakiella,40,227.0,0.388
+Flaviaesturariibacter,227,7,Grateloupia filicina,100,227.0,0.601
+Grateloupia filicina,227,7,Flaviaesturariibacter,100,227.0,0.601
+Haematobacter,227,7,IMCC26134,43,54.0,0.318
+Mariprofundus,227,7,Pannonibacter,100,227.0,0.554
+Nitrosococcus,227,7,Flaviaesturariibacter,100,227.0,0.601
+Owenweeksia,227,7,Pediococcus,39,227.0,0.327
+Pannonibacter,227,7,Mariprofundus,100,227.0,0.554
+Prochlorococcus MIT9313,227,7,Z195MB87,61,227.0,0.447
+RB41,227,7,Schlegelella,37,227.0,0.32
+Raineya,227,7,Chelatococcus asaccharovorans,57,227.0,0.386
+Rhodanobacter,227,7,Rhodocytophaga,38,227.0,0.332
+SV1-3,227,7,Vulcaniibacterium,51,227.0,0.382
+Sulfuriflexus,227,7,Fretibacter,57,227.0,0.404
+Turicella,227,7,Acidithiobacillus,47,227.0,0.409
+Agreia,227,6,Dolosicoccus,37,227.0,0.342
+Bacillus,227,6,Paenisporosarcina,35,227.0,0.325
+Candidatus Fritschea,227,6,Arcticibacter,39,227.0,0.379
+Chara sp. Qiu 96222,227,6,Lebetimonas,100,227.0,0.508
+Dermabacter,227,6,Mitsuaria sp. 7,52,227.0,0.384
+Dolosicoccus,227,6,Labedella,78,227.0,0.49
+Finegoldia magna,227,6,Pararhodospirillum,39,227.0,0.348
+Gilvibacter,227,6,Anaplasma,54,227.0,0.416
+Lebetimonas,227,6,Chara sp. Qiu 96222,100,227.0,0.508
+Listeria,227,6,Trichoderma deliquescens,66,227.0,0.491
+Methylophaga,227,6,Jakoba bahamiensis,57,227.0,0.464
+Microcystis PCC-7914,227,6,Candidatus Planktoluna,42,54.0,0.349
+Pigmentiphaga,227,6,Lysinimonas,33,227.0,0.315
+Pseudacidovorax,227,6,Actinoalloteichus,42,227.0,0.396
+Salinimonas,227,6,Tissierella creatinophila,59,227.0,0.395
+Tistrella,227,6,Gilvibacter,39,227.0,0.342
+Burkholderia-Caballeronia-Paraburkholderia,227,5,Kinneretia,34,227.0,0.322
+Caldimonas,227,5,Tatumella,78,227.0,0.572
+Desulfosporosinus,227,5,Catenulispora,38,227.0,0.362
+Funaria hygrometrica,227,5,Gulbenkiania,71,227.0,0.422
+Gulbenkiania,227,5,Funaria hygrometrica,71,227.0,0.511
+Orrella,227,5,Achromobacter insolitus,71,227.0,0.464
+Patulibacter,227,5,Aeromicrobium,37,227.0,0.33
+Pediococcus,227,5,Fretibacter,48,227.0,0.394
+SUP05 cluster,227,5,Aestuariispira,38,227.0,0.337
+Ulvibacter,227,5,RBG-16-49-21,40,227.0,0.344
+Aerococcus,227,4,Virgisporangium,40,227.0,0.352
+Albirhodobacter,227,4,Desemzia,43,227.0,0.389
+Asticcacaulis,227,4,Sporosarcina,33,227.0,0.316
+Daucus carota subsp. sativus,227,4,Tatumella,62,227.0,0.485
+Flexibacter,227,4,Sulfuriflexus,46,227.0,0.389
+Fretibacter,227,4,Sulfuriflexus,57,227.0,0.448
+Luteimonas,227,4,Dolichospermum ucrainicum CHAB2153,33,227.0,0.323
+Muricauda,227,4,Thermoflexibacter,52,227.0,0.379
+RS25G,227,4,Leptolyngbya ANT.L52.2,53,227.0,0.401
+Rhodobacter sp. CW-39,227,4,Desemzia,45,227.0,0.361
+Ruania,227,4,Fontimonas,53,227.0,0.455
+Tepidimonas,227,4,Nitrospirillum,35,227.0,0.329
+Thermoflexibacter,227,4,Muricauda,52,227.0,0.401
+Atopobium,227,3,Family XIII UCG-001,31,227.0,0.305
+Brevibacterium,227,3,Candidatus Xiphinematobacter,39,223.0,0.318
+Diaminobutyricimonas,227,3,Tianweitania,35,227.0,0.332
+Endomicrobium,227,3,Filifactor,43,227.0,0.361
+Fibrella,227,3,Renibacterium,34,227.0,0.327
+Methyloligella,227,3,Thalassobius,32,227.0,0.318
+Mielichhoferia elongata,227,3,Insolitispirillum,48,227.0,0.412
+Nostoc SAG 60.79,227,3,Pinus canariensis,53,227.0,0.405
+Parafrigoribacterium,227,3,Actimicrobium,40,227.0,0.346
+Phyllobacterium,227,3,Lelliottia,34,227.0,0.329
+Thioalkalivibrio,227,3,Filifactor,48,227.0,0.406
+[Polyangium] brachysporum group,227,3,Gloeochaete wittrockiana,36,227.0,0.323
+Achromobacter sp. B7,227,2,Leiosporoceros dussii,42,227.0,0.367
+Actinoplanes,227,2,Caldinitratiruptor microaerophilus,31,227.0,0.305
+Orientia,227,2,Gilvibacter,42,227.0,0.367
+Oxalophagus,227,2,Ammoniphilus,37,227.0,0.352
+Tardiphaga,227,2,Mycetocola,32,227.0,0.319
+Algoriphagus sp. AK58,227,1,Dermacoccus nishinomiyaensis,38,227.0,0.377
+Knoellia,227,1,Janibacter,30,227.0,0.302
+Qipengyuania,227,1,Dumontia simplex,33,227.0,0.33
+Spirosoma,227,1,Ruminiclostridium hungatei,30,227.0,0.302
+Thermomicrobium,227,1,Castellaniella,51,227.0,0.513
+UBA6140,227,1,Mitsuaria,33,227.0,0.332
+Xiangella,227,1,Algivirga,49,227.0,0.492
+Paracoccus sp. TUT1021,228,0,,0,,0.0
+Paralcaligenes,229,0,,0,,0.0
+Parvularcula,230,0,,0,,0.0
+Pasteurella,231,0,,0,,0.0
+Pelagibaca,232,0,,0,,0.0
+Pelagicoccus,233,0,,0,,0.0
+Pelobacter,234,0,,0,,0.0
+Peptoniphilus,235,0,,0,,0.0
+Perexilibacter,236,0,,0,,0.0
+Persicobacter,237,0,,0,,0.0
+Petrobacter,238,0,,0,,0.0
+Phaeobacter,239,0,,0,,0.0
+Phaeospirillum,240,0,,0,,0.0
+Phormidium,241,0,,0,,0.0
+Physcomitrella patens,242,0,,0,,0.0
+Pir1 lineage,243,0,,0,,0.0
+Planctomyces,244,0,,0,,0.0
+Planktothricoides,245,0,,0,,0.0
+Planktothrix,246,0,,0,,0.0
+Planomonospora,247,0,,0,,0.0
+Plantago atrata,248,0,,0,,0.0
+Plantago coronopus,249,0,,0,,0.0
+Plasmodium vivax North Korean,250,0,,0,,0.0
+Pleurocapsa,251,0,,0,,0.0
+Polaribacter,252,0,,0,,0.0
+Porifericola,253,0,,0,,0.0
+Prochlorococcus,254,0,,0,,0.0
+Prolixibacter,255,0,,0,,0.0
+Pseudanabaena,256,0,,0,,0.0
+Pseudanabaena biceps PCC 7429,257,0,,0,,0.0
+Pseudanabaena sp. ABRG5-3,258,0,,0,,0.0
+Pseudoramibacter,259,0,,0,,0.0
+Pseudospirillum,260,0,,0,,0.0
+Pseudovibrio,261,0,,0,,0.0
+RC9 gut group,262,0,,0,,0.0
+Rapidithrix,263,0,,0,,0.0
+Reclinomonas americana,264,0,,0,,0.0
+Rhizobium,265,0,,0,,0.0
+Rhizomicrobium,266,0,,0,,0.0
+Rhodocista,267,0,,0,,0.0
+Rhodoligotrophos,268,0,,0,,0.0
+Rhodospira,269,0,,0,,0.0
+Rhodospirillum,270,0,,0,,0.0
+Rhodothermus,271,0,,0,,0.0
+Rhodovibrio,272,0,,0,,0.0
+Rickettsiella grylli,273,0,,0,,0.0
+Rs-M59 termite group,274,0,,0,,0.0
+Rubrivivax benzoatilyticus JA2,275,0,,0,,0.0
+SEEP-SRB2,276,0,,0,,0.0
+SEEP-SRB4,277,0,,0,,0.0
+SV1-8,278,0,,0,,0.0
+Saccharibacter,279,0,,0,,0.0
+Saccharofermentans,280,0,,0,,0.0
+Saccharothrix,281,0,,0,,0.0
+Salinibacter,282,0,,0,,0.0
+Salinivibrio,283,0,,0,,0.0
+Saprospira,284,0,,0,,0.0
+Scytonema,285,0,,0,,0.0
+Simonsiella,286,0,,0,,0.0
+Sinorickettsia chlamys,287,0,,0,,0.0
+Sneathiella,288,0,,0,,0.0
+Snowella,289,0,,0,,0.0
+Sodalis,290,0,,0,,0.0
+Sphingoaurantiacus,291,0,,0,,0.0
+Sphingomonas sp. GOBB3-C201,292,0,,0,,0.0
+Sphingomonas sp. MN 122.2a,293,0,,0,,0.0
+Polymorphobacter,294,50,Porphyrobacter,47,54.0,0.349
+Caulobacter,294,41,Rhizobacter,50,54.0,0.374
+Leptothrix,294,28,Undibacterium,62,294.0,0.433
+Pseudorhodobacter,294,28,Leptothrix,52,294.0,0.381
+Acidovorax,294,25,Leptothrix,53,294.0,0.414
+Undibacterium,294,24,Leptothrix,62,294.0,0.39
+Magnetospirillum,294,21,Aminobacter,67,294.0,0.396
+Aminobacter,294,20,Magnetospirillum,67,294.0,0.422
+Candidatus Methylopumilus,294,19,Polynucleobacter,92,294.0,0.467
+Polynucleobacter,294,19,Sphingorhabdus,93,294.0,0.456
+Azospirillum,294,18,Parvibaculum,42,223.0,0.34
+Bosea,294,17,Leptothrix,46,294.0,0.364
+Sphagnum palustre,294,17,Nothoceros aenigmaticus,69,294.0,0.436
+Sphingorhabdus,294,17,Polynucleobacter,93,294.0,0.47
+Xanthobacter,294,17,Aminobacter,65,294.0,0.4
+Novosphingobium,294,16,UKL13-1,48,54.0,0.381
+Ochrobactrum,294,16,Magnetospirillum,50,294.0,0.372
+Nothoceros aenigmaticus,294,15,Sphagnum palustre,69,294.0,0.473
+Rhodoferax,294,15,Polaromonas,78,294.0,0.462
+Silvanigrella,294,15,Candidatus Methylopumilus,48,294.0,0.36
+Cyanobium PCC-6307,294,14,Polaromonas,58,294.0,0.426
+Polaromonas,294,14,Rhodoferax,78,294.0,0.446
+Pseudanabaena PCC-7429,294,14,Polynucleobacter,63,294.0,0.465
+Pseudoxanthomonas,294,14,Devosia,42,54.0,0.348
+Closterium baillyanum,294,13,Nitella hyalina,88,294.0,0.45
+Nocardioides,294,13,Rhodococcus,43,294.0,0.365
+Aphanizomenon MDT14a,294,12,Planktothrix NIVA-CYA 15,68,294.0,0.421
+Aeromonas,294,11,Magnetospirillum,38,294.0,0.352
+Flavobacterium,294,11,Aminobacter,44,294.0,0.348
+Nitella hyalina,294,11,Closterium baillyanum,88,294.0,0.461
+Brenneria,294,10,Shewanella,39,54.0,0.328
+Hymenobacter,294,10,Porphyrobacter,45,54.0,0.341
+Mycoplana,294,10,Aminobacter,57,294.0,0.382
+Planktothrix NIVA-CYA 15,294,10,Aphanizomenon MDT14a,68,294.0,0.443
+Myxococcus,294,8,Corallococcus,45,54.0,0.342
+Niveispirillum,294,8,Magnetospirillum,42,294.0,0.356
+Sphingomonas,294,8,Massilia,42,54.0,0.359
+Leptothrix sp. FC_170,294,7,Candidatus Methylopumilus,40,294.0,0.347
+Rhodococcus,294,7,Nocardioides,43,294.0,0.369
+Sphaerotilus,294,7,Leptothrix,48,294.0,0.437
+Brevundimonas,294,5,Polynucleobacter,44,294.0,0.394
+Achromobacter,294,4,Ochrobactrum,33,294.0,0.316
+Bradyrhizobium,294,4,Roseococcus,33,223.0,0.306
+Chryseobacterium,294,3,Nocardioides,36,294.0,0.354
+Stenotrophomonas,294,3,Achromobacter,31,294.0,0.314
+Caedibacter,294,2,Magnetospirillum,35,294.0,0.334
+Sphingobium,294,2,Xanthobacter,33,294.0,0.321
+Fibrobacter,294,1,Brenneria,35,294.0,0.352
+Nitrosospira,294,1,Leptothrix sp. FC_170,33,294.0,0.33
+Paenibacillus,294,1,Azospirillum,30,294.0,0.305
+Parasediminibacterium,294,1,Azospirillum,32,294.0,0.323
+Spirulina,295,0,,0,,0.0
+Sporomusa,296,0,,0,,0.0
+Stigmatella,297,0,,0,,0.0
+Stigonema,298,0,,0,,0.0
+Sufflavibacter,299,0,,0,,0.0
+Sulfitobacter,300,0,,0,,0.0
+Sulfurihydrogenibium,301,0,,0,,0.0
+Sulfurivirga,302,0,,0,,0.0
+Sunxiuqinia,303,0,,0,,0.0
+Synechococcus,304,0,,0,,0.0
+Synechococcus sp. PCC 7920,305,0,,0,,0.0
+Syntrichia ruralis,306,0,,0,,0.0
+Takakia lepidozioides,307,0,,0,,0.0
+Tamlana,308,0,,0,,0.0
+Tenacibaculum,309,0,,0,,0.0
+Tepidimicrobium,310,0,,0,,0.0
+Teredinibacter,311,0,,0,,0.0
+Termite planctomycete cluster,312,0,,0,,0.0
+Thalassobaculum,313,0,,0,,0.0
+Thalassomonas,314,0,,0,,0.0
+Thalassospira,315,0,,0,,0.0
+Thermoanaerobacter,316,0,,0,,0.0
+Thermodesulforhabdus,317,0,,0,,0.0
+Thermodesulfovibrio,318,0,,0,,0.0
+Thermomonospora,319,0,,0,,0.0
+Thermosulfidibacter,320,0,,0,,0.0
+Thermovenabulum,321,0,,0,,0.0
+Thiohalocapsa,322,0,,0,,0.0
+Thiohalorhabdus,323,0,,0,,0.0
+Thiomicrospira,324,0,,0,,0.0
+Thioploca,325,0,,0,,0.0
+Thioprofundum,326,0,,0,,0.0
+Thiorhodovibrio,327,0,,0,,0.0
+Tindallia,328,0,,0,,0.0
+Tissierella,329,0,,0,,0.0
+Trueperella,330,0,,0,,0.0
+Tuber borchii symbiont b-17BO,331,0,,0,,0.0
+Tunicatimonas,332,0,,0,,0.0
+Tychonema CCAP 1459-11B,333,0,,0,,0.0
+Tychonema bourrellyi CCAP 1459/11B,334,0,,0,,0.0
+Vagococcus,335,0,,0,,0.0
+Vasilyevaea,336,0,,0,,0.0
+Vulcanibacillus,337,0,,0,,0.0
+Wautersiella,338,0,,0,,0.0
+Weeksella,339,0,,0,,0.0
+Williamsia,340,0,,0,,0.0
+Winogradskyella,341,0,,0,,0.0
+Wohlfahrtiimonas,342,0,,0,,0.0
+Woodsholea,343,0,,0,,0.0
+ZD0417 marine group,344,0,,0,,0.0
+Zamia integrifolia,345,0,,0,,0.0
+Zimmermannella,346,0,,0,,0.0
+Zymomonas,347,0,,0,,0.0
+endosymbiont of Acanthamoeba sp. UWC36,348,0,,0,,0.0
+endosymbiont of Conchocele disjuncta,349,0,,0,,0.0
+methanotrophic endosymbiont of Bathymodiolus puteoserpentis (Logatchev),350,0,,0,,0.0
+midgut symbiont of Parastrachia japonensis,351,0,,0,,0.0
+p-1088-a5 gut group,352,0,,0,,0.0
+possible genus 02,353,0,,0,,0.0
+vadinBC27 wastewater-sludge group,354,0,,0,,0.0

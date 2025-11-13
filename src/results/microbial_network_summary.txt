@@ -1,0 +1,533 @@
+================================================================================
+ANALYSE DE RÉSEAU MICROBIEN - RÉSUMÉ COMPLET
+================================================================================
+
+1. STATISTIQUES DU GRAPHE
+----------------------------------------
+Nombre de genres (nœuds): 2074
+Nombre de connexions (arêtes): 81990
+Densité du réseau: 0.0381
+Degré moyen: 79.06
+Degré maximum: 444
+Corrélation moyenne: 0.437 (44%)
+Composantes connexes: 351
+
+2. STRUCTURE DES COMMUNAUTÉS
+----------------------------------------
+Nombre de communautés: 355
+Modularité Q: 0.3804
+
+Tailles des communautés:
+  Communauté 0: 1 genres
+  Communauté 1: 1 genres
+  Communauté 2: 1 genres
+  Communauté 3: 1 genres
+  Communauté 4: 1 genres
+  Communauté 5: 1 genres
+  Communauté 6: 1 genres
+  Communauté 7: 1 genres
+  Communauté 8: 1 genres
+  Communauté 9: 1 genres
+  Communauté 10: 1 genres
+  Communauté 11: 1 genres
+  Communauté 12: 1 genres
+  Communauté 13: 1 genres
+  Communauté 14: 1 genres
+  Communauté 15: 1 genres
+  Communauté 16: 1 genres
+  Communauté 17: 1 genres
+  Communauté 18: 1 genres
+  Communauté 19: 1 genres
+  Communauté 20: 1 genres
+  Communauté 21: 1 genres
+  Communauté 22: 1 genres
+  Communauté 23: 1 genres
+  Communauté 24: 1 genres
+  Communauté 25: 1 genres
+  Communauté 26: 1 genres
+  Communauté 27: 1 genres
+  Communauté 28: 1 genres
+  Communauté 29: 1 genres
+  Communauté 30: 1 genres
+  Communauté 31: 1 genres
+  Communauté 32: 1 genres
+  Communauté 33: 1 genres
+  Communauté 34: 1 genres
+  Communauté 35: 1 genres
+  Communauté 36: 1 genres
+  Communauté 37: 1 genres
+  Communauté 38: 1 genres
+  Communauté 39: 1 genres
+  Communauté 40: 1 genres
+  Communauté 41: 1 genres
+  Communauté 42: 1 genres
+  Communauté 43: 1 genres
+  Communauté 44: 1 genres
+  Communauté 45: 1 genres
+  Communauté 46: 1 genres
+  Communauté 47: 1 genres
+  Communauté 48: 1 genres
+  Communauté 49: 1 genres
+  Communauté 50: 1 genres
+  Communauté 51: 1 genres
+  Communauté 52: 1 genres
+  Communauté 53: 1 genres
+  Communauté 54: 307 genres
+  Communauté 55: 1 genres
+  Communauté 56: 1 genres
+  Communauté 57: 1 genres
+  Communauté 58: 1 genres
+  Communauté 59: 1 genres
+  Communauté 60: 1 genres
+  Communauté 61: 1 genres
+  Communauté 62: 12 genres
+  Communauté 63: 1 genres
+  Communauté 64: 1 genres
+  Communauté 65: 1 genres
+  Communauté 66: 1 genres
+  Communauté 67: 1 genres
+  Communauté 68: 1 genres
+  Communauté 69: 1 genres
+  Communauté 70: 1 genres
+  Communauté 71: 1 genres
+  Communauté 72: 1 genres
+  Communauté 73: 1 genres
+  Communauté 74: 1 genres
+  Communauté 75: 1 genres
+  Communauté 76: 1 genres
+  Communauté 77: 1 genres
+  Communauté 78: 1 genres
+  Communauté 79: 1 genres
+  Communauté 80: 1 genres
+  Communauté 81: 1 genres
+  Communauté 82: 1 genres
+  Communauté 83: 1 genres
+  Communauté 84: 1 genres
+  Communauté 85: 1 genres
+  Communauté 86: 1 genres
+  Communauté 87: 1 genres
+  Communauté 88: 1 genres
+  Communauté 89: 1 genres
+  Communauté 90: 1 genres
+  Communauté 91: 1 genres
+  Communauté 92: 1 genres
+  Communauté 93: 1 genres
+  Communauté 94: 1 genres
+  Communauté 95: 1 genres
+  Communauté 96: 1 genres
+  Communauté 97: 1 genres
+  Communauté 98: 1 genres
+  Communauté 99: 1 genres
+  Communauté 100: 1 genres
+  Communauté 101: 1 genres
+  Communauté 102: 1 genres
+  Communauté 103: 1 genres
+  Communauté 104: 1 genres
+  Communauté 105: 1 genres
+  Communauté 106: 1 genres
+  Communauté 107: 1 genres
+  Communauté 108: 1 genres
+  Communauté 109: 1 genres
+  Communauté 110: 1 genres
+  Communauté 111: 1 genres
+  Communauté 112: 1 genres
+  Communauté 113: 1 genres
+  Communauté 114: 1 genres
+  Communauté 115: 1 genres
+  Communauté 116: 1 genres
+  Communauté 117: 1 genres
+  Communauté 118: 1 genres
+  Communauté 119: 1 genres
+  Communauté 120: 1 genres
+  Communauté 121: 1 genres
+  Communauté 122: 1 genres
+  Communauté 123: 1 genres
+  Communauté 124: 1 genres
+  Communauté 125: 1 genres
+  Communauté 126: 1 genres
+  Communauté 127: 1 genres
+  Communauté 128: 1 genres
+  Communauté 129: 1 genres
+  Communauté 130: 1 genres
+  Communauté 131: 1 genres
+  Communauté 132: 1 genres
+  Communauté 133: 1 genres
+  Communauté 134: 1 genres
+  Communauté 135: 1 genres
+  Communauté 136: 1 genres
+  Communauté 137: 1 genres
+  Communauté 138: 1 genres
+  Communauté 139: 1 genres
+  Communauté 140: 1 genres
+  Communauté 141: 1 genres
+  Communauté 142: 1 genres
+  Communauté 143: 1 genres
+  Communauté 144: 1 genres
+  Communauté 145: 1 genres
+  Communauté 146: 1 genres
+  Communauté 147: 1 genres
+  Communauté 148: 1 genres
+  Communauté 149: 1 genres
+  Communauté 150: 1 genres
+  Communauté 151: 1 genres
+  Communauté 152: 1 genres
+  Communauté 153: 1 genres
+  Communauté 154: 1 genres
+  Communauté 155: 1 genres
+  Communauté 156: 1 genres
+  Communauté 157: 1 genres
+  Communauté 158: 1 genres
+  Communauté 159: 1 genres
+  Communauté 160: 1 genres
+  Communauté 161: 1 genres
+  Communauté 162: 1 genres
+  Communauté 163: 1 genres
+  Communauté 164: 1 genres
+  Communauté 165: 1 genres
+  Communauté 166: 1 genres
+  Communauté 167: 1 genres
+  Communauté 168: 1 genres
+  Communauté 169: 1 genres
+  Communauté 170: 1 genres
+  Communauté 171: 1 genres
+  Communauté 172: 1 genres
+  Communauté 173: 1 genres
+  Communauté 174: 1 genres
+  Communauté 175: 1 genres
+  Communauté 176: 1 genres
+  Communauté 177: 1 genres
+  Communauté 178: 1 genres
+  Communauté 179: 1 genres
+  Communauté 180: 1 genres
+  Communauté 181: 1 genres
+  Communauté 182: 1 genres
+  Communauté 183: 1 genres
+  Communauté 184: 1 genres
+  Communauté 185: 1 genres
+  Communauté 186: 1 genres
+  Communauté 187: 1 genres
+  Communauté 188: 1 genres
+  Communauté 189: 1 genres
+  Communauté 190: 1 genres
+  Communauté 191: 1 genres
+  Communauté 192: 1 genres
+  Communauté 193: 1 genres
+  Communauté 194: 1 genres
+  Communauté 195: 1 genres
+  Communauté 196: 1 genres
+  Communauté 197: 1 genres
+  Communauté 198: 1 genres
+  Communauté 199: 1 genres
+  Communauté 200: 1 genres
+  Communauté 201: 1 genres
+  Communauté 202: 1 genres
+  Communauté 203: 1 genres
+  Communauté 204: 1 genres
+  Communauté 205: 1 genres
+  Communauté 206: 1 genres
+  Communauté 207: 1 genres
+  Communauté 208: 1 genres
+  Communauté 209: 1 genres
+  Communauté 210: 1 genres
+  Communauté 211: 1 genres
+  Communauté 212: 1 genres
+  Communauté 213: 1 genres
+  Communauté 214: 1 genres
+  Communauté 215: 1 genres
+  Communauté 216: 1 genres
+  Communauté 217: 1 genres
+  Communauté 218: 1 genres
+  Communauté 219: 1 genres
+  Communauté 220: 1 genres
+  Communauté 221: 1 genres
+  Communauté 222: 1 genres
+  Communauté 223: 290 genres
+  Communauté 224: 1 genres
+  Communauté 225: 1 genres
+  Communauté 226: 1 genres
+  Communauté 227: 1064 genres
+  Communauté 228: 1 genres
+  Communauté 229: 1 genres
+  Communauté 230: 1 genres
+  Communauté 231: 1 genres
+  Communauté 232: 1 genres
+  Communauté 233: 1 genres
+  Communauté 234: 1 genres
+  Communauté 235: 1 genres
+  Communauté 236: 1 genres
+  Communauté 237: 1 genres
+  Communauté 238: 1 genres
+  Communauté 239: 1 genres
+  Communauté 240: 1 genres
+  Communauté 241: 1 genres
+  Communauté 242: 1 genres
+  Communauté 243: 1 genres
+  Communauté 244: 1 genres
+  Communauté 245: 1 genres
+  Communauté 246: 1 genres
+  Communauté 247: 1 genres
+  Communauté 248: 1 genres
+  Communauté 249: 1 genres
+  Communauté 250: 1 genres
+  Communauté 251: 1 genres
+  Communauté 252: 1 genres
+  Communauté 253: 1 genres
+  Communauté 254: 1 genres
+  Communauté 255: 1 genres
+  Communauté 256: 1 genres
+  Communauté 257: 1 genres
+  Communauté 258: 1 genres
+  Communauté 259: 1 genres
+  Communauté 260: 1 genres
+  Communauté 261: 1 genres
+  Communauté 262: 1 genres
+  Communauté 263: 1 genres
+  Communauté 264: 1 genres
+  Communauté 265: 1 genres
+  Communauté 266: 1 genres
+  Communauté 267: 1 genres
+  Communauté 268: 1 genres
+  Communauté 269: 1 genres
+  Communauté 270: 1 genres
+  Communauté 271: 1 genres
+  Communauté 272: 1 genres
+  Communauté 273: 1 genres
+  Communauté 274: 1 genres
+  Communauté 275: 1 genres
+  Communauté 276: 1 genres
+  Communauté 277: 1 genres
+  Communauté 278: 1 genres
+  Communauté 279: 1 genres
+  Communauté 280: 1 genres
+  Communauté 281: 1 genres
+  Communauté 282: 1 genres
+  Communauté 283: 1 genres
+  Communauté 284: 1 genres
+  Communauté 285: 1 genres
+  Communauté 286: 1 genres
+  Communauté 287: 1 genres
+  Communauté 288: 1 genres
+  Communauté 289: 1 genres
+  Communauté 290: 1 genres
+  Communauté 291: 1 genres
+  Communauté 292: 1 genres
+  Communauté 293: 1 genres
+  Communauté 294: 51 genres
+  Communauté 295: 1 genres
+  Communauté 296: 1 genres
+  Communauté 297: 1 genres
+  Communauté 298: 1 genres
+  Communauté 299: 1 genres
+  Communauté 300: 1 genres
+  Communauté 301: 1 genres
+  Communauté 302: 1 genres
+  Communauté 303: 1 genres
+  Communauté 304: 1 genres
+  Communauté 305: 1 genres
+  Communauté 306: 1 genres
+  Communauté 307: 1 genres
+  Communauté 308: 1 genres
+  Communauté 309: 1 genres
+  Communauté 310: 1 genres
+  Communauté 311: 1 genres
+  Communauté 312: 1 genres
+  Communauté 313: 1 genres
+  Communauté 314: 1 genres
+  Communauté 315: 1 genres
+  Communauté 316: 1 genres
+  Communauté 317: 1 genres
+  Communauté 318: 1 genres
+  Communauté 319: 1 genres
+  Communauté 320: 1 genres
+  Communauté 321: 1 genres
+  Communauté 322: 1 genres
+  Communauté 323: 1 genres
+  Communauté 324: 1 genres
+  Communauté 325: 1 genres
+  Communauté 326: 1 genres
+  Communauté 327: 1 genres
+  Communauté 328: 1 genres
+  Communauté 329: 1 genres
+  Communauté 330: 1 genres
+  Communauté 331: 1 genres
+  Communauté 332: 1 genres
+  Communauté 333: 1 genres
+  Communauté 334: 1 genres
+  Communauté 335: 1 genres
+  Communauté 336: 1 genres
+  Communauté 337: 1 genres
+  Communauté 338: 1 genres
+  Communauté 339: 1 genres
+  Communauté 340: 1 genres
+  Communauté 341: 1 genres
+  Communauté 342: 1 genres
+  Communauté 343: 1 genres
+  Communauté 344: 1 genres
+  Communauté 345: 1 genres
+  Communauté 346: 1 genres
+  Communauté 347: 1 genres
+  Communauté 348: 1 genres
+  Communauté 349: 1 genres
+  Communauté 350: 1 genres
+  Communauté 351: 1 genres
+  Communauté 352: 1 genres
+  Communauté 353: 1 genres
+  Communauté 354: 1 genres
+
+3. PONTS FAIBLES CRITIQUES (TOP 15)
+----------------------------------------
+Ces connexions inter-communautés sont probablement essentielles
+pour la survie saisonnière et la résilience écologique.
+
+1. Closterium baillyanum <-> Diphyscium foliosum
+   Communautés: 294 <-> 54
+   Corrélation: 31% | Edge Betweenness: 0.0019
+   Embeddedness: 0.308 | Bridge Score: 0.0004
+
+2. Piscinibacter <-> Rhodobacter sp. BACL10 MAG-120910-bin24
+   Communautés: 54 <-> 227
+   Corrélation: 30% | Edge Betweenness: 0.0013
+   Embeddedness: 0.077 | Bridge Score: 0.0004
+
+3. Dysgonomonas <-> Proteiniclasticum
+   Communautés: 227 <-> 223
+   Corrélation: 31% | Edge Betweenness: 0.0012
+   Embeddedness: 0.088 | Bridge Score: 0.0003
+
+4. IMCC26134 <-> Pseudonocardia
+   Communautés: 54 <-> 62
+   Corrélation: 30% | Edge Betweenness: 0.0011
+   Embeddedness: 0.000 | Bridge Score: 0.0003
+
+5. Acetoanaerobium <-> Psychromonas
+   Communautés: 223 <-> 227
+   Corrélation: 30% | Edge Betweenness: 0.0011
+   Embeddedness: 0.028 | Bridge Score: 0.0003
+
+6. Bergeyella <-> [Cytophaga] xylanolytica group
+   Communautés: 227 <-> 223
+   Corrélation: 30% | Edge Betweenness: 0.0011
+   Embeddedness: 0.069 | Bridge Score: 0.0003
+
+7. JCM 18997 <-> Roseibacillus
+   Communautés: 227 <-> 223
+   Corrélation: 32% | Edge Betweenness: 0.0009
+   Embeddedness: 0.000 | Bridge Score: 0.0003
+
+8. Buttiauxella <-> Lelliottia
+   Communautés: 54 <-> 227
+   Corrélation: 32% | Edge Betweenness: 0.0010
+   Embeddedness: 0.100 | Bridge Score: 0.0003
+
+9. Dokdonella <-> Gluconobacter
+   Communautés: 223 <-> 227
+   Corrélation: 30% | Edge Betweenness: 0.0010
+   Embeddedness: 0.083 | Bridge Score: 0.0003
+
+10. Mycoplasma <-> Thioalkalivibrio
+   Communautés: 223 <-> 227
+   Corrélation: 32% | Edge Betweenness: 0.0008
+   Embeddedness: 0.000 | Bridge Score: 0.0003
+
+11. Candidatus Obscuribacter <-> Fermentimonas
+   Communautés: 54 <-> 227
+   Corrélation: 30% | Edge Betweenness: 0.0008
+   Embeddedness: 0.071 | Bridge Score: 0.0002
+
+12. Janibacter <-> Vibrio
+   Communautés: 227 <-> 54
+   Corrélation: 32% | Edge Betweenness: 0.0007
+   Embeddedness: 0.000 | Bridge Score: 0.0002
+
+13. Azospira <-> Magnetospirillum
+   Communautés: 54 <-> 294
+   Corrélation: 31% | Edge Betweenness: 0.0011
+   Embeddedness: 0.286 | Bridge Score: 0.0002
+
+14. Acinetobacter <-> Chryseobacterium
+   Communautés: 223 <-> 294
+   Corrélation: 34% | Edge Betweenness: 0.0007
+   Embeddedness: 0.000 | Bridge Score: 0.0002
+
+15. Hymenobacter <-> IMCC26134
+   Communautés: 294 <-> 54
+   Corrélation: 30% | Edge Betweenness: 0.0008
+   Embeddedness: 0.100 | Bridge Score: 0.0002
+
+4. HUBS CONNECTEURS (TOP 15)
+----------------------------------------
+Ces genres relient plusieurs communautés et jouent probablement
+un rôle clé dans la structure du réseau.
+
+1. Rugamonas (Communauté 227)
+   Degré: 16 | Communautés connectées: 4
+   Participation Coefficient: 0.7266
+
+2. Acinetobacter (Communauté 223)
+   Degré: 17 | Communautés connectées: 4
+   Participation Coefficient: 0.6990
+
+3. Sphingomonas (Communauté 294)
+   Degré: 8 | Communautés connectées: 4
+   Participation Coefficient: 0.6875
+
+4. Pseudarthrobacter (Communauté 227)
+   Degré: 51 | Communautés connectées: 4
+   Participation Coefficient: 0.6728
+
+5. Pseudonocardia (Communauté 62)
+   Degré: 3 | Communautés connectées: 3
+   Participation Coefficient: 0.6667
+
+6. Janthinobacterium (Communauté 227)
+   Degré: 39 | Communautés connectées: 4
+   Participation Coefficient: 0.6654
+
+7. Candidatus Limnoluna (Communauté 223)
+   Degré: 38 | Communautés connectées: 3
+   Participation Coefficient: 0.6607
+
+8. Limimaricola (Communauté 223)
+   Degré: 18 | Communautés connectées: 3
+   Participation Coefficient: 0.6605
+
+9. Chitinivorax (Communauté 227)
+   Degré: 83 | Communautés connectées: 3
+   Participation Coefficient: 0.6590
+
+10. Polycyclovorans (Communauté 227)
+   Degré: 50 | Communautés connectées: 3
+   Participation Coefficient: 0.6568
+
+11. Undibacterium (Communauté 294)
+   Degré: 24 | Communautés connectées: 4
+   Participation Coefficient: 0.6562
+
+12. Methylobacter (Communauté 223)
+   Degré: 26 | Communautés connectées: 3
+   Participation Coefficient: 0.6538
+
+13. Sphaerotilus (Communauté 294)
+   Degré: 7 | Communautés connectées: 3
+   Participation Coefficient: 0.6531
+
+14. Zoogloea (Communauté 223)
+   Degré: 36 | Communautés connectées: 4
+   Participation Coefficient: 0.6528
+
+15. Pantoea (Communauté 227)
+   Degré: 58 | Communautés connectées: 3
+   Participation Coefficient: 0.6516
+
+5. INTERPRÉTATION ÉCOLOGIQUE
+----------------------------------------
+- Les PONTS FAIBLES représentent des interactions surprenantes entre
+  genres taxonomiquement éloignés. Ils peuvent révéler des dépendances
+  métaboliques ou des relations de commensalisme.
+
+- Les HUBS CONNECTEURS sont des genres 'généralistes' qui peuvent
+  faciliter les transitions saisonnières (hiver/été) en maintenant
+  la connectivité du réseau.
+
+- Pour l'analyse saisonnière future: comparez les ponts faibles
+  qui persistent entre saisons vs ceux qui changent.

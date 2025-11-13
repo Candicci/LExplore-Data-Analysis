@@ -6,7 +6,7 @@ def ensure_results_dir():
     results_dir = "results"
     if not os.path.exists(results_dir):
         os.makedirs(results_dir)
-        print(f"📁 Dossier 'results' créé")
+        print(f"Dossier 'results' créé")
     return results_dir
 
 def export_community_analysis(G, partition):
@@ -67,8 +67,6 @@ def export_community_analysis(G, partition):
     df_edges.to_csv(edges_file, index=False, encoding='utf-8-sig')
     
     print(f"✅ Données exportées dans le dossier 'results':")
-    print(f"   📊 {community_file}")
-    print(f"   🔗 {edges_file}")
     
     return df_communities, df_edges
 
