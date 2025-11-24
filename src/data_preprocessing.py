@@ -25,7 +25,7 @@ def clr_transform(df):
     return clr_df 
 
 #### DATA loading and preprocessing #### TODO: à modulariser dans des petites fonctions...
-def correlation_matrix():
+def get_correlation_matrix():
 
 # 1. Upload both files
     otus_df = pd.read_csv('../data/otus_data.csv', index_col=0)
