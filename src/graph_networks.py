@@ -17,12 +17,13 @@ def get_genus_metrics(G, genus_name):
     Returns:
         dict avec toutes les métriques ou None si genus non trouvé
     """
-    # Vérifier si le genus existe (case-insensitive)
+    # Vérifier si le genus existe 
     if genus_name not in G.nodes():
         matching = [n for n in G.nodes() if n.lower() == genus_name.lower()]
         
         if not matching:
             print(f"❌ Genus '{genus_name}' unfound.")
+            return None
         else:
             genus_name = matching[0]
     
@@ -84,7 +85,6 @@ def get_genus_metrics(G, genus_name):
     return metrics
 
 
-
 def build_graph(correlation_matrix, min_threshold=0.05, sign='positive'):
     """
     Construit un graphe à partir de la matrice de corrélation
@@ -97,29 +97,41 @@ def build_graph(correlation_matrix, min_threshold=0.05, sign='positive'):
     Returns:
         networkx.Graph avec arêtes pondérées
     """
-    corr_matrix = correlation_matrix.copy()
+    corr_matrix = correlation_matrix.values
+    n = len(corr_matrix)
     
+    # 1. Matrice triangulaire supérieure pour éviter les doublons (A-B same as B-A)
+    triu_mask = np.triu(np.ones((n, n), dtype=bool), 1)
+    
+    # 2. Masque de valeur selon le signe
+    if sign == 'positive':
+        value_mask = corr_matrix > min_threshold
+    else:
+        value_mask = corr_matrix < -min_threshold
+    
+    
+    rows, cols = np.where(triu_mask & value_mask) # récupération des données
+    correlations = corr_matrix[rows, cols]  
+    
+    # 5. Construction du graphe
     G = nx.Graph()
+    genera = correlation_matrix.index.tolist()
+    G.add_nodes_from(genera)
     
-    # Ajouter tous les nœuds (genera)
-    for genus in corr_matrix.index:
-        G.add_node(genus)
-
+    # 6. Ajout des arêtes avec information complète
+    edges = []
+    for i, j, corr in zip(rows, cols, correlations):
+        edges.append((
+            genera[i], genera[j],
+            {
+                'weight': abs(corr),        # Pour NetworkX
+                'original_corr': corr,      # ← SIGNÉ pour analyse
+                'type': 'positive' if corr > 0 else 'negative'
+            }
+        ))
     
-    # Parcourir la matrice triangulaire supérieure
-    corr_values = corr_matrix.values
-    genera = corr_matrix.index.tolist()
-    edges_added = 0 
-
-    for i in range(len(genera)):
-        for j in range(i+1, len(genera)):
-            coeff = corr_values[i, j]  
-            if (sign == 'positive' and coeff > min_threshold) or \
-            (sign == 'negative' and coeff < -min_threshold):
-                G.add_edge(genera[i], genera[j], weight=abs(coeff), original_corr=coeff)
-                edges_added +=1
-    
-    print(f"✅ Graphe {sign} : {G.number_of_nodes()} nœuds, {edges_added} arêtes (seuil min: {min_threshold})")
+    G.add_edges_from(edges)
+    print(f"✅ Graphe {sign}: {len(genera)} nœuds, {len(edges)} arêtes")
     return G
 
 
@@ -131,7 +143,6 @@ def filter_graph(G, threshold):
     
    # Copie seulement les arêtes qui passent le seuil
     edges_to_keep = [(u, v, d) for u, v, d in G.edges(data=True) if d['weight'] >= threshold]
-    G_filtered = nx.Graph()
     G_filtered.add_edges_from([(u, v, d) for u, v, d in edges_to_keep])    
 
     return G_filtered
@@ -158,7 +169,6 @@ def find_optimal_threshold(G_complete, target_density=0.05):
     optimal_threshold = thresholds[optimal_index]
     
     return optimal_threshold
-
 
 
 def plot_top_genera(G, top_n=20, metric='degree'):
@@ -250,9 +260,6 @@ def plot_top_genera(G, top_n=20, metric='degree'):
     return df
 
 
-
-
-
 def plot_correlation_distribution(G, ax=None):
     """
     Crée un histogramme de la distribution des corrélations (poids des arêtes)
@@ -318,7 +325,6 @@ def plot_correlation_distribution(G, ax=None):
         plt.show()
 
 
-
 def visualize_subgraph(G, n_nodes, selection='degree', layout='spring', highlight_genus=None):
     """
     Visualise un sous-graphe avec N nœuds sélectionnés
@@ -334,8 +340,9 @@ def visualize_subgraph(G, n_nodes, selection='degree', layout='spring', highligh
         Sous-graphe visualisé
     """
     import matplotlib.pyplot as plt
+    from matplotlib.lines import Line2D
     
-    n_nodes = int(n_nodes)  # Sécurité
+    n_nodes = int(n_nodes)  
     
     # Sélection des nœuds selon la stratégie
     if selection == 'degree':
@@ -371,6 +378,24 @@ def visualize_subgraph(G, n_nodes, selection='degree', layout='spring', highligh
     print(f"Nœuds: {G_sub.number_of_nodes()}")
     print(f"Arêtes: {G_sub.number_of_edges()}")
     print(f"Composantes connexes: {nx.number_connected_components(G_sub)}")
+    
+    # CALCUL DES SEUILS RELATIFS
+    degrees = [G_sub.degree(node) for node in G_sub.nodes()]
+    
+    # Éviter les erreurs si pas assez de nœuds
+    if len(degrees) >= 4:  # Au moins 4 nœuds pour des percentiles significatifs
+        p75 = np.percentile(degrees, 75)  # 25% les plus connectés
+        p50 = np.percentile(degrees, 50)  # Médiane
+        p25 = np.percentile(degrees, 25)  # 25% les moins connectés
+    else:
+        # Fallback pour petits sous-graphes
+        sorted_degrees = sorted(degrees)
+        p25 = sorted_degrees[0] if len(sorted_degrees) > 0 else 0
+        p50 = sorted_degrees[len(sorted_degrees)//2] if len(sorted_degrees) > 0 else 0
+        p75 = sorted_degrees[-1] if len(sorted_degrees) > 0 else 0
+    
+    print(f"📊 Distribution des degrés: min={min(degrees) if degrees else 0}, max={max(degrees) if degrees else 0}")
+    print(f"📈 Percentiles: 25%={p25:.1f}, 50%={p50:.1f}, 75%={p75:.1f}")
     print(f"{'='*80}\n")
     
     # Calculer le layout
@@ -383,37 +408,44 @@ def visualize_subgraph(G, n_nodes, selection='degree', layout='spring', highligh
     else:
         pos = nx.spring_layout(G_sub, seed=42)
     
-    # Préparer les couleurs et tailles des nœuds
+    # Préparer les couleurs et tailles des nœuds (AVEC SEUILS RELATIFS)
     node_colors = []
     node_sizes = []
     
     for node in G_sub.nodes():
         degree = G_sub.degree(node)
         
-        # Couleur selon le degré
-        if degree >= 20:
-            node_colors.append('#2ecc71')  # Vert (haut degré)
-        elif degree >= 10:
-            node_colors.append('#f1c40f')  # Jaune
-        elif degree >= 5:
-            node_colors.append('#f39c12')  # Orange
+        # Seuils relatifs adaptatifs
+        if degree >= p75:
+            node_colors.append('#2ecc71')  # Vert = top 25%
+        elif degree >= p50:
+            node_colors.append('#f1c40f')  # Jaune = 25%-50%
+        elif degree >= p25:
+            node_colors.append('#f39c12')  # Orange = 50%-75%
         else:
-            node_colors.append('#e74c3c')  # Rouge (faible degré)
+            node_colors.append('#e74c3c')  # Rouge = bottom 25%
         
-        # Taille proportionnelle au degré
-        node_sizes.append(100 + degree * 10)
+        # Taille proportionnelle au degré (relative)
+        max_deg = max(degrees) if degrees else 1
+        min_deg = min(degrees) if degrees else 0
+        if max_deg > min_deg:
+            # Normalisation entre 200 et 800
+            normalized_size = 200 + (degree - min_deg) / (max_deg - min_deg) * 600
+        else:
+            normalized_size = 500  # Taille par défaut si tous égaux
+        node_sizes.append(normalized_size)
     
     # Highlight un genus spécifique si demandé
     if highlight_genus and highlight_genus in G_sub.nodes():
         highlight_idx = list(G_sub.nodes()).index(highlight_genus)
         node_colors[highlight_idx] = '#9b59b6'  # Violet
-        node_sizes[highlight_idx] = 800  # Très gros
+        node_sizes[highlight_idx] = 1000  # Très gros
     
     # Poids des arêtes pour la visualisation
     edge_weights = [G_sub[u][v]['weight'] for u, v in G_sub.edges()]
     edge_widths = [w * 3 for w in edge_weights]  # Multiplier pour visibilité
     
-    # Couleurs des arêtes selon le poids
+    # Couleurs des arêtes selon le poids (garder les seuils fixes car biologiques)
     edge_colors = []
     for w in edge_weights:
         if w >= 0.7:
@@ -465,18 +497,22 @@ def visualize_subgraph(G, n_nodes, selection='degree', layout='spring', highligh
     ax.set_title(f"Sous-graphe: {selection_desc}\n{G_sub.number_of_nodes()} nœuds, {G_sub.number_of_edges()} arêtes",
                 fontsize=16, fontweight='bold', pad=20)
     
-    # Légende pour les couleurs
-    from matplotlib.lines import Line2D
+    # LÉGENDE CORRIGÉE (avec les percentiles réels)
     legend_elements = [
-        Line2D([0], [0], marker='o', color='w', markerfacecolor='#2ecc71', markersize=10, label='Degré ≥ 20'),
-        Line2D([0], [0], marker='o', color='w', markerfacecolor='#f1c40f', markersize=10, label='Degré 10-19'),
-        Line2D([0], [0], marker='o', color='w', markerfacecolor='#f39c12', markersize=10, label='Degré 5-9'),
-        Line2D([0], [0], marker='o', color='w', markerfacecolor='#e74c3c', markersize=10, label='Degré < 5'),
+        Line2D([0], [0], marker='o', color='w', markerfacecolor='#2ecc71', 
+               markersize=10, label=f'Top 25% (≥{p75:.1f})'),
+        Line2D([0], [0], marker='o', color='w', markerfacecolor='#f1c40f',
+               markersize=10, label=f'25-50% ({p50:.1f}-{p75:.1f})'),
+        Line2D([0], [0], marker='o', color='w', markerfacecolor='#f39c12',
+               markersize=10, label=f'50-75% ({p25:.1f}-{p50:.1f})'),
+        Line2D([0], [0], marker='o', color='w', markerfacecolor='#e74c3c', 
+               markersize=10, label=f'Bottom 25% (<{p25:.1f})'),
     ]
     
     if highlight_genus and highlight_genus in G_sub.nodes():
         legend_elements.append(
-            Line2D([0], [0], marker='o', color='w', markerfacecolor='#9b59b6', markersize=15, label=f'Highlighté: {highlight_genus}')
+            Line2D([0], [0], marker='o', color='w', markerfacecolor='#9b59b6', 
+                   markersize=15, label=f'Highlighté: {highlight_genus}')
         )
     
     ax.legend(handles=legend_elements, loc='upper left', fontsize=10, framealpha=0.9)
@@ -611,7 +647,6 @@ def create_contracted_graph(G, communities_dict, min_corr_threshold):
 
 
 
-
 def detect_communities_louvain(G, resolution=1.0, remove_isolates=False):
     """
     Détecte les communautés avec l'algorithme de Louvain
@@ -694,14 +729,13 @@ def detect_communities_louvain(G, resolution=1.0, remove_isolates=False):
 
 
 
-def visualize_communities(G_contracted, communities_dict, interactive=False, min_edge_weight=0):
+def visualize_communities(G_contracted, communities_dict, min_edge_weight=0):
     """
     Visualise le graphe contracté avec communautés comme super-nœuds
     
     Args:
         G_contracted: graphe contracté créé par create_contracted_graph()
         communities_dict: dict {community_id: [list_of_genera]}
-        interactive: si True, utilise plotly (non implémenté ici, matplotlib seulement)
         min_edge_weight: seuil minimal pour afficher les arêtes inter-communautés
     
     Returns:
@@ -895,8 +929,6 @@ def main():
 
     correlation_matrix = get_correlation_matrix()
     graph = build_graph(correlation_matrix,threshold_to_filter_graph, sign='positive')
-    #genus_name = input("Entrez le nom du genre que vous cherchez: ")
-    #get_genus_metrics(G_positive, genus_name) TODO: to call only iff need to know data about a specific genus, avoid to call it in loop because in O(degree)
     #plot_top_genera(graph, int(number_genera), "degree")
     #plot_correlation_distribution(graph)
     #visualize_graph_statistics(graph)
@@ -905,9 +937,38 @@ def main():
     opt_threshold = find_optimal_threshold(graph, target_density=0.01)
     G_pos_filtered = filter_graph(graph, opt_threshold)
     
-    visualize_subgraph(graph,top_genera, 'degree','spring')
-
     results = detect_communities_louvain(G_pos_filtered, resolution=1.0, remove_isolates=True)  
+    communities_dict = results['communities']
+    min_corr_for_edges = float(input("Seuil minimal de corrélation pour les arêtes inter-communautés (ex: 0.3): "))
+    G_contracted = create_contracted_graph(G_pos_filtered, communities_dict, min_corr_for_edges)
+    
+    min_edge_display = float(input("Seuil minimal pour afficher les arêtes (0 = toutes): ") or "0")
+    visualize_communities(G_contracted, communities_dict, min_edge_weight=min_edge_display)
+    
+
+    # === ÉTAPE 5 : VISUALISATION D'UN SOUS-GRAPHE (OPTIONNEL) ===
+    print("\n" + "="*80)
+    print("ÉTAPE 5 : Visualisation d'un sous-graphe")
+    print("="*80)
+    
+    visualize_subgraph_option = input("Voulez-vous visualiser un sous-graphe ? (o/n): ")
+    if visualize_subgraph_option.lower() == 'o':
+        top_genera = input("Nombre de genres à afficher dans le sous-graphe (ex: 30): ")
+        highlight = input("Genre à mettre en évidence (optionnel, appuyez sur Entrée pour passer): ")
+        
+        visualize_subgraph(
+            G_pos_filtered,  # Utiliser le graphe filtré, pas l'original
+            top_genera, 
+            selection='degree',
+            layout='spring',
+            highlight_genus=highlight if highlight else None
+        )
+    
+    # === ÉTAPE 6 : ANALYSE D'UN GENRE SPÉCIFIQUE (OPTIONNEL) ===
+        genus_query = input("\nVoulez-vous analyser un genre spécifique ? (o/n): ")
+        if genus_query.lower() == 'o':
+            genus_name = input("Nom du genre : ")
+            get_genus_metrics(G_pos_filtered, genus_name)
 
 
 if __name__ == "__main__":
